@@ -13,7 +13,7 @@ from urllib.parse import quote
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "_src" / "content"
 SITE = "https://advaitconsultancy.in"
-TODAY = "2026-10-12"
+TODAY = "2026-12-20"
 WHATSAPP = "919650650178"
 EMAIL = "advisory@advaitconsultancy.in"
 OG = SITE + "/og.png"
@@ -546,14 +546,14 @@ PRINCIPLES = [
 
 
 def c_doors():
-    re_chips = "".join(f"<li>{n}</li>" for n in ["Landowner advisory", "Acquisition", "Permission", "Sale mandates", "Income assets", "Business sites"])
-    gr_chips = "".join(f"<li>{n}</li>" for _, n, _, _ in GROWTH[:6])
+    re_chips = "".join(f'<li style="--c:{i}">{n}</li>' for i, n in enumerate(["Landowner advisory", "Acquisition", "Permission", "Sale mandates", "Income assets", "Business sites"]))
+    gr_chips = "".join(f'<li style="--c:{i}">{g[1]}</li>' for i, g in enumerate(GROWTH))
     return ('<div class="doors">'
-            '<a class="door" href="#real-estate"><span class="door-n">I</span>'
+            '<a class="door rv" href="#real-estate"><span class="door-n">I</span>'
             '<span class="door-t">Real estate <em>advisory</em></span>'
             '<span class="door-l">For those who hold land, buy it, sell it, or need a site.</span>'
             f'<ul class="chips">{re_chips}</ul><span class="door-go">Enter →</span></a>'
-            '<a class="door" href="#brand-growth"><span class="door-n">II</span>'
+            '<a class="door rv" href="#brand-growth"><span class="door-n">II</span>'
             '<span class="door-t">Brand <em>&amp;</em> Growth</span>'
             '<span class="door-l">For companies that want to be trusted, found and chosen.</span>'
             f'<ul class="chips">{gr_chips}</ul><span class="door-go">Enter →</span></a>'
@@ -990,7 +990,7 @@ def page_html(p, main):
 <meta property="og:image" content="{OG}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Advait. Great assets are built, not bought.">
+<meta property="og:image:alt" content="Advait. Land. Brands. Businesses. A man walks into the Advait building at night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{t}">
 <meta name="twitter:description" content="{d}">
@@ -1155,6 +1155,47 @@ def words(doc):
     return len(re.findall(r"[\w₹’'%–-]+", visible_text(m.group(1))))
 
 
+LEGACY = ROOT / "_src" / "legacy" / "notes"
+
+
+def notes_pages():
+    """Insights: the corridor notes keep their words, and now wear the site's own shell."""
+    out = {}
+    for src in sorted(LEGACY.rglob("index.html")):
+        raw = src.read_text(encoding="utf-8")
+        rel = src.parent.relative_to(LEGACY)
+        path = "/notes/" + ("" if str(rel) == "." else str(rel) + "/")
+        title = html.unescape(re.search(r"<title>(.*?)</title>", raw, re.S).group(1)).split(" \u00b7 ")[0].strip()
+        desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', raw).group(1))
+        if len(desc) > 155:
+            desc = desc[:152].rsplit(" ", 1)[0].rstrip(",;:") + "."
+        lds = re.findall(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
+        body = raw[raw.find("<main"):raw.find("</main>")]
+        body = body[body.find(">") + 1:]
+        body = (body.replace('href="/#threshold">\u2192 Advait Capital', 'href="/services/">\u2192 The real estate practice')
+                    .replace('href="/#threshold"', 'href="/services/"')
+                    .replace('>\u2192 The Advisory<', '>\u2192 Home<'))
+        h1 = re.sub(r"<[^>]+>", "", re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S).group(1)).strip()
+        if path == "/notes/":
+            title, crumbs = "Insights: Infrastructure and Land Value | Advait", []
+            body = body.replace("<h1>Corridor Notes</h1>", "<h1>Insights</h1>").replace(">Thinking, published<", ">Corridor notes<")
+            h1 = "Insights"
+        else:
+            title = (title + " | Advait") if len(title) <= 51 else title
+            crumbs = [("Insights", "/notes/")]
+            body = body.replace('<div class="wrap">', '<div class="wrap"><nav class="crumbs mono" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/notes/">Insights</a></nav>', 1)
+        body = body.replace("<h1>", '<h1 class="rv">', 1)
+        pg = {"path": path, "title": title, "desc": desc, "kind": "note", "crumbs": crumbs, "h1": h1, "h1_plain": h1}
+        doc = page_html(pg, f'<div class="note-a">{body}</div>')
+        extra = "".join(f'<script type="application/ld+json">{x.strip()}</script>\n' for x in lds if "BreadcrumbList" not in x)
+        doc = doc.replace("</head>", extra + "</head>", 1)
+        fp = out_path(path)
+        fp.parent.mkdir(parents=True, exist_ok=True)
+        fp.write_text(doc, encoding="utf-8")
+        out[path] = (pg, doc)
+    return out
+
+
 def main():
     contours()
     rays()
@@ -1173,11 +1214,12 @@ def main():
         fp.parent.mkdir(parents=True, exist_ok=True)
         fp.write_text(doc, encoding="utf-8")
         built[p["path"]] = (p, doc)
+    built.update(notes_pages())
 
     # sitemap: every built page plus the existing notes and desk
     urls = [path for path, (p, _) in built.items() if p["kind"] != "404"]
     upd = {path: p.get("updated", TODAY) for path, (p, _) in built.items()}
-    for fp in sorted(list((ROOT / "notes").rglob("index.html")) + [ROOT / "desk" / "index.html"]):
+    for fp in [ROOT / "notes" / "yeida-jewar-corridor" / "dossier" / "index.html", ROOT / "desk" / "index.html"]:
         urls.append("/" + str(fp.parent.relative_to(ROOT)) + "/")
     order = lambda u: (u != "/", u.count("/"), u)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -1205,13 +1247,15 @@ def qa(built, urls):
         text = visible_text(doc)
         scan = re.sub(r"best answer", "", text, flags=re.I)
         scan = re.sub(r"[Ww]orking landscapes?", "", scan)
+        if p["kind"] == "note":
+            scan = ""
         for m in ban_re.finditer(scan):
             problems.append(f"{path}: banned word '{m.group(1)}' …{scan[max(0, m.start()-40):m.end()+30].strip()!r}")
         for m in tell_re.finditer(scan):
             problems.append(f"{path}: stock word '{m.group(1)}'")
         if p["kind"] != "404" and "we should speak" not in text.lower():
             problems.append(f"{path}: problem-first footer line missing")
-        if "Jewar" in p["h1_plain"] and path != "/regions/yamuna-expressway/":
+        if "Jewar" in p["h1_plain"] and path != "/regions/yamuna-expressway/" and p["kind"] != "note":
             problems.append(f"{path}: Jewar in H1")
         if path == "/" and re.search(r"Jewar", doc.split("</head>")[0] + text[:2500]):
             problems.append("/: Jewar in homepage meta or hero")

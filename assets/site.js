@@ -67,6 +67,12 @@ const CONFIG = {
 
   /* fade-up reveal */
   var reveal = $$(".rv");
+  reveal.forEach(function (e) { /* siblings arrive one after another */
+    if (e.style.getPropertyValue("--i")) return;
+    var n = 0, s = e.previousElementSibling;
+    while (s) { if (s.classList.contains("rv")) n++; s = s.previousElementSibling; }
+    e.style.setProperty("--i", n);
+  });
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduce || !("IntersectionObserver" in window)) {
     reveal.forEach(function (e) { e.classList.add("in"); });

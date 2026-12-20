@@ -1,12 +1,12 @@
 # Build report
 
-Generated 2026-10-12 by `_src/build.py`.
+Generated 2026-12-20 by `_src/build.py`.
 
-CSS + JS combined: 68.6 KB (budget 60 KB).
+CSS + JS combined: 72.8 KB (budget 60 KB).
 
 | Page | Type | Words in main | Primary keyword |
 |---|---|---:|---|
-| `/` | home | 1151 | real estate advisory and brand growth consultancy Delhi |
+| `/` | home | 1153 | real estate advisory and brand growth consultancy Delhi |
 | `/404.html` | 404 | 64 |  |
 | `/approach/` | page | 1067 | land value design |
 | `/circle/` | page | 318 | Advait Capital |
@@ -26,6 +26,11 @@ CSS + JS combined: 68.6 KB (budget 60 KB).
 | `/marketing/performance-marketing/` | mservice | 340 | performance marketing agency India |
 | `/marketing/search/` | mservice | 393 | SEO AEO GEO services India |
 | `/marketing/websites/` | mservice | 371 | conversion website design company India |
+| `/notes/` | note | 195 |  |
+| `/notes/dwarka-expressway/` | note | 784 |  |
+| `/notes/infrastructure-pipeline-delhi-ncr/` | note | 841 |  |
+| `/notes/noida-greater-noida-shift/` | note | 851 |  |
+| `/notes/yeida-jewar-corridor/` | note | 883 |  |
 | `/privacy/` | page | 288 |  |
 | `/regions/` | page | 263 | land investment North India |
 | `/regions/delhi/` | region | 958 | land investment Delhi |
