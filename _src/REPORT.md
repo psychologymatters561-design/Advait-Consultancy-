@@ -2,11 +2,11 @@
 
 Generated 2026-12-20 by `_src/build.py`.
 
-CSS + JS combined: 83.8 KB (budget 60 KB).
+CSS + JS combined: 102.2 KB (budget 60 KB).
 
 | Page | Type | Words in main | Primary keyword |
 |---|---|---:|---|
-| `/` | home | 912 | real estate advisory and brand growth consultancy Delhi |
+| `/` | home | 1471 | real estate advisory and brand growth consultancy Delhi |
 | `/404.html` | 404 | 64 |  |
 | `/approach/` | page | 1067 | land value design |
 | `/circle/` | page | 318 | Advait Capital |

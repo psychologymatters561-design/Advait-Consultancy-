@@ -633,7 +633,8 @@ def c_principal2():
             'width="640" height="640" loading="lazy" decoding="async"></figure><div class="pp-txt">'
             '<p class="pp-q">I started in real estate in 2021, and built a product brand of my own before advising anyone on theirs. '
             'Both taught me the same thing: an asset is worth what someone builds into it.</p>'
-            '<p class="pp-s">Arjun Dixit <span>Principal · New Delhi</span></p></div></div>')
+            '<p class="pp-s">Arjun Dixit <span>Principal · New Delhi</span></p>'
+            '<div class="btns pp-b"><a class="btn btn-line btn-sm" href="/approach/">How I work →</a></div></div></div>')
 
 
 def c_audit():
@@ -709,7 +710,184 @@ def c_switch():
             f'<div class="px-stage">{"".join(panels)}</div></div>')
 
 
-COMPONENTS = {"switch": c_switch, "fees": c_fees, "regions": c_regions, "principal": c_principal, "study": c_study,
+# ---------- v6: practice-aware home. The chosen practice sets the mode of every section below. ----------
+
+def jv(k, inner, cls=""):
+    return f'<div class="jv{(" " + cls) if cls else ""}" data-k="{k}">{inner}</div>'
+
+
+SVG_TABLE = '''<svg class="g-table" viewBox="0 0 520 380" role="img" aria-label="A broker paid by the other side, and Advait seated on your side only">
+<defs><path id="gt-fee" d="M430 200 C 400 120, 330 70, 262 70"/><radialGradient id="gt-glow"><stop offset="0" stop-color="var(--forest)" stop-opacity=".55"/><stop offset="1" stop-color="var(--forest)" stop-opacity="0"/></radialGradient></defs>
+<rect class="g-draw" x="150" y="140" width="220" height="120" rx="14"/>
+<path class="g-draw g-faint" d="M150 200 H370"/>
+<circle class="g-draw" cx="430" cy="200" r="26"/><text x="430" y="252" class="g-t">The other side</text>
+<circle class="g-draw" cx="262" cy="70" r="22"/><text x="262" y="30" class="g-t">Broker</text>
+<path class="g-draw g-dash" d="M430 200 C 400 120, 330 70, 262 70"/>
+<circle class="g-coin" r="5"><animateMotion dur="2.6s" repeatCount="indefinite" rotate="auto"><mpath href="#gt-fee"/></animateMotion></circle>
+<circle class="g-coin" r="5"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite"><mpath href="#gt-fee"/></animateMotion></circle>
+<text x="372" y="112" class="g-t g-s">commission</text>
+<circle cx="90" cy="200" r="70" fill="url(#gt-glow)" class="g-pulse"/>
+<circle class="g-draw" cx="90" cy="200" r="26"/><text x="90" y="252" class="g-t">You</text>
+<circle class="g-ring" cx="90" cy="200" r="40"/>
+<text x="90" y="300" class="g-t g-gold">Advait sits here</text>
+<path class="g-draw g-gold-s" d="M60 316 H120"/>
+</svg>'''
+
+SVG_FUNNEL = '''<svg class="g-funnel" viewBox="0 0 520 380" role="img" aria-label="Ad spend leaking out of a brand that is not found, trusted or chosen">
+<path class="g-draw" d="M110 60 H410 L350 160 H170 Z"/>
+<path class="g-draw" d="M170 172 H350 L310 250 H210 Z"/>
+<path class="g-draw" d="M210 262 H310 L285 320 H235 Z"/>
+<text x="260" y="118" class="g-t">Found</text><text x="260" y="216" class="g-t">Trusted</text><text x="260" y="296" class="g-t">Chosen</text>
+<g class="g-leak"><circle cx="150" cy="128" r="4"/><circle cx="196" cy="226" r="4"/><circle cx="228" cy="306" r="4"/></g>
+<g class="g-leak g-leak2"><circle cx="150" cy="128" r="3"/><circle cx="196" cy="226" r="3"/><circle cx="228" cy="306" r="3"/></g>
+<text x="34" y="150" class="g-t g-s g-l">not found</text><text x="70" y="250" class="g-t g-s g-l">not trusted</text><text x="120" y="334" class="g-t g-s g-l">not chosen</text>
+<g class="g-drop"><circle cx="200" cy="30" r="5"/><circle cx="260" cy="20" r="5"/><circle cx="320" cy="30" r="5"/></g>
+<text x="260" y="14" class="g-t g-s">ad spend</text>
+<path class="g-draw g-gold-s" d="M260 330 V362"/><text x="260" y="378" class="g-t g-gold">sales</text>
+</svg>'''
+
+PAIN = {
+    "re": ("The problem", "Most advice on land is paid by <em>the other side.</em>",
+           "A broker usually earns when the deal closes, and often from the buyer or the developer. The advice bends toward the close. We take one fee, from one client, so we can say no.",
+           [("1", "client pays us"), ("0", "commission from the other side")], SVG_TABLE),
+    "mk": ("The problem", "Spend that is not built on a brand <em>leaks.</em>",
+           "Ads buy attention. If people cannot find you, do not trust what they find, or see no reason to choose you, the money runs out of the funnel. We fix the funnel before we fill it.",
+           [("0", "markup on your media spend"), ("100%", "of accounts in your name")], SVG_FUNNEL),
+}
+
+STEPS = {
+    "re": [("Ground Session", "60 to 75 minutes on your land, your paper and your options. ₹15,000, credited in full.", "M4 12h16M12 4v16"),
+           ("Written mandate", "Who pays us, what we do and what we will not do. Signed before work begins.", "M6 3.5h9l3.5 3.5v13.5H6zM9 12l2 2 4-4"),
+           ("Read the land", "Title, permission, market and the plan the corridor allows, read layer by layer.", "M3 18c3-4 6-6 9-6s6 2 9 6M3 13.5c2.5-3 5-4.5 7.5-4.5"),
+           ("Act for you", "We negotiate, sell or buy on your side of the table, and only yours.", "M4 12h12M12 6l6 6-6 6"),
+           ("Close and hand over", "Paper in order, money where it should be, and the next step written down.", "M5 12l4 4 10-10")],
+    "mk": [("Audit", "How you are found, seen and chosen today, against your competitors. Free.", "M10.5 4.5a6 6 0 1 0 0 12a6 6 0 1 0 0-12zM15 15l5.5 5.5"),
+           ("Position", "The promise only you can make, and the buyer it is for.", "M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8z"),
+           ("Build", "Identity, website and content, built on that promise.", "M3.5 3.5h7v7h-7zM13.5 13.5h7v7h-7zM13.5 3.5h7v7h-7z"),
+           ("Launch", "Search, AI visibility and paid media, measured by revenue.", "M5 19L19 5M10 5h9v9"),
+           ("Compound", "Monthly reviews. What works gets more; what does not is cut.", "M3.5 20.5h17M6 17v-4M10 17v-7M14 17v-5M18 17V6")],
+}
+
+def m_doc():
+    return ('<div class="mk-paper mp1"><p class="mp-k">Land Value Brief</p><p class="mp-h">Parcel read, layer by layer</p>'
+            '<svg viewBox="0 0 220 120" class="mp-map" aria-hidden="true">'
+            + "".join(f'<path class="g-draw g-faint" d="M{-10+i*6} {120-i*9} C 60 {90-i*10}, 140 {130-i*14}, 240 {70-i*8}"/>' for i in range(9))
+            + '<path class="mp-parcel" d="M84 40 L150 34 L166 78 L98 92 Z"/><circle cx="125" cy="62" r="3" class="g-coin"/></svg>'
+            '<div class="mp-lines"><i style="--w:92%"></i><i style="--w:78%"></i><i style="--w:64%"></i></div>'
+            '<p class="mp-tag">Title · Permission · Market · Plan</p></div>')
+
+def m_options():
+    rows = [("Joint development", 62, ""), ("Sale now", 44, ""), ("Hold and design", 86, " on")]
+    return ('<div class="mk-paper mp2"><p class="mp-k">Options, side by side</p><p class="mp-h">Weighed for the owner alone</p>'
+            + "".join(f'<div class="mp-row{c}"><span>{n}</span><b style="--v:{v}%"></b></div>' for n, v, c in rows)
+            + '<p class="mp-tag">Illustration</p></div>')
+
+def m_mandate():
+    return ('<div class="mk-paper mp3"><p class="mp-k">Mandate</p><p class="mp-h">One client. One fee. In writing.</p>'
+            '<div class="mp-lines"><i style="--w:96%"></i><i style="--w:88%"></i><i style="--w:72%"></i><i style="--w:80%"></i></div>'
+            '<p class="mp-fee">Fee · agreed before work begins</p>'
+            '<svg viewBox="0 0 200 50" class="mp-sig" aria-hidden="true"><path class="g-draw g-gold-s" d="M8 36 C 30 6, 44 46, 62 22 S 92 10, 104 30 S 140 40, 150 18 S 180 26, 192 20"/></svg></div>')
+
+def m_brand():
+    sw = "".join(f'<i style="background:{c}"></i>' for c in ("#14110C", "#E2B05A", "#EFE9DF", "#1F3A2E"))
+    return ('<div class="mk-paper mp1"><p class="mp-k">Brand system</p><p class="mp-h">A look and a voice the whole company can use</p>'
+            f'<div class="mp-sw">{sw}</div><div class="mp-type"><span class="mp-aa">Aa</span><span class="mp-aa2">Aa</span>'
+            '<svg viewBox="0 0 60 60" class="mp-logo" aria-hidden="true"><circle class="g-draw" cx="30" cy="30" r="24"/><path class="g-draw g-gold-s" d="M18 40 L30 16 L42 40 M23 31 H37"/></svg></div>'
+            '<p class="mp-tag">Identity · Type · Colour · Voice</p></div>')
+
+def m_site():
+    return ('<div class="mk-paper mp2 mp-browser"><div class="mp-bar"><i></i><i></i><i></i><span>yourbrand.in</span></div>'
+            '<div class="mp-hero"><i style="--w:70%"></i><i style="--w:46%"></i><b>Buy now</b></div>'
+            '<div class="mp-grid"><i></i><i></i><i></i></div><p class="mp-tag">Websites built to convert</p></div>')
+
+def m_ai():
+    return ('<div class="mk-paper mp3 mp-ai"><p class="mp-q">Who makes the sturdiest steel bottles in India?</p>'
+            '<div class="mp-a"><i style="--w:94%"></i><i style="--w:80%"></i><span class="mp-cite">Your brand · cited</span><i style="--w:66%"></i></div>'
+            '<div class="mp-serp"><span>yourbrand.in</span><i style="--w:84%"></i><i style="--w:58%"></i></div>'
+            '<p class="mp-tag">Illustration · found on Google, cited by AI</p></div>')
+
+HOLD = {
+    "re": ("What you hold", "Paper you can act on, <em>not a pitch.</em>", [m_doc(), m_options(), m_mandate()]),
+    "mk": ("What you get", "A brand people find, trust <em>and choose.</em>", [m_brand(), m_site(), m_ai()]),
+}
+
+FINAL = {
+    "re": ("Start here", "Bring the land. <em>Leave with a plan.</em>",
+           "A Ground Session reads your land, your paper and your options in 60 to 75 minutes. ₹15,000, credited in full against any mandate.",
+           [("Start a conversation →", "/engage/", "solid"), ("See every service", "/services/", "line")]),
+    "mk": ("Start here", "See how your brand is <em>found, seen and chosen.</em>",
+           "Send your website or one product. We return a written read of where you stand today, and what we would change first. Free, with no obligation.",
+           [("See the practice", "/marketing/", "line")]),
+}
+
+
+def c_journey():
+    out = ['<div class="env" aria-hidden="true"><i class="env-c"></i><i class="env-g"></i></div>']
+    # problem
+    pain = []
+    for k, (eb, h, p, stats, svg) in PAIN.items():
+        st = "".join(f'<div class="pn-s"><b><span data-count="{n.rstrip("%")}">{n.rstrip("%")}</span>{"%" if n.endswith("%") else ""}</b><span>{t}</span></div>' for n, t in stats)
+        pain.append(jv(k, f'<div class="pn"><div class="pn-txt"><p class="eyebrow rv">{eb}</p><h2 class="rv">{h}</h2>'
+                          f'<p class="pn-p rv">{p}</p><div class="pn-st rv">{st}</div></div>'
+                          f'<div class="pn-fig rv">{svg}</div></div>'))
+    out.append(f'<section class="sec jsec" id="the-problem"><div class="wrap">{"".join(pain)}</div></section>')
+    # method, pinned horizontal on wide screens
+    mt = []
+    for k, steps in STEPS.items():
+        cards = "".join(
+            f'<li class="mt-c"><span class="mt-n">{i + 1:02d}</span>'
+            f'<svg class="mt-i" viewBox="0 0 24 24" aria-hidden="true"><path d="{d}"/></svg>'
+            f'<h3>{n}</h3><p>{l}</p></li>' for i, (n, l, d) in enumerate(steps))
+        title = "From first call to <em>closing.</em>" if k == "re" else "From audit to <em>compounding.</em>"
+        mt.append(jv(k, f'<div class="mt" style="--steps:{len(steps)}"><div class="mt-pin"><div class="wrap mt-head">'
+                        f'<p class="eyebrow">How it runs</p><h2>{title}</h2><div class="mt-bar"><i></i></div></div>'
+                        f'<ol class="mt-track">{cards}</ol></div></div>'))
+    out.append(f'<section class="sec jsec mt-sec" id="how-it-runs">{"".join(mt)}</section>')
+    # what you hold
+    hold = []
+    for k, (eb, h, papers) in HOLD.items():
+        hold.append(jv(k, f'<p class="eyebrow rv">{eb}</p><h2 class="rv">{h}</h2>'
+                          f'<div class="papers">{"".join(f"""<div class="pw rv" style="--i:{i}">{x}</div>""" for i, x in enumerate(papers))}</div>'))
+    out.append(f'<section class="sec jsec" id="what-you-hold"><div class="wrap">{"".join(hold)}</div></section>')
+    # close the section this sits in, and open an empty one for the renderer to close
+    return "</div></section>" + "".join(out) + '<section class="sec-void" hidden><div>'
+
+
+def c_closing():
+    fin = []
+    for k, (eb, h, p, ctas) in FINAL.items():
+        btn = " ".join(f'<a class="btn btn-{st}" href="{u}">{lb}</a>' for lb, u, st in ctas)
+        extra = c_audit() if k == "mk" else ('<div class="rchips">' + "".join(
+            f'<a href="/regions/{s}/">{n}</a>' for s, n in REGIONS) + '</div>')
+        fin.append(jv(k, f'<div class="fin"><div class="fin-txt"><p class="eyebrow rv">{eb}</p><h2 class="rv">{h}</h2>'
+                         f'<p class="fin-p rv">{p}</p><div class="btns rv">{btn}</div></div><div class="fin-act rv">{extra}</div></div>'))
+    return ('</div></section><section class="sec jsec" id="begin"><div class="wrap">' + "".join(fin)
+            + '</div></section><section class="sec-void" hidden><div>')
+
+
+def c_feemode():
+    def cells(rows):
+        return "".join(f'<div class="fee rv" style="--i:{i}"><p class="fee-n">{n}</p><p class="fee-fig">{f}</p><p class="fee-l">{t}</p></div>'
+                       for i, (n, f, t) in enumerate(rows))
+    return jv("re", f'<div class="fees">{cells(FEES)}</div>') + jv("mk", f'<div class="fees">{cells(FEES_M)}</div>')
+
+
+def c_proofmode():
+    rows = {"re": [("1", "payer", "Only the client we act for. Never both sides, never a developer we are asked to judge."),
+                   ("100", "% credited", "The Ground Session fee, credited in full against any mandate that follows."),
+                   (str(len(REGIONS)), "regions", "Delhi NCR, Haryana, western UP, the Tricity and Himachal, read on the ground.")],
+            "mk": [("0", "markups", "Media spend goes straight from your account to Google or Meta."),
+                   ("100", "% yours", "Domains, ad accounts, data, designs and files stay in your name."),
+                   ("7", "disciplines", "Strategy to search to ads, run as one system with one owner.")]}
+    out = []
+    for k, items in rows.items():
+        cells = "".join(f'<div class="pr rv" style="--i:{i}"><p class="pr-n"><span data-count="{n}">{n}</span><small>{u}</small></p><p class="pr-l">{l}</p></div>'
+                        for i, (n, u, l) in enumerate(items))
+        out.append(jv(k, f'<div class="prs">{cells}</div>'))
+    return "".join(out)
+
+
+COMPONENTS = {"switch": c_switch, "journey": c_journey, "closing": c_closing, "feemode": c_feemode, "proofmode": c_proofmode, "fees": c_fees, "regions": c_regions, "principal": c_principal, "study": c_study,
               "services": c_services, "regionlist": c_regionlist, "atlas": c_atlas, "engage": c_engage,
               "mfees": c_mfees, "bothfees": c_bothfees, "mservices": c_mservices, "principalm": c_principal_m,
               "practices": c_practices, "chain": c_chain, "mform": c_mform, "mcta": c_mcta,

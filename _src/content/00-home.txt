@@ -12,27 +12,25 @@ meta: Real estate · Brand & Growth · By appointment
 ---
 ## Two practices. *Choose one.* #practices {The house}
 
-Tap a practice to open its services. Each one leads to its own page.
+Tap a practice. Everything below follows your choice.
 
 !switch
 
-## How we work. {Principles}
+!journey
 
-!principles
+## Proof, in numbers. #proof {Proof}
+
+!proofmode
 
 ## The principal. {Principal}
 
 !principal2
 
-## Fees, in writing. {Fees}
+## Fees, in writing. #fees {Fees}
 
-!feetabs
+!feemode
 
-## Where we work. {Regions}
-
-Real estate across North India. Brand and growth for companies across India.
-
-!rchips
+!closing
 
 ## Questions. {FAQ}
 

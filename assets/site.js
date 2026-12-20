@@ -173,7 +173,7 @@ const CONFIG = {
       var t0 = performance.now(), dur = 1400;
       (function step(t) {
         var q = Math.min(1, (t - t0) / dur);
-        el.textContent = String(Math.round(n * (1 - Math.pow(1 - q, 3))));
+        el.textContent = Math.round(n * (1 - Math.pow(1 - q, 3))).toLocaleString("en-IN");
         if (q < 1) requestAnimationFrame(step);
       })(t0);
     }, { threshold: 0.6 });
@@ -266,7 +266,8 @@ const CONFIG = {
       if (busy || px.dataset.on === k) return;
       var cur = panels.filter(function (p) { return !p.hidden; })[0];
       var next = panels.filter(function (p) { return p.dataset.k === k; })[0];
-      px.dataset.on = k;
+      px.dataset.on = k; d.body.dataset.mode = k;
+      d.dispatchEvent(new CustomEvent("px:mode", { detail: k }));
       tabs.forEach(function (t) {
         var on = t.dataset.k === k;
         t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
@@ -298,12 +299,13 @@ const CONFIG = {
       c.addEventListener("focus", lit(true)); c.addEventListener("blur", lit(false));
     });
     var first = panels[0];
-    px.dataset.on = first.dataset.k;
+    px.dataset.on = first.dataset.k; d.body.dataset.mode = first.dataset.k;
+    d.addEventListener("px:set", function (e) { show(e.detail); });
     if (still) { first.classList.add("open"); measure(first); }
     else {
       var io5 = new IntersectionObserver(function (en) {
         if (en[0].isIntersecting) { io5.disconnect(); open(first); }
-      }, { threshold: 0.22 });
+      }, { threshold: 0.12 });
       io5.observe(px.querySelector(".px-stage"));
     }
     var rt;
@@ -312,6 +314,48 @@ const CONFIG = {
       rt = setTimeout(function () { panels.forEach(function (p) { if (!p.hidden && p.classList.contains("open")) measure(p); }); }, 200);
     });
   });
+
+
+  /* Mode pill, the pinned method rail and the drifting background */
+  (function () {
+    var px = $("[data-px]");
+    if (!px) return;
+    var names = { re: "Real estate", mk: "Brand & Growth" };
+    var pill = d.createElement("div");
+    pill.className = "mode-pill"; pill.setAttribute("role", "group"); pill.setAttribute("aria-label", "Practice shown");
+    pill.innerHTML = '<span class="mp-ind"></span><button type="button" data-k="re">Real estate</button><button type="button" data-k="mk">Brand &amp; Growth</button>';
+    d.body.appendChild(pill);
+    function mark(k) { $$("button", pill).forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.k === k); }); pill.dataset.on = k; }
+    mark(d.body.dataset.mode || "re");
+    d.addEventListener("px:mode", function (e) { mark(e.detail); });
+    $$("button", pill).forEach(function (b) {
+      b.addEventListener("click", function () { d.dispatchEvent(new CustomEvent("px:set", { detail: b.dataset.k })); });
+    });
+    var foot = $(".foot"), env = $(".env"), wide = window.matchMedia("(min-width: 901px)");
+    var ticking = false;
+    function frame() {
+      ticking = false;
+      var vh = window.innerHeight, pr = px.getBoundingClientRect(), fr = foot ? foot.getBoundingClientRect().y : 1e9;
+      pill.classList.toggle("on", pr.bottom < vh * 0.4 && fr > vh * 0.9);
+      if (env) env.style.setProperty("--sy", (window.scrollY * -0.08).toFixed(1) + "px");
+      $$(".mt").forEach(function (m) {
+        if (!m.offsetParent) return;
+        var r = m.getBoundingClientRect(), track = $(".mt-track", m), bar = $(".mt-bar i", m);
+        if (!wide.matches || reduce) { track.style.transform = ""; return; }
+        var span = r.height - vh, q = Math.min(1, Math.max(0, -r.y / (span || 1)));
+        var dist = Math.max(0, track.scrollWidth - m.clientWidth + 64);
+        track.style.transform = "translate3d(" + (-dist * q).toFixed(1) + "px,0,0)";
+        if (bar) bar.style.transform = "scaleX(" + q.toFixed(3) + ")";
+        var cs = $$(".mt-c", m), act = Math.min(cs.length - 1, Math.floor(q * cs.length));
+        cs.forEach(function (c, i) { c.classList.toggle("lit", i <= act); });
+      });
+    }
+    function req() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
+    window.addEventListener("scroll", req, { passive: true });
+    window.addEventListener("resize", req);
+    d.addEventListener("px:mode", function () { setTimeout(req, 60); });
+    req();
+  })();
 
   /* Before we speak: six questions */
   var E = $("[data-engage]");
