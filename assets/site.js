@@ -332,14 +332,14 @@ const CONFIG = {
     $$("button", pill).forEach(function (b) {
       b.addEventListener("click", function () { d.dispatchEvent(new CustomEvent("px:set", { detail: b.dataset.k })); });
     });
-    var foot = $(".foot"), env = $(".env"), wide = window.matchMedia("(min-width: 901px)");
+    var foot = $(".foot"), env = $(".env"), wide = window.matchMedia("(min-width: 901px)"), rails = $$(".mt");
     var ticking = false;
     function frame() {
       ticking = false;
       var vh = window.innerHeight, pr = px.getBoundingClientRect(), fr = foot ? foot.getBoundingClientRect().y : 1e9;
       if (!single) pill.classList.toggle("on", pr.bottom < vh * 0.4 && fr > vh * 0.9);
       if (env) env.style.setProperty("--sy", (window.scrollY * -0.08).toFixed(1) + "px");
-      $$(".mt").forEach(function (m) {
+      rails.forEach(function (m) {
         if (!m.offsetParent) return;
         var r = m.getBoundingClientRect(), track = $(".mt-track", m), bar = $(".mt-bar i", m);
         if (!wide.matches || reduce) { track.style.transform = ""; return; }

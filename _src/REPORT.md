@@ -2,7 +2,7 @@
 
 Generated 2026-12-20 by `_src/build.py`.
 
-CSS + JS combined: 105.5 KB (budget 60 KB).
+CSS + JS combined: 105.8 KB (budget 60 KB).
 
 | Page | Type | Words in main | Primary keyword |
 |---|---|---:|---|
