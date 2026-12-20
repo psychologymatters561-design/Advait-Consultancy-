@@ -653,7 +653,63 @@ def c_audit():
 MKT = [(g[0], g[1], g[2]) for g in GROWTH]
 
 
-COMPONENTS = {"fees": c_fees, "regions": c_regions, "principal": c_principal, "study": c_study,
+RE_ICONS = {
+    "landowner-advisory": '<path d="M3 18.5c3-4 6-6 9-6s6 2 9 6M3 14c2.5-3 5-4.5 7.5-4.5M12 9.5l2-5 2 5"/>',
+    "land-acquisition": '<circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M15 12v2"/>',
+    "permission": '<path d="M6 3.5h9l3.5 3.5v13.5H6z"/><path d="M15 3.5V7h3.5M9 12l2 2 4-4M9 17h6"/>',
+    "value-design": '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+    "family-land": '<circle cx="12" cy="8" r="4.5"/><path d="M12 12.5v8M8 20.5h8M12 16l-3-2M12 17l3-2"/>',
+    "nri-land": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/>',
+    "sale-mandates": '<path d="M3.5 12.5V4h8.5l8.5 8.5-8.5 8.5z"/><circle cx="8" cy="8.5" r="1.5"/>',
+    "income-assets": '<path d="M5 20.5V5h9v15.5M14 9.5h5v11M3 20.5h18M8 8.5h3M8 12h3M8 15.5h3"/>',
+    "residential-investment": '<path d="M7 20.5V6.5L12 3l5 3.5v14M4 20.5h16M10 9h.01M14 9h.01M10 12.5h.01M14 12.5h.01M10 16h.01M14 16h.01"/>',
+    "business-sites": '<path d="M3.5 20.5V10l5 3V10l5 3V6.5h3v14M3.5 20.5h17M19.5 20.5V12"/>',
+}
+
+
+def svg_icon(paths, cls="ico"):
+    return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{paths}</svg>')
+
+
+def c_switch():
+    """Two practices behind two tabs. A tab opens its own services as an exploded view; the other stays shut."""
+    practices = [
+        ("re", "I", "Real estate", "advisory", f"{len(SERVICES)} services",
+         "For those who hold land, buy it, sell it, or need a site.",
+         "Access · Permission · Purpose", "Paid only by the client we act for.",
+         [(f"/services/{sl}/", n, l, svg_icon(RE_ICONS[sl])) for sl, n, l in SERVICES],
+         [("See the practice →", "/services/", "solid"), ("Start a conversation", "/engage/", "line")]),
+        ("mk", "II", "Brand", "&amp; Growth", f"{len(GROWTH)} services",
+         "For companies that want to be trusted, found and chosen.",
+         "Audit · Position · Build · Launch · Compound", "You own every account, file and design.",
+         [(f"/marketing/{sl}/", n, l, icon(ic)) for sl, n, l, ic in GROWTH],
+         [("See the practice →", "/marketing/", "solid"), ("Free growth audit", MK_READ, "line")]),
+    ]
+    tabs, panels = [], []
+    for i, (k, num, t1, t2, count, aud, steps, promise, items, ctas) in enumerate(practices):
+        on = i == 0
+        tabs.append(f'<button class="px-tab" type="button" role="tab" id="pxt-{k}" aria-controls="pxp-{k}" '
+                    f'aria-selected="{"true" if on else "false"}" tabindex="{0 if on else -1}" data-k="{k}">'
+                    f'<span class="px-tn">{num}</span><span class="px-tt">{t1} <em>{t2}</em></span>'
+                    f'<span class="px-ts">{count}</span></button>')
+        cards = "".join(
+            f'<a class="px-c" href="{u}" style="--n:{j}" data-n="{j}">{ic}<span class="px-cn">{j + 1:02d}</span>'
+            f'<span class="px-ct">{n}</span><span class="px-cl">{l}</span><span class="px-go">→</span></a>'
+            for j, (u, n, l, ic) in enumerate(items))
+        btn = " ".join(f'<a class="btn btn-{st} btn-sm" href="{u}">{lb}</a>' for lb, u, st in ctas)
+        hub = (f'<div class="px-hub"><span class="px-hn">{num}</span><p class="px-ht">{t1} <em>{t2}</em></p>'
+               f'<p class="px-ha">{aud}</p><p class="px-hs">{steps}</p><p class="px-hp">{promise}</p>'
+               f'<div class="px-hb">{btn}</div></div>')
+        panels.append(f'<div class="px-p" role="tabpanel" id="pxp-{k}" aria-labelledby="pxt-{k}" data-k="{k}"'
+                      f'{"" if on else " hidden"}><svg class="px-lines" aria-hidden="true"></svg>'
+                      f'<div class="px-grid px-g{len(items)}">{hub}{cards}</div></div>')
+    return (f'<div class="px" data-px><div class="px-tabs" role="tablist" aria-label="Choose a practice">'
+            f'<span class="px-ind" aria-hidden="true"></span>{"".join(tabs)}</div>'
+            f'<div class="px-stage">{"".join(panels)}</div></div>')
+
+
+COMPONENTS = {"switch": c_switch, "fees": c_fees, "regions": c_regions, "principal": c_principal, "study": c_study,
               "services": c_services, "regionlist": c_regionlist, "atlas": c_atlas, "engage": c_engage,
               "mfees": c_mfees, "bothfees": c_bothfees, "mservices": c_mservices, "principalm": c_principal_m,
               "practices": c_practices, "chain": c_chain, "mform": c_mform, "mcta": c_mcta,

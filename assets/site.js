@@ -216,6 +216,103 @@ const CONFIG = {
     });
   });
 
+
+  /* Practice switcher: one practice open at a time, its services thrown out from the centre */
+  $$("[data-px]").forEach(function (px) {
+    var tabs = $$(".px-tab", px), panels = $$(".px-p", px), busy = false, NS = "http://www.w3.org/2000/svg";
+    var still = reduce || !("IntersectionObserver" in window);
+    function measure(p) {
+      var hub = $(".px-hub", p), cards = $$(".px-c", p), svg = $(".px-lines", p);
+      if (!hub) return;
+      /* layout boxes, not transformed ones: offsets ignore the collapsed state */
+      var hx = hub.offsetLeft + hub.offsetWidth / 2, hy = hub.offsetTop + hub.offsetHeight / 2;
+      var far = 0, list = cards.map(function (c) {
+        var cx = c.offsetLeft + c.offsetWidth / 2, cy = c.offsetTop + c.offsetHeight / 2;
+        var dist = Math.hypot(hx - cx, hy - cy); far = Math.max(far, dist);
+        return { c: c, cx: cx, cy: cy, dist: dist };
+      });
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      var lined = getComputedStyle(svg).display !== "none";
+      list.forEach(function (o) {
+        o.c.style.setProperty("--dx", (hx - o.cx) + "px");
+        o.c.style.setProperty("--dy", (hy - o.cy) + "px");
+        o.c.style.setProperty("--rot", ((o.cx < hx ? -1 : 1) * 8) + "deg");
+        o.c.dataset.d = Math.round(90 + (o.dist / (far || 1)) * 420);
+        o.c.dataset.d2 = Math.round((1 - o.dist / (far || 1)) * 160);
+        if (!lined) return;
+        var x1 = hx, y1 = hy, x2 = o.cx, y2 = o.cy;
+        var path = document.createElementNS(NS, "path"), mx = (x1 + x2) / 2;
+        path.setAttribute("d", "M" + x1 + " " + y1 + " C" + mx + " " + y1 + " " + mx + " " + y2 + " " + x2 + " " + y2);
+        path.dataset.n = o.c.dataset.n;
+        svg.appendChild(path);
+        var len = path.getTotalLength ? path.getTotalLength() : 600;
+        path.style.strokeDasharray = len; path.style.strokeDashoffset = p.classList.contains("open") ? 0 : len;
+        path.style.transitionDelay = (+o.c.dataset.d + 250) + "ms";
+        var dot = document.createElementNS(NS, "circle");
+        dot.setAttribute("cx", x2 + (x1 - x2) * 0.18); dot.setAttribute("cy", y2 + (y1 - y2) * 0.18); dot.setAttribute("r", 2.2);
+        svg.appendChild(dot);
+      });
+    }
+    function open(p) {
+      p.hidden = false; p.classList.remove("shut", "open");
+      measure(p);
+      $$(".px-c", p).forEach(function (c) { c.style.setProperty("--d", c.dataset.d); });
+      void p.offsetWidth;
+      p.classList.add("open");
+      $$(".px-lines path", p).forEach(function (l) { l.style.strokeDashoffset = 0; });
+      setTimeout(function () { $$(".px-c", p).forEach(function (c) { c.style.setProperty("--d", 0); }); }, 1600);
+    }
+    function show(k, focus) {
+      if (busy || px.dataset.on === k) return;
+      var cur = panels.filter(function (p) { return !p.hidden; })[0];
+      var next = panels.filter(function (p) { return p.dataset.k === k; })[0];
+      px.dataset.on = k;
+      tabs.forEach(function (t) {
+        var on = t.dataset.k === k;
+        t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
+        if (on && focus) t.focus();
+      });
+      if (still || !cur) { panels.forEach(function (p) { p.hidden = p !== next; p.classList.add("open"); }); measure(next); return; }
+      busy = true;
+      $$(".px-c", cur).forEach(function (c) { c.style.setProperty("--d2", c.dataset.d2); });
+      cur.classList.remove("open"); cur.classList.add("shut");
+      $$(".px-lines path", cur).forEach(function (l) { l.style.transitionDelay = "0ms"; l.style.strokeDashoffset = l.style.strokeDasharray; });
+      setTimeout(function () { cur.hidden = true; cur.classList.remove("shut"); open(next); busy = false; }, 520);
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t.dataset.k); });
+      t.addEventListener("keydown", function (e) {
+        var n = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+        if (n) { e.preventDefault(); show(tabs[(i + n + tabs.length) % tabs.length].dataset.k, true); }
+      });
+    });
+    $$(".px-c", px).forEach(function (c) {
+      c.addEventListener("pointermove", function (e) {
+        var r = c.getBoundingClientRect();
+        c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.y) + "px");
+      });
+      var lit = function (on) { return function () {
+        var l = c.closest(".px-p").querySelector('.px-lines path[data-n="' + c.dataset.n + '"]'); if (l) l.classList.toggle("lit", on);
+      }; };
+      c.addEventListener("pointerenter", lit(true)); c.addEventListener("pointerleave", lit(false));
+      c.addEventListener("focus", lit(true)); c.addEventListener("blur", lit(false));
+    });
+    var first = panels[0];
+    px.dataset.on = first.dataset.k;
+    if (still) { first.classList.add("open"); measure(first); }
+    else {
+      var io5 = new IntersectionObserver(function (en) {
+        if (en[0].isIntersecting) { io5.disconnect(); open(first); }
+      }, { threshold: 0.22 });
+      io5.observe(px.querySelector(".px-stage"));
+    }
+    var rt;
+    window.addEventListener("resize", function () {
+      clearTimeout(rt);
+      rt = setTimeout(function () { panels.forEach(function (p) { if (!p.hidden && p.classList.contains("open")) measure(p); }); }, 200);
+    });
+  });
+
   /* Before we speak: six questions */
   var E = $("[data-engage]");
   if (!E) return;

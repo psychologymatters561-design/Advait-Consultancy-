@@ -7,30 +7,14 @@ primary: real estate advisory and brand growth consultancy Delhi
 marker: Advait · New Delhi
 h1: Great assets are *built*, not bought.
 lede: A private practice with two disciplines: real estate advisory for those who hold land, and brand and growth for those who build companies.
-ctas: Explore the practices ↓|#two-practices-one-house|solid ; Start a conversation|/engage/|line
+ctas: Explore the practices ↓|#practices|solid ; Start a conversation|/engage/|line
 meta: Real estate · Brand & Growth · By appointment
 ---
-## Two practices. *One house.* {The house}
+## Two practices. *Choose one.* #practices {The house}
 
-!doors
+Tap a practice to open its services. Each one leads to its own page.
 
-## Real estate, read from *one side* of the table. [practice] #real-estate {Practice I}
-
-Choose who you are. We show only what applies to you.
-
-!reaud
-
-!method3
-
-!cta [Every real estate service](/services/), with how each one is paid.
-
-## Brands that are *trusted, found and chosen.* [ink] [practice] #brand-growth {Practice II}
-
-Seven disciplines, run as one system. Tap any part to see what it does.
-
-!growth
-
-!mcta
+!switch
 
 ## How we work. {Principles}
 
