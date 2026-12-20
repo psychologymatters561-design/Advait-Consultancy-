@@ -887,6 +887,103 @@ def c_proofmode():
     return "".join(out)
 
 
+# ---------- v7: the practice pages carry the home page's treatment ----------
+
+def stack_art(k):
+    if k == "re":
+        layers = [("Plan", "grid"), ("Market", "bars"), ("Permission", "stamp"), ("Title", "lines")]
+        cap = "A parcel, read layer by layer"
+    else:
+        layers = [("Revenue", "bars"), ("Search and ads", "lines"), ("Website", "grid"), ("Brand", "stamp")]
+        cap = "One system, built from the brand up"
+    plates = []
+    for i, (lab, tex) in enumerate(layers):
+        y = 84 + i * 82
+        off = (3 - i) * 62
+        r = f"M210 {y - 44} L340 {y} L210 {y + 44} L80 {y} Z"
+        if tex == "lines":
+            t = "".join(f'<path d="M{130 + j * 22} {y - 12 + j * 7.5} l40 14"/>' for j in range(5))
+        elif tex == "grid":
+            t = (f'<path d="M145 {y - 22} L275 {y + 22} M175 {y - 32} L305 {y + 12} M115 {y - 12} L245 {y + 32}'
+                 f' M245 {y - 32} L115 {y + 12} M275 {y - 22} L145 {y + 22} M305 {y - 12} L175 {y + 32}"/>')
+        elif tex == "bars":
+            t = "".join(f'<path d="M{150 + j * 30} {y + 14 - j * 4} v-{10 + j * 9}"/>' for j in range(5))
+        else:
+            t = f'<ellipse cx="210" cy="{y}" rx="34" ry="12"/><ellipse cx="210" cy="{y}" rx="18" ry="6"/>'
+        plates.append(
+            f'<g class="st-p" style="--off:{off}px;--i:{i}"><path class="st-face" d="{r}"/>'
+            f'<path class="st-edge" d="M80 {y} v10 L210 {y + 54} L340 {y + 10} v-10"/><g class="st-tex">{t}</g>'
+            f'<path class="st-lead" d="M340 {y} H392"/><text x="398" y="{y + 5}" class="st-l">{lab}</text></g>')
+    return (f'<figure class="hero-art rv"><svg viewBox="0 0 480 420" class="st" role="img" aria-label="{cap}">'
+            f'{"".join(reversed(plates))}</svg><figcaption>{cap}</figcaption></figure>')
+
+
+def standalone(sid, inner, cls="", wrap=True):
+    body = f'<div class="wrap">{inner}</div>' if wrap else inner
+    return (f'</div></section><section class="sec jsec {cls}" id="{sid}">{body}</section>'
+            '<section class="sec-void" hidden><div>')
+
+
+def px_single(k):
+    full = c_switch()
+    m = re.search(rf'<div class="px-p" role="tabpanel" id="pxp-{k}".*?</div></div>(?=<div class="px-p"|</div></div>$)', full, re.S)
+    panel = m.group(0).replace(" hidden>", ">", 1)
+    return f'<div class="px px-single" data-px data-single><div class="px-stage">{panel}</div></div>'
+
+
+def hub_problem(k):
+    eb, h, p, stats, svg = PAIN[k]
+    st = "".join(f'<div class="pn-s"><b><span data-count="{n.rstrip("%")}">{n.rstrip("%")}</span>{"%" if n.endswith("%") else ""}</b><span>{t}</span></div>' for n, t in stats)
+    return standalone("the-problem", f'<div class="pn"><div class="pn-txt"><p class="eyebrow rv">{eb}</p><h2 class="rv">{h}</h2>'
+                                     f'<p class="pn-p rv">{p}</p><div class="pn-st rv">{st}</div></div><div class="pn-fig rv">{svg}</div></div>')
+
+
+def hub_method(k):
+    steps = STEPS[k]
+    cards = "".join(f'<li class="mt-c"><span class="mt-n">{i + 1:02d}</span><svg class="mt-i" viewBox="0 0 24 24" aria-hidden="true"><path d="{d}"/></svg>'
+                    f'<h3>{n}</h3><p>{l}</p></li>' for i, (n, l, d) in enumerate(steps))
+    title = "From first call to <em>closing.</em>" if k == "re" else "From audit to <em>compounding.</em>"
+    inner = (f'<div class="mt" style="--steps:{len(steps)}"><div class="mt-pin"><div class="wrap mt-head"><p class="eyebrow">How it runs</p>'
+             f'<h2>{title}</h2><div class="mt-bar"><i></i></div></div><ol class="mt-track">{cards}</ol></div></div>')
+    return standalone("how-it-runs", inner, "mt-sec", wrap=False)
+
+
+def hub_hold(k):
+    eb, h, papers = HOLD[k]
+    pw = "".join(f'<div class="pw rv" style="--i:{i}">{x}</div>' for i, x in enumerate(papers))
+    return standalone("what-you-hold", f'<p class="eyebrow rv">{eb}</p><h2 class="rv">{h}</h2><div class="papers">{pw}</div>')
+
+
+def hub_proof(k):
+    out = c_proofmode()
+    m = re.search(rf'<div class="jv" data-k="{k}">(.*?)</div>(?=<div class="jv"|$)', out, re.S)
+    return m.group(1)
+
+
+def hub_close(k, sid):
+    eb, h, p, ctas = FINAL[k]
+    btn = " ".join(f'<a class="btn btn-{st}" href="{u}">{lb}</a>' for lb, u, st in ctas if u not in ("/services/", "/marketing/"))
+    if k == "re":
+        btn = '<a class="btn btn-solid" href="/engage/">Start a conversation →</a> ' + \
+              f'<a class="btn btn-line" href="https://wa.me/{WHATSAPP}?text=' + \
+              'Hello%20Advait.%20I%20would%20like%20to%20book%20a%20Ground%20Session." rel="noopener">WhatsApp</a>'
+        extra = '<div class="rchips">' + "".join(f'<a href="/regions/{s}/">{n}</a>' for s, n in REGIONS) + '</div>'
+    else:
+        extra = c_audit()
+    return standalone(sid, f'<div class="fin"><div class="fin-txt"><p class="eyebrow rv">{eb}</p><h2 class="rv">{h}</h2>'
+                           f'<p class="fin-p rv">{p}</p><div class="btns rv">{btn}</div></div><div class="fin-act rv">{extra}</div></div>')
+
+HUB_COMPONENTS = {}
+for _k in ("re", "mk"):
+    HUB_COMPONENTS[f"{_k}_exploded"] = (lambda k=_k: px_single(k))
+    HUB_COMPONENTS[f"{_k}_problem"] = (lambda k=_k: hub_problem(k))
+    HUB_COMPONENTS[f"{_k}_method"] = (lambda k=_k: hub_method(k))
+    HUB_COMPONENTS[f"{_k}_hold"] = (lambda k=_k: hub_hold(k))
+    HUB_COMPONENTS[f"{_k}_proof"] = (lambda k=_k: hub_proof(k))
+HUB_COMPONENTS["re_close"] = lambda: hub_close("re", "begin")
+HUB_COMPONENTS["mk_close"] = lambda: hub_close("mk", "growth-audit")
+
+
 COMPONENTS = {"switch": c_switch, "journey": c_journey, "closing": c_closing, "feemode": c_feemode, "proofmode": c_proofmode, "fees": c_fees, "regions": c_regions, "principal": c_principal, "study": c_study,
               "services": c_services, "regionlist": c_regionlist, "atlas": c_atlas, "engage": c_engage,
               "mfees": c_mfees, "bothfees": c_bothfees, "mservices": c_mservices, "principalm": c_principal_m,
@@ -895,6 +992,7 @@ COMPONENTS = {"switch": c_switch, "journey": c_journey, "closing": c_closing, "f
               "doors": c_doors, "reaud": c_reaud, "method3": c_method3, "growth": c_growth,
               "principles": c_principles, "feetabs": c_feetabs, "rchips": c_chipsregions,
               "principal2": c_principal2, "audit": c_audit}
+COMPONENTS.update(HUB_COMPONENTS)
 
 
 # ---------- body markup ----------
@@ -1266,9 +1364,14 @@ def hero(p):
     meta = f'<p class="hero-meta mono rv">{html.escape(p["meta"])}</p>' if p.get("meta") else ""
     lede = "".join(f'<p class="lede rv">{inline(x, p["path"])}</p>' for x in p.get("lede", "").split(" // ") if x)
     cls = "hero" if p["kind"] == "home" else "hero hero-in"
-    return (f'<section class="{cls}"><div class="wrap">{crumb}'
+    out = (f'<section class="{cls}"><div class="wrap">{crumb}'
             f'<p class="eyebrow rv">{html.escape(p["marker"])}</p>'
             f'<h1 class="rv">{inline(p["h1"], p["path"])}</h1>{lede}{ctas}{meta}</div></section>')
+    if p.get("art"):
+        out = out.replace('<div class="wrap">', '<div class="wrap hero-grid"><div class="hero-txt">', 1)
+        out = out.replace("</div></section>", f'</div>{stack_art(p["art"])}</div></section>', 1)
+        out = out.replace('class="hero hero-in"', 'class="hero hero-in hero-has-art"', 1)
+    return out
 
 
 def load(fp):

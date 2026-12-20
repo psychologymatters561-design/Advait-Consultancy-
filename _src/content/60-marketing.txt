@@ -7,40 +7,31 @@ crumb: Brand & Growth
 marker: Practice II · Brand & Growth
 h1: Brands that are *trusted, found and chosen*
 lede: Advait Brand & Growth is a brand and marketing consultancy in New Delhi. We build the strategy, identity, websites, search visibility and campaigns that turn attention into revenue, as one system.
-ctas: Get the free growth audit →|#growth-audit|solid ; See the services|#the-system|line
+ctas: Get the free growth audit →|#growth-audit|solid ; See the services|#services|line
+art: mk
 meta: Strategy · Identity · Websites · SEO, AEO, GEO · Performance · Consulting
 ---
-## The system. #the-system {Services}
+## Seven disciplines. *One system.* #services {Services}
 
-Seven disciplines, each a full service. Most companies need three of them working together, not seven run separately.
+Most companies need three of these working together, not seven run separately. Tap one to open its page.
 
-!growth
+!mk_exploded
 
-## How an engagement runs. {Method}
+!mk_problem
 
-!steps
-- Audit :: How you are found, seen and chosen today, against your competitors.
-- Position :: The promise only you can make, and the buyer it is for.
-- Build :: Identity, website and content, built on that promise.
-- Launch :: Search, AI visibility and paid media, measured by revenue.
-- Compound :: Monthly reviews. What works gets more; what does not is cut.
-!end
+!mk_method
 
-## How we work. {Principles}
+!mk_hold
 
-!principles
+## Proof, in numbers. #principles {Proof}
+
+!mk_proof
 
 We take one brand per category in each market, so we never sell your edge to a competitor.
 
-## Fees. {Fees}
+## Fees, in writing. #fees {Fees}
 
 !mfees
-
-## Start with a free growth audit. #growth-audit {Audit}
-
-Share your website or one product. We send back a written read of how your brand is found on Google and in AI answers, how it looks beside competitors, and what we would change first.
-
-!audit
 
 ## Questions. {FAQ}
 
@@ -57,4 +48,4 @@ Strategy, identity and websites are fixed-fee projects. Search, advertising and 
 You do. Domains, ad accounts, analytics, design files and content are in your name from the first day.
 !end
 
-!cta
+!mk_close

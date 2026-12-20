@@ -2,7 +2,7 @@
 
 Generated 2026-12-20 by `_src/build.py`.
 
-CSS + JS combined: 102.2 KB (budget 60 KB).
+CSS + JS combined: 105.5 KB (budget 60 KB).
 
 | Page | Type | Words in main | Primary keyword |
 |---|---|---:|---|
@@ -18,7 +18,7 @@ CSS + JS combined: 102.2 KB (budget 60 KB).
 | `/developers/signature-global/` | atlas | 1085 | Signature Global land acquisition |
 | `/disclaimer/` | page | 319 |  |
 | `/engage/` | page | 175 | land advisory consultation Delhi |
-| `/marketing/` | page | 741 | brand and growth consultancy India |
+| `/marketing/` | page | 816 | brand and growth consultancy India |
 | `/marketing/brand-identity/` | mservice | 359 | brand identity design agency India |
 | `/marketing/brand-strategy/` | mservice | 410 | brand strategy consultant India |
 | `/marketing/content/` | mservice | 353 | brand content and creative agency India |
@@ -44,7 +44,7 @@ CSS + JS combined: 102.2 KB (budget 60 KB).
 | `/regions/sohna/` | region | 921 | Sohna land |
 | `/regions/sonipat/` | region | 925 | Sonipat land investment |
 | `/regions/yamuna-expressway/` | region | 927 | Yamuna Expressway land |
-| `/services/` | page | 663 | independent real estate advisor Delhi NCR |
+| `/services/` | page | 1161 | independent real estate advisor Delhi NCR |
 | `/services/business-sites/` | service | 924 | factory site selection advisory North India |
 | `/services/family-land/` | service | 950 | ancestral land development |
 | `/services/income-assets/` | service | 921 | pre-leased commercial property advisor Gurugram |

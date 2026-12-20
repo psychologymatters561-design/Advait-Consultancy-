@@ -320,11 +320,12 @@ const CONFIG = {
   (function () {
     var px = $("[data-px]");
     if (!px) return;
+    var single = px.hasAttribute("data-single");
     var names = { re: "Real estate", mk: "Brand & Growth" };
     var pill = d.createElement("div");
     pill.className = "mode-pill"; pill.setAttribute("role", "group"); pill.setAttribute("aria-label", "Practice shown");
     pill.innerHTML = '<span class="mp-ind"></span><button type="button" data-k="re">Real estate</button><button type="button" data-k="mk">Brand &amp; Growth</button>';
-    d.body.appendChild(pill);
+    if (!single) d.body.appendChild(pill);
     function mark(k) { $$("button", pill).forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.k === k); }); pill.dataset.on = k; }
     mark(d.body.dataset.mode || "re");
     d.addEventListener("px:mode", function (e) { mark(e.detail); });
@@ -336,7 +337,7 @@ const CONFIG = {
     function frame() {
       ticking = false;
       var vh = window.innerHeight, pr = px.getBoundingClientRect(), fr = foot ? foot.getBoundingClientRect().y : 1e9;
-      pill.classList.toggle("on", pr.bottom < vh * 0.4 && fr > vh * 0.9);
+      if (!single) pill.classList.toggle("on", pr.bottom < vh * 0.4 && fr > vh * 0.9);
       if (env) env.style.setProperty("--sy", (window.scrollY * -0.08).toFixed(1) + "px");
       $$(".mt").forEach(function (m) {
         if (!m.offsetParent) return;

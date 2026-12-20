@@ -8,15 +8,28 @@ marker: Practice I · Real estate advisory
 h1: Real estate advisory, from *one side* of the table
 lede: Advait is an independent real estate advisor in New Delhi. We act for landowners, buyers, families and businesses across North India, and we are paid only by the client we act for.
 ctas: Start a conversation →|/engage/|solid ; See the fees|#fees|line
+art: re
 meta: Delhi NCR · Haryana · Western UP · Tricity · Himachal Pradesh
 ---
-## Who we advise. {Services}
+## Ten services. *One side of the table.* #services {Services}
 
-Choose who you are. Each service opens onto its full page.
+Tap a service to open its full page.
+
+!re_exploded
+
+!re_problem
+
+!re_method
+
+!re_hold
+
+## Who we advise. #who-we-advise {Audiences}
+
+Choose who you are. We show only what applies to you.
 
 !reaud
 
-## The method. {Method}
+## The three levers. #method {Method}
 
 Three levers move the value of land. Most of the market watches only the first.
 
@@ -30,7 +43,11 @@ Three levers move the value of land. Most of the market watches only the first.
 - Compound or exit :: Hold for the next generation, or release, decided with numbers.
 !end
 
-## Fees. #fees {Fees}
+## Proof, in numbers. #proof {Proof}
+
+!re_proof
+
+## Fees, in writing. #fees {Fees}
 
 One payer: the client we act for. Agreed in writing before work begins.
 
@@ -56,4 +73,4 @@ Yes, and only for the landowner. We compare joint development, collaboration and
 Delhi, Gurugram, Noida and Greater Noida, Faridabad, Sohna, Sonipat, Panipat, Karnal, the Chandigarh Tricity, the Yamuna Expressway and Himachal Pradesh.
 !end
 
-!cta
+!re_close
