@@ -1533,6 +1533,21 @@ def notes_pages():
     return out
 
 
+def doc_cta(p):
+    """A sticky offer beside long pages, shown on wide screens only."""
+    if p["kind"] == "mservice":
+        return ('<aside class="doc-cta"><div class="dc-card"><p class="eyebrow">Free growth audit</p>'
+                '<p class="dc-t">See how your brand is <em>found, seen and chosen.</em></p>'
+                '<p class="dc-l">A written read of where you stand today, and what we would change first.</p>'
+                f'<a class="btn btn-solid btn-sm" href="{MK_READ}">Get the free audit →</a>'
+                f'<a class="btn btn-line btn-sm" href="{wa(MK_WA)}" rel="noopener">WhatsApp</a></div></aside>')
+    return ('<aside class="doc-cta"><div class="dc-card"><p class="eyebrow">Ground Session · ₹15,000</p>'
+            '<p class="dc-t">Bring the land. <em>Leave with a plan.</em></p>'
+            '<p class="dc-l">60 to 75 minutes on your land, your paper and your options. Credited in full against any mandate.</p>'
+            '<a class="btn btn-solid btn-sm" href="/engage/">Start a conversation →</a>'
+            f'<a class="btn btn-line btn-sm" href="{wa("Hello Advait. I would like to book a Ground Session.")}" rel="noopener">WhatsApp</a></div></aside>')
+
+
 def main():
     contours()
     rays()
@@ -1544,7 +1559,9 @@ def main():
             heads = re.findall(r'<section class="[^"]*" id="([^"]+)"><div class="wrap"><h2 class="rv">(.*?)</h2>', body)
             toc = "".join(f'<li><a href="#{i}">{re.sub("<[^>]+>", "", t)}</a></li>' for i, t in heads)
             body = (f'<div class="doc wrap"><aside class="toc"><p class="toc-h">On this page</p><ol>{toc}</ol></aside>'
-                    f'<div class="doc-body">{body}</div></div>')
+                    f'<div class="doc-body">{body}</div>{doc_cta(p)}</div>')
+        if p["kind"] in ("service", "mservice"):
+            p.setdefault("art", "mk" if p["kind"] == "mservice" else "re")
         main_html = (cine(p) if p["kind"] == "home" else hero(p)) + "\n" + body
         doc = page_html(p, main_html)
         fp = out_path(p["path"])
