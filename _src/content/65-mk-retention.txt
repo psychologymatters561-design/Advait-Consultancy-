@@ -1,0 +1,105 @@
+path: /marketing/retention/
+kind: mservice
+updated: 2026-12-20
+title: WhatsApp Commerce, CRM and Repeat Sales | Advait
+desc: WhatsApp commerce, lead tracking and repeat purchase for Indian brands: order updates, follow-ups, a simple CRM, reviews and the second sale.
+primary: WhatsApp marketing and CRM for brands India
+crumbs: Marketing|/marketing/
+crumb: Retention and sales systems
+marker: Retention and sales systems
+h1: The first order pays for the ad. The second order is where the profit is.
+lede: Most brands spend everything on winning a buyer and nothing on keeping them. We set up the follow-ups, the lead tracking and the review requests that turn one order into a customer, on the app your buyers already use.
+---
+## When makers call us about this. {The problem first}
+
+The money is usually already in the business. It is leaking out after the first contact.
+
+!cells 3
+- Enquiries that nobody called back.
+- Buyers who reached the payment page and left.
+- Order updates sent by hand, or not at all.
+- Happy customers who never left a review.
+- Unhappy customers who left one in public.
+- No list of past buyers to speak to again.
+!end
+
+> Every lead deserves an answer the same day. Most brands lose more sales to silence than to price.
+
+## WhatsApp commerce. {WhatsApp}
+
+In India, the buyer's phone is already open on WhatsApp. We use it properly, through the official business platform, not a personal number.
+
+- **Order and delivery updates**, sent automatically, so the buyer is never left wondering.
+- **Abandoned orders followed up politely**, once, with the answer to the doubt that usually stops people.
+- **A catalogue and quick replies** for the questions buyers ask every day.
+- **Broadcasts only to people who said yes.** Messages to people who did not ask for them get brands blocked and reported.
+
+## Lead tracking and CRM. {Leads}
+
+Where products sell after a conversation, every enquiry needs a home: who it is, where they came from, what they asked, and when they were last called.
+
+!div two
+!div col
+### What we set up
+- One place for every lead and its source.
+- Follow-up reminders for the sales team.
+- Simple stages, from enquiry to order.
+- Weekly numbers: leads, calls, orders.
+!/div
+!div col
+### What we keep in mind
+- Simple enough that the team actually uses it.
+- Connected to the website and the ad forms.
+- Owned by you, in your account.
+- Built on the tools you already pay for, where possible.
+!/div
+!/div
+
+## Reviews and the second sale. {Repeat purchase}
+
+Reviews do the selling for the next buyer. Repeat orders do the earning.
+
+We ask for reviews at the right moment, after delivery and after first use, not before. Buyers who are unhappy are heard privately first, so problems are fixed before they become public complaints. Then we plan the second sale: care tips, refills, accessories, the next size up, and a referral offer for customers who genuinely want to recommend you.
+
+## What we do, and what we don't. {Scope}
+
+!div two
+!div col
+### We do
+- WhatsApp ordering, updates and follow-ups.
+- Lead tracking and a simple CRM.
+- Review requests and reply guidelines.
+- Repeat purchase and referral offers.
+!/div
+!div col
+### We don't
+- Message people who never agreed to hear from you.
+- Buy contact lists.
+- Post fake reviews or remove honest ones.
+- Lock your customer data in a tool you cannot leave.
+!/div
+!/div
+
+## What changes in the numbers. {The effect}
+
+Retention work rarely looks dramatic in a single week. It shows in the numbers that matter over months: more enquiries answered the same day, fewer abandoned orders, more reviews on the product page, and buyers who come back without an ad having to find them again. Each of these lowers what it costs to win an order, which is the number that decides whether direct selling pays.
+
+## Where this sits in the method. {The method}
+
+Every engagement follows the same order: read the product, choose the hero, write the page, build it, then launch and learn. Retention is one part of that road. Most clients start with the free Product Read and add services as the hero product begins to sell. [See every marketing service](/marketing/#every-marketing-service).
+
+## How it is paid. {Fees}
+
+Set-up is a fixed fee, agreed in writing before work begins. Running the follow-ups and reporting sits inside the monthly growth fee. Platform charges for WhatsApp messages are paid by you, directly.
+
+!mfees
+
+## Questions to ask before you hire anyone for this. {Questions}
+
+- Will messages go only to people who agreed to receive them?
+- Is the WhatsApp account an official business account in your name?
+- Who answers a lead at nine at night?
+- Will your sales team actually use the system?
+- Can you take your customer list with you if you leave?
+
+!cta

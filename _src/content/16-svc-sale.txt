@@ -1,0 +1,89 @@
+path: /services/sale-mandates/
+kind: service
+updated: 2026-12-20
+title: Land and Property Sale Mandates, North India | Advait
+desc: Sell-side mandates for landowners and owners of income assets in North India: price read, phased sale, buyer screening and negotiation, for the owner.
+primary: sell agricultural land in phases advisor
+crumbs: Real estate|/services/
+crumb: Sale mandates
+marker: Sale mandates
+h1: Sale mandates: selling land and property, for the owner alone
+lede: Sometimes the right answer is to sell. When it is, most owners hand the job to whoever brings the first buyer, and the land is priced by someone paid to close. We run the sale for the owner: what to sell, in what order, to whom, and on what terms.
+---
+## When owners call us about this. {The problem first}
+
+Most sale mandates begin with a holding that has become a burden, or a family that has decided it is time.
+
+!cells 3
+- A large parcel, too big for any single buyer at a fair price.
+- Part of the land already leased, the rest waiting.
+- Brokers quoting numbers with no evidence behind them.
+- A developer's offer that arrived before anyone else knew the land was available.
+- Heirs who agree to sell, but not on the price.
+- An income building whose tenant makes it easy to sell, and easy to undersell.
+!end
+
+> The first offer is usually the buyer's price. A sale run properly finds the owner's.
+
+## First, whether to sell at all. {The question before the sale}
+
+Before we sell anything, we read whether selling is the right answer. Land that is about to gain access, or a permission, is often worth more in a year than today. A joint development may return more than a sale. A lease may pay the family while the corridor matures.
+
+If selling now is the wrong answer, we say so, and the mandate becomes a plan to hold or design instead. If selling is right, we say that plainly too, and run it properly.
+
+## How a sale is run. {The method}
+
+!steps
+- Read the price :: Registered sales nearby, circle rates, asking prices and what is coming to the area, read together. You hear our number before any buyer hears yours.
+- Phase the land :: A large parcel rarely sells well in one piece. We decide which part to sell first, often the part whose sale lifts the value of what remains, and what to keep for later.
+- Prepare the papers :: Title chain, revenue records, mutation, encumbrance and any permissions, checked with your lawyers before buyers ask. Gaps found late cost price.
+- Prepare the information :: One clear information pack: the land, its access, its permissions, its paper, and the logic of its value. Serious buyers decide faster when the reading is done for them.
+- Find and screen buyers :: Developers, warehousing and industrial users, institutions, family investors and end users, approached quietly. We test their ability to pay before their interest.
+- Negotiate and close :: Price, payment schedule, conditions and the agreement, negotiated for you, with your lawyers drafting. Payment security comes before signatures.
+!end
+
+## Phased sales. {Phasing}
+
+Owners of large holdings often ask whether to sell everything at once. Usually, the answer is no.
+
+A phased sale lets the first sale set a price the rest can follow. The land sold first can bring the road, the utilities or the activity that makes the remaining land worth more. Land that is already leased can be sold as an income asset to a different kind of buyer, at a different price, from the land that is vacant.
+
+We plan phases around the land itself: its frontage, its access, its permissions, and what each kind of buyer needs. The plan is written down, so the family can see why each piece is sold when it is.
+
+## Income assets for sale. {Leased property}
+
+A building or land with a tenant is valued on its rent, its lease and the tenant's strength, not only on its location. We read the lease as a buyer would: lock-in, escalation, security deposit, maintenance, and the tenant's own position. Then we present it to the buyers who value income most, and negotiate on the yield, not on the rate per square foot.
+
+## What we do. {Our work}
+
+- Read the price from evidence, before any number is spoken.
+- Advise on whether to sell, lease, develop jointly or hold.
+- Plan the phasing of large holdings.
+- Prepare the information pack with your lawyers' paper checks.
+- Approach and screen buyers quietly.
+- Negotiate price, schedule and conditions for the owner.
+- Coordinate the agreement and registration with your lawyers.
+
+## What we don't do. {Limits}
+
+- We do not act for the buyer in the same transaction, and we do not take a fee from both sides.
+- We do not list your land on public portals unless you ask us to.
+- We do not give legal or tax advice. Your lawyers and accountants do; we work alongside them.
+- We do not promise a price. We show you the evidence for one.
+
+## How it's paid. {Fees}
+
+A sale mandate is paid by the owner, as a percentage of the transaction value, agreed in writing before work begins. It is never paid by the buyer.
+
+!fees
+
+## Questions to ask before you sign with anyone to sell. {Before you sign}
+
+- Who pays them: you, the buyer, or both?
+- What evidence is their price based on?
+- Should the land be sold in one piece, or in phases, and why?
+- Are the papers ready before buyers start asking?
+- How will they check that a buyer can actually pay?
+- What happens to the land that is not sold first?
+
+!cta Bring us the holding. We will tell you first whether to sell it at all.

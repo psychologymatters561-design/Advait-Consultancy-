@@ -1,11 +1,12 @@
 path: /services/
-title: Independent Real Estate Advisor, Delhi NCR | Advait Services
-desc: Independent real estate and land advisory for Delhi NCR and North India: landowner counsel, acquisition, permission, value design, family land, NRI land.
+updated: 2026-12-20
+title: Real Estate Advisory Services, Delhi NCR | Advait
+desc: Independent real estate and land advisory for Delhi NCR and North India: landowner counsel, sale mandates, acquisition, income assets and business sites.
 primary: independent real estate advisor Delhi NCR
-crumb: Services
-marker: Services
+crumb: Real estate
+marker: Practice I · Real estate
 h1: Independent land and real estate advisory, Delhi NCR and North India
-lede: We are an independent real estate advisor for families who hold land, or intend to. Six kinds of work, one payer: you.
+lede: We are an independent real estate advisor for families who hold land, people who buy and sell it, and businesses that need a site. Fourteen services, one payer: the client we act for.
 ---
 ## When families call us. {The problem first}
 
@@ -13,22 +14,24 @@ Families call about a problem, not a product. Land without a plan. A developer a
 
 Bring us the problem. We work it until we find the best answer, including when the best answer is to do nothing.
 
-## The six services. {Services}
+## Every real estate service. {Services}
 
-!services
+Four groups, from the land a family already holds to the site a business needs next. Every card opens onto the full service.
+
+!catre
 
 Every service rests on the same method: read what reaches the land, secure what it may become, and design what it should become. [Read the approach](/approach/).
 
 ## How we are paid. {Fees}
 
-We are paid only by the client. Never by a seller, a builder or a developer.
+We are paid only by the client we act for. Never by the other side of a deal, and never by a developer whose project we are asked to judge.
 
 !fees
 
 ## What we will not do. {Limits}
 
 - We do not sell, list, price or promote any developer's project or unit.
-- We do not take a fee from the other side of any transaction.
+- We do not take a fee from both sides of any transaction.
 - We do not give legal or tax advice. We work alongside your lawyers and accountants.
 - We do not promise returns, and we do not design for quick exits.
 

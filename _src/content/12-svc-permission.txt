@@ -3,7 +3,7 @@ kind: service
 title: Change of Land Use in Haryana, CLU & Section 80 | Advait
 desc: Permission strategy for land: change of land use in Haryana, non-agricultural declaration under Section 80 in UP, and Section 118 in Himachal.
 primary: change of land use Haryana
-crumbs: Services|/services/
+crumbs: Real estate|/services/
 crumb: Permission
 marker: Permission
 h1: Change of land use in Haryana, and permission across North India

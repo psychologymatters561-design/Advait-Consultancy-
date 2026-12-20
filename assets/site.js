@@ -105,6 +105,88 @@ const CONFIG = {
     });
   });
 
+  /* the house: draw the line that becomes two practices */
+  $$("[data-prac]").forEach(function (el) {
+    if (reduce || !("IntersectionObserver" in window)) { el.classList.add("in"); return; }
+    var o = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { el.classList.add("in"); o.disconnect(); } }, { threshold: 0.2 });
+    o.observe(el);
+  });
+
+  /* scroll work shared by the catalogues and the chain; one rAF, written only on change */
+  var onScroll = [];
+  var queued = false;
+  var runScroll = function () { queued = false; onScroll.forEach(function (f) { f(); }); };
+  var queue = function () { if (!queued) { queued = true; requestAnimationFrame(runScroll); } };
+  window.addEventListener("scroll", queue, { passive: true });
+  window.addEventListener("resize", queue);
+
+  /* catalogues: which group, which service, how far */
+  $$("[data-cat]").forEach(function (cat) {
+    var groups = $$("[data-cat-group]", cat), links = $$("[data-cat-link]", cat), cards = $$(".svc", cat);
+    var num = $("[data-cat-n]", cat), prog = $("[data-cat-prog]", cat), cur = $("[data-cat-cur]", cat);
+    var last = -1, lastG = -1;
+    var update = function () {
+      var r = cat.getBoundingClientRect();
+      if (r.bottom < 0 || r.y > innerHeight) return;
+      var line = innerHeight * 0.55, k = 0, g = 0;
+      for (var i = 0; i < cards.length; i++) { if (cards[i].getBoundingClientRect().y < line) k = i; else break; }
+      for (var j = 0; j < groups.length; j++) { if (groups[j].getBoundingClientRect().y < line) g = j; }
+      if (k !== last) {
+        last = k;
+        if (num) num.textContent = (k + 1 < 10 ? "0" : "") + (k + 1);
+        if (prog) prog.style.width = ((k + 1) / cards.length * 100) + "%";
+      }
+      if (g !== lastG) {
+        lastG = g;
+        links.forEach(function (l, i) { l.classList.toggle("on", i === g); });
+        if (cur && groups[g]) cur.textContent = groups[g].getAttribute("data-name");
+      }
+    };
+    onScroll.push(update); update();
+  });
+
+  /* the chain: four hands between maker and buyer fall away as you scroll */
+  $$("[data-chain]").forEach(function (ch) {
+    if (reduce) { ch.classList.add("done"); ch.style.setProperty("--p", "1"); return; }
+    ch.classList.add("live");
+    var lastP = -1;
+    var update = function () {
+      var r = ch.getBoundingClientRect(), span = r.height - innerHeight * 0.8;
+      if (r.bottom < -50 || r.y > innerHeight + 50) return;
+      var p = span > 0 ? (innerHeight * 0.16 - r.y) / span : 1;
+      p = Math.min(1, Math.max(0, p));
+      p = p * p * (3 - 2 * p);
+      p = Math.round(p * 1000) / 1000;
+      if (p === lastP) return;
+      lastP = p;
+      ch.style.setProperty("--p", p);
+      ch.classList.toggle("struck", p > 0.18);
+    };
+    onScroll.push(update); update();
+  });
+
+  /* Product Read form: Web3Forms when set, otherwise a prefilled WhatsApp message */
+  $$("form[data-mform]").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var st = $("[data-status]", f);
+      var missing = $$("[required]", f).filter(function (i) { return !i.value.trim(); });
+      if (missing.length) {
+        st.textContent = missing.length === 1 ? "One field is still empty." : missing.length + " fields are still empty.";
+        missing[0].focus(); return;
+      }
+      var v = function (k) { return f.elements[k].value.trim(); };
+      var msg = "Hello Advait. I would like a free read of one product.\nName: " + v("name") + "\nBrand: " + v("brand") +
+        "\nProduct: " + v("product") + "\nSells today through: " + v("channel") + "\nWhatsApp: " + v("phone");
+      if (!isSet(CONFIG.WEB3FORMS_KEY)) { window.open(waFallback(st, msg), "_blank", "noopener"); return; }
+      st.textContent = "Sending…";
+      send({ subject: "Product Read: " + v("brand"), from_name: "advaitconsultancy.in", name: v("name"), brand: v("brand"),
+        product: v("product"), channel: v("channel"), phone: v("phone") }).then(function (ok) {
+        if (ok) { st.textContent = "Received. We will reply on WhatsApp with your read."; f.reset(); } else { waFallback(st, msg); }
+      });
+    });
+  });
+
   /* Before we speak: six questions */
   var E = $("[data-engage]");
   if (!E) return;

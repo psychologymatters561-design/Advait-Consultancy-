@@ -2,11 +2,11 @@
 
 Generated 2026-10-12 by `_src/build.py`.
 
-CSS + JS combined: 45.8 KB (budget 60 KB).
+CSS + JS combined: 59.9 KB (budget 60 KB).
 
 | Page | Type | Words in main | Primary keyword |
 |---|---|---:|---|
-| `/` | home | 1572 | land advisory services North India |
+| `/` | home | 3760 | real estate advisory and marketing consultancy Delhi |
 | `/404.html` | 404 | 69 |  |
 | `/approach/` | page | 1055 | land value design |
 | `/circle/` | page | 318 | Advait Capital |
@@ -16,8 +16,14 @@ CSS + JS combined: 45.8 KB (budget 60 KB).
 | `/developers/m3m/` | atlas | 1079 | M3M land acquisition |
 | `/developers/max-estates/` | atlas | 1041 | Max Estates land acquisition |
 | `/developers/signature-global/` | atlas | 1070 | Signature Global land acquisition |
-| `/disclaimer/` | page | 261 |  |
+| `/disclaimer/` | page | 320 |  |
 | `/engage/` | page | 184 | land advisory consultation Delhi |
+| `/marketing/` | page | 2360 | marketing consultancy for manufacturers India |
+| `/marketing/advertising/` | mservice | 837 | Meta ads agency for manufacturers India |
+| `/marketing/creative/` | mservice | 857 | ad creative and product video for brands India |
+| `/marketing/retention/` | mservice | 815 | WhatsApp marketing and CRM for brands India |
+| `/marketing/strategy/` | mservice | 1076 | brand strategy for manufacturers India |
+| `/marketing/websites/` | mservice | 862 | D2C website design for manufacturers |
 | `/privacy/` | page | 281 |  |
 | `/regions/` | page | 274 | land investment North India |
 | `/regions/delhi/` | region | 955 | land investment Delhi |
@@ -31,13 +37,17 @@ CSS + JS combined: 45.8 KB (budget 60 KB).
 | `/regions/sohna/` | region | 918 | Sohna land |
 | `/regions/sonipat/` | region | 922 | Sonipat land investment |
 | `/regions/yamuna-expressway/` | region | 921 | Yamuna Expressway land |
-| `/services/` | page | 392 | independent real estate advisor Delhi NCR |
-| `/services/family-land/` | service | 938 | ancestral land development |
-| `/services/land-acquisition/` | service | 900 | land due diligence India |
-| `/services/landowner-advisory/` | service | 1155 | joint development agreement landowner |
-| `/services/nri-land/` | service | 916 | NRI land investment India advisor |
-| `/services/permission/` | service | 980 | change of land use Haryana |
-| `/services/value-design/` | service | 906 | resort land investment near Delhi |
+| `/services/` | page | 1102 | independent real estate advisor Delhi NCR |
+| `/services/business-sites/` | service | 941 | factory site selection advisory North India |
+| `/services/family-land/` | service | 939 | ancestral land development |
+| `/services/income-assets/` | service | 940 | pre-leased commercial property advisor Gurugram |
+| `/services/land-acquisition/` | service | 901 | land due diligence India |
+| `/services/landowner-advisory/` | service | 1156 | joint development agreement landowner |
+| `/services/nri-land/` | service | 917 | NRI land investment India advisor |
+| `/services/permission/` | service | 981 | change of land use Haryana |
+| `/services/residential-investment/` | service | 905 | independent property advisor for buyers Gurugram |
+| `/services/sale-mandates/` | service | 986 | sell agricultural land in phases advisor |
+| `/services/value-design/` | service | 907 | resort land investment near Delhi |
 
 ## TODO-VERIFY
 
@@ -78,6 +88,16 @@ Each fact below is published with its source and date, and carries a `<!-- TODO-
 - NDI Rules: NRI may transfer agricultural land only to a person resident in India who is an Indian citizen
 - RBI repatriation of property sale proceeds; USD 1 million per financial year from NRO; Form 15CA/15CB
 - POA executed abroad: attestation or apostille, then adjudication and stamping within the state's time limit
+
+### `/services/income-assets/`
+- Common lease structures in NCR commercial leasing; confirm current market norms before citing figures
+- SEBI small and medium REIT framework, 2024; confirm current status before citing
+
+### `/services/residential-investment/`
+- RERA 2016 registration and disclosure requirements; confirm state portal details
+
+### `/services/business-sites/`
+- State industrial authority plot transfer and implementation conditions, Haryana and UP; confirm current rules
 
 ### `/regions/gurugram/`
 - Dwarka Expressway Haryana section opened March 2024

@@ -25,6 +25,17 @@ SERVICES = [
     ("value-design", "Value design", "What the land should become, who runs it, and how it is governed."),
     ("family-land", "Family land", "Stewardship of inherited and multi-heir holdings."),
     ("nri-land", "NRI land counsel", "Land counsel for NRIs from North Indian families."),
+    ("sale-mandates", "Sale mandates", "Phased sale of land and income assets, run for the owner."),
+    ("income-assets", "Income assets", "Pre-leased offices, retail and warehouses, read for the buyer."),
+    ("residential-investment", "Residential investment", "Buyer-side counsel on high-rise and residential holdings."),
+    ("business-sites", "Business sites", "Factory, warehouse and office sites: where, lease or own, and on what terms."),
+]
+MKT = [
+    ("strategy", "Strategy and brand", "Positioning, the hero product, the offer and the identity."),
+    ("websites", "Websites that sell", "Direct-to-customer websites, landing pages and search visibility."),
+    ("advertising", "Advertising", "Meta and Google ads, and lead generation for high-ticket products."),
+    ("creative", "Creative", "Ad creatives, product films, social content and sales material."),
+    ("retention", "Retention and sales systems", "WhatsApp commerce, lead tracking and the second sale."),
 ]
 REGIONS = [
     ("gurugram", "Gurugram"), ("delhi", "Delhi"), ("noida-greater-noida", "Noida / Greater Noida"),
@@ -47,6 +58,12 @@ STRIP = [
 DEVS = [("dlf", "DLF"), ("godrej-properties", "Godrej Properties"), ("m3m", "M3M"),
         ("signature-global", "Signature Global"), ("max-estates", "Max Estates")]
 
+FEES_M = [
+    ("Product Read", "Free", "One product, read in writing. No obligation, no follow-up pitch."),
+    ("Strategy and build", "Fixed fee", "Quoted per project. Agreed in writing before work begins."),
+    ("Growth", "Monthly", "Ads, creative and the weekly read. No long lock-in."),
+    ("Ad spend", "Yours, direct", "Paid from your card to Meta or Google. Never marked up."),
+]
 FEES = [
     ("Ground Session", "₹15,000", "60–75 minutes. Credited in full against any mandate."),
     ("Land Value Brief", "from ₹75,000", "One parcel, read properly. Credited."),
@@ -57,15 +74,188 @@ FEES = [
 PRINCIPAL = [
     "I have worked in real estate since 2021 — Delhi, Gurugram, Noida, Faridabad, Panipat, Panchkula. I watched families hold the right land for years and do nothing with it, waiting for someone else's expressway to give it a value.",
     "Land is the one asset in India most people own without a plan. Advait exists to give it one: read where the country is building, secure what the land is allowed to become, and design something on it worth travelling to.",
+    "Alongside land, I built a product brand of my own and sold it online, directly, at a price no marketplace would have allowed. That is where the marketing practice comes from. The website is the salesman: if it communicates well, it sells. If it only looks good, it doesn't.",
     "I have acted for investors under power of attorney. Their names stay with them, as yours would. Discretion here is not a policy. It is the service.",
     "We will not be the right counsel for most people who write to us. That is not a posture. It is how the work stays good.",
 ]
 
-FOOT_LINE = "If you are holding a problem with land — or the patience to do it properly — <em>we should speak.</em>"
+PRINCIPAL_M = [
+    "Before I offered this to anyone, I built a product brand of my own and sold it online, directly, at a price a marketplace would never have allowed. That taught me the idea this practice is built on: the website is the salesman. If it communicates well, it sells. If it only looks good, it doesn't.",
+    "Most manufacturers I meet make something better than the way it is sold. The product is honest. The selling is borrowed from a distributor, a dealer or a listing that looks like every other.",
+    "I take one product at a time, because one product done properly teaches more than ten done loosely. I work with few brands, one per category in a market, and I keep their numbers to myself.",
+    "Advait means not-two. In land, the owner and the asset are one. Here it means the maker and the buyer, with nobody in between.",
+]
+
+# Each item: (name, one line, bullets, url, link text)
+CATALOGUE = {
+    "re": ("Practice I · Real estate", [
+        ("For those who hold land",
+         "Land that has waited, a developer at the door, heirs who disagree, a permission that will not move.",
+         [
+             ("Landowner advisory", "Joint development, collaboration or outright sale, weighed for the owner alone.",
+              ["Developer offers read and compared side by side", "Revenue share against area share, in numbers",
+               "Approvals and timeline risk mapped before you sign", "Terms negotiated for the landowner only"],
+              "/services/landowner-advisory/", "Read the service"),
+             ("Permission", "What the land may become, and the cleanest route to it, with your lawyers.",
+              ["Change of land use routes in Haryana", "Non-agricultural declaration in Uttar Pradesh",
+               "Lease and joint structures where sale is restricted", "Approvals sequence and file readiness"],
+              "/services/permission/", "Read the service"),
+             ("Value design", "What the land should become, who runs it, and how the family stays in control.",
+              ["Purpose tested against the arithmetic first", "Light stays, gathering and sport grounds",
+               "Operator selection and agreements", "Governance the next generation can run"],
+              "/services/value-design/", "Read the service"),
+             ("Family land", "Inherited and multi-heir holdings, brought to one map and one plan.",
+              ["Every parcel and paper in one place", "Each heir's options set out evenly",
+               "Coordinated with the family's own lawyers", "A plan to hold, design, divide or sell"],
+              "/services/family-land/", "Read the service"),
+             ("Sale mandates", "When selling is the right answer: land and income assets sold in phases, for the owner.",
+              ["A price read before any number is spoken", "Phasing that keeps the strongest land for later",
+               "Information pack and a screened buyer list", "Offers negotiated, papers ready before buyers arrive"],
+              "/services/sale-mandates/", "Read the service"),
+         ]),
+        ("For those who buy and invest",
+         "Capital that is ready, and a market where every option looks like someone else's sales pitch.",
+         [
+             ("Land acquisition", "Land sourced to your brief, read layer by layer before you commit.",
+              ["Parcels sourced against a written brief", "Records and title checked with counsel",
+               "Ceiling, zoning and access verified", "Structure and stamp duty planned with your accountant"],
+              "/services/land-acquisition/", "Read the service"),
+             ("Income assets", "Pre-leased offices, retail and warehouses, read for the tenant, the lease and the exit.",
+              ["Tenant strength and lock-in read properly", "Rent escalation and yield on your real cost",
+               "Building, title and approvals diligence", "A resale view before you buy"],
+              "/services/income-assets/", "Read the service"),
+             ("Residential investment", "High-rise and residential holdings, judged from the buyer's side only.",
+              ["Developer track record and project registration read", "Launch price against resale evidence",
+               "Payment plan and delivery risk", "When to hold, and when to sell"],
+              "/services/residential-investment/", "Read the service"),
+             ("NRI land counsel", "Land in India for families who live abroad, handled without guesswork.",
+              ["What NRIs may and may not hold", "Power of attorney done properly",
+               "Repatriation of sale proceeds, with your CA", "One point of contact on the ground"],
+              "/services/nri-land/", "Read the service"),
+         ]),
+        ("For businesses",
+         "A factory, a warehouse or an office: where it should be, and whether to lease or own.",
+         [
+             ("Business sites", "Location, lease-or-own and terms for factories, warehouses and offices.",
+              ["Shortlist by access, labour and approvals", "Lease against ownership, compared in numbers",
+               "Industrial authority plots and their transfer rules", "Lease terms negotiated for the occupier"],
+              "/services/business-sites/", "Read the service"),
+             ("Holdings review", "Every property a family or business owns, read as one portfolio.",
+              ["What each holding earns and costs", "What to hold, design, lease or sell",
+               "Paper gaps found before they become disputes", "A written plan, in order of priority"],
+              "/engage/", "Start with six questions"),
+         ]),
+        ("Research and second opinions",
+         "Before any mandate, the reading. Much of it is published, so you can judge the counsel first.",
+         [
+             ("Ground Session", "Sixty to seventy-five minutes on your land, your paper and your options.",
+              ["On the land, at your premises, or by video", "Your problem read honestly, including \"wait\"",
+               "Fee credited in full against any mandate"],
+              "/engage/", "Before we speak"),
+             ("Land Value Brief", "One parcel, read properly, in writing: access, permission and purpose.",
+              ["What reaches the land, and what is only announced", "What it may become, and the route",
+               "What it should become, tested against the arithmetic"],
+              "/approach/", "Read the approach"),
+             ("Corridor research", "Sourced notes on infrastructure and land, and a working desk for master plans.",
+              ["Corridor Notes, data-led and dated", "The Corridor Desk for reading sectors",
+               "The Developer Atlas, from the landowner's side"],
+              "/notes/", "Read the notes"),
+         ]),
+    ]),
+    "mk": ("Practice II · Marketing", [
+        ("Strategy and brand",
+         "Before a single ad: what you are selling, to whom, at what price, and why it is better.",
+         [
+             ("Brand strategy and positioning", "The one thing your brand stands for, said so a buyer believes it.",
+              ["The buyer your product is truly for", "The promise only you can make",
+               "Proof that makes the promise believable", "Words your sales team can repeat"],
+              "/marketing/strategy/", "Read the service"),
+             ("Hero product and offer", "One product chosen to lead, priced and packaged to sell direct.",
+              ["The product with the margin and the story", "Price set so dealers are not undercut",
+               "Bundles, warranty and trial terms that remove doubt", "The offer tested before money is spent"],
+              "/marketing/strategy/#the-hero-product", "Read the service"),
+             ("Market and competitor reads", "What buyers already believe, and what your competitors' ads are doing.",
+              ["Competitor ads read from the public ad library", "Marketplace reviews mined for real objections",
+               "Price ladders across the category", "Gaps nobody is speaking to"],
+              "/marketing/strategy/#market-and-competitor-reads", "Read the service"),
+             ("Brand identity", "Name, mark, type and colour that look like a brand people trust.",
+              ["Naming, when the product needs its own name", "Logo, type and colour system",
+               "Packaging and label direction", "A short brand book your team can follow"],
+              "/marketing/strategy/#brand-identity", "Read the service"),
+         ]),
+        ("Websites that sell",
+         "The website is the salesman. We write it to close, then build it to load fast on any phone.",
+         [
+             ("Direct-to-customer websites", "A store for your hero product on your own domain, written to sell.",
+              ["Copy written before design, around the buyer's doubts", "Payment, cash on delivery and WhatsApp ordering",
+               "Reviews, warranty and delivery promises where doubt arises", "Fast on the phones your buyers actually use"],
+              "/marketing/websites/", "Read the service"),
+             ("Campaign landing pages", "One page for one ad, one offer and one action.",
+              ["A page matched to each campaign's promise", "Forms and WhatsApp paths for enquiries",
+               "Variants tested against each other", "Tracking that shows which page earned the order"],
+              "/marketing/websites/#campaign-landing-pages", "Read the service"),
+             ("Search and AI visibility", "Found on Google, and in the answers AI assistants give.",
+              ["Technical search health, fixed at the root", "Pages for what buyers actually search",
+               "Structured data so machines read you correctly", "Local presence for factory and showroom"],
+              "/marketing/websites/#search-and-ai-visibility", "Read the service"),
+         ]),
+        ("Advertising",
+         "Ads that stop the right person, not everyone, and a weekly read of what the money did.",
+         [
+             ("Meta ads", "Facebook and Instagram campaigns built around the hero product.",
+              ["Creative, copy and audiences planned together", "Test budgets first, scale only what sells",
+               "Retargeting for the buyer who left", "Pixel and conversion tracking set up properly"],
+              "/marketing/advertising/", "Read the service"),
+             ("Google Search and Shopping", "Ads in front of people already searching for what you make.",
+              ["Search campaigns on buying intent", "Shopping feeds for product listings",
+               "Waste cut weekly from search terms", "Budgets split by what returns orders"],
+              "/marketing/advertising/#google-search-and-shopping", "Read the service"),
+             ("Lead generation", "For high-ticket and business-to-business products that sell after a conversation.",
+              ["Lead forms that ask the qualifying questions", "Every lead answered fast, on WhatsApp",
+               "Leads scored so the sales team calls the right ones first", "Cost per real conversation, not per click"],
+              "/marketing/advertising/#lead-generation", "Read the service"),
+         ]),
+        ("Creative",
+         "The pictures, films and words that do the selling before anyone reads the page.",
+         [
+             ("Ad creatives and product films", "Images and short films that show why your product is better.",
+              ["Hooks written for the first three seconds", "Product films and demonstrations",
+               "Many variants, so the market chooses the winner", "Made in weeks, not months"],
+              "/marketing/creative/", "Read the service"),
+             ("Social content", "A steady, believable presence where your buyers already spend time.",
+              ["A monthly plan tied to what is selling", "Posts, reels and stories in your voice",
+               "Customer stories, with their consent", "Answers to the questions buyers keep asking"],
+              "/marketing/creative/#social-content", "Read the service"),
+             ("Pitch decks and sales material", "Decks, catalogues and leave-behinds for dealers, buyers and partners.",
+              ["Dealer and distributor presentations", "Catalogues and product sheets",
+               "Investor and partner decks", "One story, told the same way everywhere"],
+              "/marketing/creative/#pitch-decks-and-sales-material", "Read the service"),
+         ]),
+        ("Retention and sales systems",
+         "The first order pays for the ad. The second order is where the profit is.",
+         [
+             ("WhatsApp commerce", "Ordering, confirmations and follow-ups on the app your buyers already use.",
+              ["Order and delivery updates on WhatsApp", "Abandoned orders followed up politely",
+               "Catalogue and quick replies for common questions", "Broadcasts only to people who said yes"],
+              "/marketing/retention/", "Read the service"),
+             ("Lead tracking and CRM", "Every enquiry recorded, followed and counted, so none goes quiet.",
+              ["One place for every lead and its source", "Follow-up reminders for the sales team",
+               "Weekly numbers: leads, calls, orders", "Simple enough that it is actually used"],
+              "/marketing/retention/#lead-tracking-and-crm", "Read the service"),
+             ("Reviews and the second sale", "Reviews that answer doubt, and buyers who come back.",
+              ["Reviews asked for at the right moment", "Unhappy buyers heard before they post",
+               "Care tips, refills and accessories offered", "Referrals from customers who mean it"],
+              "/marketing/retention/#reviews-and-the-second-sale", "Read the service"),
+         ]),
+    ]),
+}
+
+FOOT_LINE = "If you hold land, or make something worth selling direct, <em>we should speak.</em>"
 CLOSE_LINE = "Found something here that touches your land? Bring us the problem; we'll work out the best answer."
 LEGAL = ("Advait Consultancy publishes general information on this site. It is not investment, legal or tax advice, "
          "and no advisory relationship exists until a mandate is signed. Illustrations show logic, not forecasts. "
-         "Real estate is illiquid and its value can fall. Nothing here is an offer or solicitation to invest.")
+         "Real estate is illiquid and its value can fall. Advertising results vary and are never promised. "
+         "Nothing here is an offer or solicitation to invest.")
 
 BANNED = ["luxury", "luxurious", "premium", "exclusive", "elite", "ultra", "world-class", "best-in-class", "best",
           "top", "leading", "#1", "guaranteed", "assured", "high returns", "ROI", "hot", "prime", "dream", "booking",
@@ -104,20 +294,47 @@ def inline(s, page):
     return re.sub(r"\{tv:([^}]*)\}", tv, s)
 
 
-def btns(primary=True, wa_text="Hello Advait. I would like to bring a question about land."):
+MK_WA = "Hello Advait. I would like a free read of one of my products."
+MK_READ = "/marketing/#send-us-one-product"
+
+
+def btns(primary=True, wa_text="Hello Advait. I would like to bring a question about land.", mk=False):
+    if mk:
+        return (f'<a class="btn btn-solid" href="{MK_READ}">Send us one product →</a>'
+                f' <a class="btn btn-line" href="{wa(MK_WA)}" data-wa="{html.escape(MK_WA)}">Write on WhatsApp</a>')
     out = '<a class="btn btn-solid" href="/engage/">Before we speak →</a>'
     return out + f' <a class="btn btn-line" href="{wa(wa_text)}" data-wa="{html.escape(wa_text)}">Write on WhatsApp</a>'
 
 
 # ---------- components ----------
 
-def c_fees():
-    cells = "".join(
+def fee_cells(rows):
+    return "".join(
         f'<div class="fee"><p class="mono">{n}</p><p class="fee-fig">{f}</p><p class="small">{t}</p></div>'
-        for n, f, t in FEES)
-    return (f'<div class="cells c4 rv">{cells}</div>'
+        for n, f, t in rows)
+
+
+def c_fees():
+    return (f'<div class="cells c4 rv">{fee_cells(FEES)}</div>'
             '<div class="honest rv"><p class="mono">The honest version</p>'
-            '<p>Yes, the mandate fee is a percentage. The difference is who pays it: only you, agreed in writing, before we begin.</p></div>')
+            '<p>Yes, the mandate fee is a percentage. The difference is who pays it: only our client, agreed in writing, before we begin.</p></div>')
+
+
+def c_mfees():
+    return (f'<div class="cells c4 rv">{fee_cells(FEES_M)}</div>'
+            '<div class="honest rv"><p class="mono">Why there is no price list</p>'
+            '<p>A mattress and a cooktop do not cost the same to sell. You get one written number before any work begins, and it does not move.</p></div>')
+
+
+def c_bothfees():
+    return ('<div class="fees2">'
+            '<div class="fees2-col"><p class="mono fees2-h">I · Real estate</p>'
+            f'<div class="cells c2 rv">{fee_cells(FEES)}</div>'
+            '<div class="honest rv"><p class="mono">The honest version</p><p>The mandate fee is a percentage. The difference is who pays it: only our client, agreed in writing, before we begin.</p></div></div>'
+            '<div class="fees2-col"><p class="mono fees2-h">II · Marketing</p>'
+            f'<div class="cells c2 rv">{fee_cells(FEES_M)}</div>'
+            '<div class="honest rv"><p class="mono">Why there is no price list</p><p>Every product costs something different to sell. You get one written number first, and it does not move.</p></div></div>'
+            '</div>')
 
 
 def c_regions():
@@ -147,6 +364,94 @@ def c_services():
     return f'<div class="cells c3 rv">{cells}</div>'
 
 
+def c_mservices():
+    cells = "".join(f'<a class="card" href="/marketing/{s}/"><p class="mono">{i:02d}</p><h3>{n}</h3><p>{d}</p><span class="arrow">Read →</span></a>'
+                    for i, (s, n, d) in enumerate(MKT, 1))
+    return f'<div class="cells c3 rv">{cells}</div>'
+
+
+def c_principal_m():
+    return ('<div class="note-grid rv"><figure class="portrait">'
+            '<img src="/assets/arjun-dixit.webp" alt="Arjun Dixit, Principal of Advait, New Delhi" width="640" height="640" loading="lazy" decoding="async"></figure>'
+            '<div class="letter">' + "".join(f"<p>{x}</p>" for x in PRINCIPAL_M) +
+            '<p class="sign">Arjun Dixit · Principal · New Delhi</p></div></div>')
+
+
+def c_catalogue(key):
+    label, groups = CATALOGUE[key]
+    total = sum(len(g[2]) for g in groups)
+    nav, body, n = [], [], 0
+    for gi, (gname, gdesc, items) in enumerate(groups):
+        letter = "ABCDEFG"[gi]
+        gid = f"{key}-{slug(gname)}"
+        nav.append(f'<li><a href="#{gid}" data-cat-link><span class="mono">{letter}</span>{gname}</a></li>')
+        cards = []
+        for k, (name, line, bullets, url, cta) in enumerate(items):
+            n += 1
+            lis = "".join(f"<li>{inline(b, '/')}</li>" for b in bullets)
+            link_ = f'<a class="svc-a" href="{url}">{cta} →</a>' if url else ""
+            cards.append(f'<article class="svc rv" style="--i:{k}" data-n="{n:02d}">'
+                         f'<p class="svc-n mono">{n:02d}</p><h3>{inline(name, "/")}</h3>'
+                         f'<p class="svc-l">{inline(line, "/")}</p><ul class="svc-b">{lis}</ul>{link_}</article>')
+        body.append(f'<div class="cat-group" id="{gid}" data-cat-group data-name="{html.escape(gname)}">'
+                    f'<div class="cat-gh rv"><p class="mono"><span>{letter}</span> · {gname}</p><p class="cat-gd">{inline(gdesc, "/")}</p></div>'
+                    f'<div class="cat-grid">{"".join(cards)}</div></div>')
+    return (f'<div class="cat cat-{key}" data-cat>'
+            f'<aside class="cat-side"><p class="mono cat-kick">{label}</p>'
+            f'<p class="cat-count" aria-hidden="true"><span data-cat-n>01</span><i>/ {total:02d}</i></p>'
+            f'<p class="cat-cur" data-cat-cur aria-hidden="true">{groups[0][0]}</p>'
+            f'<ol class="cat-nav" role="list">{"".join(nav)}</ol>'
+            '<div class="cat-prog" aria-hidden="true"><span data-cat-prog></span></div></aside>'
+            f'<div class="cat-main">{"".join(body)}</div></div>')
+
+
+def c_practices():
+    re_n = sum(len(g[2]) for g in CATALOGUE["re"][1])
+    mk_n = sum(len(g[2]) for g in CATALOGUE["mk"][1])
+    return ('<div class="prac" data-prac>'
+            '<svg class="prac-line" viewBox="0 0 1000 120" preserveAspectRatio="none" fill="none" aria-hidden="true">'
+            '<path pathLength="1" d="M500 0 V40 C500 80 250 70 250 120"/><path pathLength="1" d="M500 0 V40 C500 80 750 70 750 120"/></svg>'
+            '<div class="prac-grid">'
+            '<a class="prac-card rv" href="#real-estate" style="--i:0"><p class="mono">Practice I · Real estate</p>'
+            '<h3>Land and property, read from one side of the table.</h3>'
+            '<p>For families who hold land, people who buy and sell it, and businesses that need a site.</p>'
+            f'<p class="prac-n mono">{re_n} services · four groups</p><span class="arrow">See every real estate service ↓</span></a>'
+            '<a class="prac-card prac-ink rv" href="#marketing" style="--i:1"><p class="mono">Practice II · Marketing</p>'
+            '<h3>Products, sold direct, with nobody in between.</h3>'
+            '<p>For manufacturers and brand owners who make something well and want it to sell.</p>'
+            f'<p class="prac-n mono">{mk_n} services · five groups</p><span class="arrow">See every marketing service ↓</span></a>'
+            '</div></div>')
+
+
+def c_chain():
+    nodes = [("Your factory", "end"), ("Distributor", "mid"), ("Wholesaler", "mid"), ("Dealer", "mid"),
+             ("Marketplace", "mid"), ("Your customer", "end")]
+    lis = "".join(f'<li class="ch-{k}"><span class="ch-dot"></span><span class="ch-t">{t}</span></li>' for t, k in nodes)
+    return ('<div class="chain" data-chain><div class="chain-stick">'
+            f'<ol class="chain-row" role="list">{lis}</ol>'
+            '<div class="chain-cap"><p class="ch-a">Four hands between you and the person who uses what you make. Each one takes margin, and none of them explains why yours is better.</p>'
+            '<p class="ch-b">One line. Your product, your price, your story, told directly to the buyer.</p></div>'
+            '</div></div>')
+
+
+def c_mform():
+    return ('<form class="mform rv" data-mform novalidate>'
+            '<div class="mform-grid">'
+            '<label><span class="mono">Your name</span><input name="name" autocomplete="name" required></label>'
+            '<label><span class="mono">Brand</span><input name="brand" autocomplete="organization" required></label>'
+            '<label class="wide"><span class="mono">One product, with a link if it sells online</span><input name="product" required></label>'
+            '<label><span class="mono">WhatsApp number</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>'
+            '<label><span class="mono">Where it sells today</span><select name="channel"><option>Dealers and distributors</option><option>Amazon or Flipkart</option><option>Our own website</option><option>A mix of these</option><option>Not selling yet</option></select></label>'
+            '</div>'
+            '<div class="btns"><button class="btn btn-solid" type="submit">Send for a free read →</button>'
+            f'<a class="btn btn-line" href="{wa(MK_WA)}" data-wa="{html.escape(MK_WA)}">Write on WhatsApp</a></div>'
+            '<p class="small" data-status role="status">We reply on WhatsApp. Your details are used for this read and nothing else.</p></form>')
+
+
+def c_mcta():
+    return f'<div class="cta-block rv"><div class="btns">{btns(mk=True)}</div></div>'
+
+
 def c_regionlist():
     cells = "".join(f'<a class="card" href="/regions/{s}/"><span class="mono">{i:02d}</span><h3>{n}</h3><span class="arrow">Read →</span></a>'
                     for i, (s, n) in enumerate(REGIONS, 1))
@@ -171,7 +476,10 @@ def c_engage():
 
 
 COMPONENTS = {"fees": c_fees, "regions": c_regions, "principal": c_principal, "study": c_study,
-              "services": c_services, "regionlist": c_regionlist, "atlas": c_atlas, "engage": c_engage}
+              "services": c_services, "regionlist": c_regionlist, "atlas": c_atlas, "engage": c_engage,
+              "mfees": c_mfees, "bothfees": c_bothfees, "mservices": c_mservices, "principalm": c_principal_m,
+              "practices": c_practices, "chain": c_chain, "mform": c_mform, "mcta": c_mcta,
+              "catre": lambda: c_catalogue("re"), "catmk": lambda: c_catalogue("mk")}
 
 
 # ---------- body markup ----------
@@ -214,8 +522,11 @@ def render(body, page):
                 out.append("</div></section>")
             m = re.match(r"## (.+?)(?:\s*\{(.+)\})?$", ln)
             title, marker = m.group(1), m.group(2)
-            if marker and marker.startswith("KM "):
+            if marker and marker.startswith(("KM ", "Nº")):
                 km = marker
+            elif page.startswith("/marketing/"):
+                state["km"] += 1
+                km = f"Nº {state['km']:02d} · {marker or title}"
             else:
                 state["km"] += 18
                 km = f"KM {state['km']:03d} · {marker or title}"
@@ -223,7 +534,15 @@ def render(body, page):
             cls = "sec"
             if "[circle]" in title:
                 title = title.replace("[circle]", "").strip(); cls += " sec-circle"
-            out.append(f'<section class="{cls}" id="{slug(title)}"><div class="wrap">'
+            if "[ink]" in title:
+                title = title.replace("[ink]", "").strip(); cls += " sec-ink"
+            if "[practice]" in title:
+                title = title.replace("[practice]", "").strip(); cls += " sec-practice"
+            sid_override = None
+            mm = re.search(r"\s*#([a-z0-9-]+)$", title)
+            if mm:
+                sid_override = mm.group(1); title = title[:mm.start()].strip()
+            out.append(f'<section class="{cls}" id="{sid_override or slug(title)}"><div class="wrap">'
                        f'<p class="km rv">{html.escape(km)}</p><h2 class="rv">{inline(title, page)}</h2>')
             state["open"] = True
             i += 1; continue
@@ -320,7 +639,7 @@ def render(body, page):
                 out.append(f'<p class="note rv">{inline(arg, page)}</p>')
             elif name == "cta":
                 line = f'<p class="cta-line">{inline(arg, page)}</p>' if arg else ""
-                out.append(f'<div class="cta-block rv">{line}<div class="btns">{btns()}</div></div>')
+                out.append(f'<div class="cta-block rv">{line}<div class="btns">{btns(mk=page.startswith("/marketing/"))}</div></div>')
             elif name == "close":
                 out.append(f'<div class="cta-block rv"><p class="cta-line">{CLOSE_LINE}</p><div class="btns">{btns()}</div></div>')
             elif name in COMPONENTS:
@@ -339,36 +658,44 @@ def render(body, page):
 # ---------- page shell ----------
 
 def nav(path, on_video=False):
-    items = [("Approach", "/approach/"), ("Services", "/services/"), ("Regions", "/regions/"),
-             ("Thinking", "/notes/"), ("Circle", "/circle/")]
+    items = [("Approach", "/approach/"), ("Real estate", "/services/"), ("Marketing", "/marketing/"),
+             ("Regions", "/regions/"), ("Thinking", "/notes/"), ("Circle", "/circle/")]
     lis = "".join(
         f'<li><a href="{u}"{" aria-current=\"page\"" if path.startswith(u) else ""}>{n}</a></li>' for n, u in items)
+    if path.startswith("/marketing/"):
+        cta_u, cta_l = MK_READ, "Send us one product"
+    else:
+        cta_u, cta_l = "/engage/", "Before we speak"
     return (
         '<a class="skip" href="#main">Skip to content</a>'
         f'<header class="nav{" on-video" if on_video else ""}"><div class="wrap nav-in">'
         '<a class="brand" href="/" aria-label="Advait, home">Advait</a>'
         f'<nav class="nav-menu" id="menu" aria-label="Primary"><ul role="list">{lis}'
-        '<li class="menu-cta"><a href="/engage/">Before we speak →</a></li></ul></nav>'
+        f'<li class="menu-cta"><a href="{cta_u}">{cta_l} →</a></li></ul></nav>'
         '<span class="clock mono" data-clock>New Delhi · IST</span>'
-        '<a class="btn btn-solid btn-sm nav-cta" href="/engage/">Before we speak</a>'
+        f'<a class="btn btn-solid btn-sm nav-cta" href="{cta_u}">{cta_l}</a>'
         '<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>'
         "</div></header>")
 
 
-def footer():
+def footer(path="/"):
+    mk = path.startswith("/marketing/")
     svc = "".join(f'<li><a href="/services/{s}/">{n}</a></li>' for s, n, _ in SERVICES)
+    msv = "".join(f'<li><a href="/marketing/{s}/">{n}</a></li>' for s, n, _ in MKT)
     reg = "".join(f'<li><a href="/regions/{s}/">{n}</a></li>' for s, n in REGIONS)
     practice = [("Approach", "/approach/"), ("The Circle", "/circle/"), ("Developer Atlas", "/developers/"),
                 ("Corridor Desk", "/desk/"), ("Notes", "/notes/"), ("Before we speak", "/engage/"),
                 ("Privacy", "/privacy/"), ("Disclaimer", "/disclaimer/")]
     pr = "".join(f'<li><a href="{u}">{n}</a></li>' for n, u in practice)
-    t = "Hello Advait. I would like to speak about land."
+    t = MK_WA if mk else "Hello Advait. I would like to speak about land."
+    dock_u, dock_l = (MK_READ, "Send one product") if mk else ("/engage/", "Before we speak")
     return (
         '<footer class="foot"><div class="wrap">'
         f'<p class="foot-line">{FOOT_LINE}</p>'
-        f'<div class="btns">{btns()}<a class="btn btn-line" href="mailto:{EMAIL}">{EMAIL}</a></div>'
+        f'<div class="btns">{btns(mk=mk)}<a class="btn btn-line" href="mailto:{EMAIL}">{EMAIL}</a></div>'
         '<div class="foot-cols">'
-        f'<div><p class="mono">Services</p><ul role="list"><li><a href="/services/">All services</a></li>{svc}</ul></div>'
+        f'<div><p class="mono">Real estate</p><ul role="list"><li><a href="/services/">All real estate services</a></li>{svc}</ul></div>'
+        f'<div><p class="mono">Marketing</p><ul role="list"><li><a href="/marketing/">All marketing services</a></li>{msv}</ul></div>'
         f'<div><p class="mono">Regions</p><ul role="list"><li><a href="/regions/">All regions</a></li>{reg}</ul></div>'
         f'<div><p class="mono">Practice</p><ul role="list">{pr}</ul></div>'
         "</div>"
@@ -376,7 +703,7 @@ def footer():
         '<div class="foot-base"><p class="small">© 2026 Advait Consultancy · Arjun Dixit, Principal · New Delhi · By appointment · Paid only by the client</p>'
         '<button class="theme-btn" type="button" data-theme-toggle aria-pressed="false">Dark paper</button></div>'
         "</div></footer>"
-        '<div class="dock"><a class="btn btn-solid" href="/engage/">Before we speak</a>'
+        f'<div class="dock"><a class="btn btn-solid" href="{dock_u}">{dock_l}</a>'
         f'<a class="btn btn-line" href="{wa(t)}" data-wa="{t}">WhatsApp</a></div>')
 
 
@@ -388,7 +715,7 @@ def org():
         "@type": "ProfessionalService", "@id": ORG_ID, "name": "Advait", "legalName": "Advait Consultancy",
         "alternateName": "Advait Consultancy, New Delhi", "url": SITE + "/", "email": EMAIL,
         "telephone": "+91-96506-50178", "image": OG, "logo": SITE + "/favicon.svg",
-        "description": "A private land value-design practice in New Delhi. Advisory and research on land across North India, paid only by the client.",
+        "description": "A private practice in New Delhi with two disciplines: real estate and land advisory across North India, and direct-to-customer marketing for manufacturers. Paid only by the client.",
         "slogan": "Great assets are built, not bought.",
         "founder": {"@type": "Person", "name": "Arjun Dixit", "jobTitle": "Principal", "image": SITE + "/assets/arjun-dixit.jpg",
                     "worksFor": {"@id": ORG_ID}, "address": {"@type": "PostalAddress", "addressLocality": "New Delhi", "addressCountry": "IN"}},
@@ -396,7 +723,8 @@ def org():
         "areaServed": [{"@type": "Place", "name": n} for n, _ in STRIP],
         "knowsAbout": ["Land advisory", "Joint development agreements", "Change of land use in Haryana",
                        "Section 80 UP Revenue Code 2006", "Section 118 HP Tenancy and Land Reforms Act",
-                       "Agri-tourism and farm stays", "Family land stewardship", "NRI land counsel"],
+                       "Agri-tourism and farm stays", "Family land stewardship", "NRI land counsel",
+                       "Direct-to-customer marketing", "D2C website design", "Meta advertising", "Brand strategy"],
     }
 
 
@@ -420,6 +748,11 @@ def jsonld(p):
                    "url": url, "description": p["desc"], "provider": {"@id": ORG_ID},
                    "areaServed": [{"@type": "Place", "name": n} for n, _ in STRIP]},
                   crumbs_ld(p, crumbs)]
+    elif kind == "mservice":
+        graph += [{"@type": "Service", "name": p["h1_plain"], "serviceType": p.get("crumb", p["h1_plain"]),
+                   "url": url, "description": p["desc"], "provider": {"@id": ORG_ID},
+                   "areaServed": {"@type": "Country", "name": "India"}},
+                  crumbs_ld(p, crumbs)]
     elif kind == "atlas":
         graph += [{"@type": "Article", "headline": p["h1_plain"], "description": p["desc"], "url": url,
                    "mainEntityOfPage": url, "datePublished": TODAY, "dateModified": TODAY, "inLanguage": "en-IN",
@@ -427,7 +760,7 @@ def jsonld(p):
                   crumbs_ld(p, crumbs)]
     else:
         graph += [{"@type": "WebPage", "name": p["title"], "url": url, "description": p["desc"],
-                   "inLanguage": "en-IN", "isPartOf": {"@id": SITE + "/#site"}, "dateModified": TODAY}]
+                   "inLanguage": "en-IN", "isPartOf": {"@id": SITE + "/#site"}, "dateModified": p.get("updated", TODAY)}]
         if p["crumbs"] or kind != "page" or p["path"] != "/":
             graph.append(crumbs_ld(p, crumbs))
     if kind != "home":
@@ -486,12 +819,12 @@ def page_html(p, main):
 <script type="application/ld+json">{jsonld(p)}</script>
 <script src="/assets/site.js?v={asset_v('site.js')}" defer></script>{home_head(p)}
 </head>
-<body class="k-{p['kind']}">
+<body class="k-{p['kind']}{' w-mk' if p['path'].startswith('/marketing/') else ''}">
 {nav(p['path'], p['kind'] == 'home')}
 <main id="main">
 {main}
 </main>
-{footer()}
+{footer(p['path'])}
 </body>
 </html>
 """
@@ -513,7 +846,7 @@ def hero(p):
     lede = "".join(f'<p class="lede rv">{inline(x, p["path"])}</p>' for x in p.get("lede", "").split(" // ") if x)
     cls = "hero" if p["kind"] == "home" else "hero hero-in"
     return (f'<section class="{cls}"><div class="wrap">{crumb}'
-            f'<p class="km rv">KM 000 · {html.escape(p["marker"])}</p>'
+            f'<p class="km rv">{"Nº 00" if p["path"].startswith("/marketing/") else "KM 000"} · {html.escape(p["marker"])}</p>'
             f'<h1 class="rv">{inline(p["h1"], p["path"])}</h1>{lede}{ctas}{meta}</div></section>')
 
 
@@ -588,6 +921,17 @@ def cine(p):
 </section>"""
 
 
+def rays():
+    """Marketing motif: lines from the left edge converging on one point, the direct line."""
+    lines = []
+    for k in range(25):
+        y = 40 + k * 38
+        lines.append(f'<path d="M0 {y} L1000 500"/>')
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none" stroke="#000" stroke-width="1.4">'
+           + "".join(lines) + '<circle cx="1000" cy="500" r="9" fill="#000"/></svg>')
+    (ROOT / "assets" / "rays.svg").write_text(svg + "\n")
+
+
 def contour_paths():
     """Hand-irregular contour rings, like a survey sheet. Inner ring first."""
     paths = []
@@ -626,6 +970,7 @@ def words(doc):
 
 def main():
     contours()
+    rays()
     pages = [load(fp) for fp in sorted(CONTENT.glob("*.txt"))]
     built = {}
     for p in pages:
@@ -639,13 +984,14 @@ def main():
 
     # sitemap: every built page plus the existing notes and desk
     urls = [path for path, (p, _) in built.items() if p["kind"] != "404"]
+    upd = {path: p.get("updated", TODAY) for path, (p, _) in built.items()}
     for fp in sorted(list((ROOT / "notes").rglob("index.html")) + [ROOT / "desk" / "index.html"]):
         urls.append("/" + str(fp.parent.relative_to(ROOT)) + "/")
     order = lambda u: (u != "/", u.count("/"), u)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in sorted(set(urls), key=order):
         pr = "1.0" if u == "/" else ("0.8" if u.count("/") <= 2 else "0.6")
-        sm.append(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority></url>")
+        sm.append(f"  <url><loc>{SITE}{u}</loc><lastmod>{upd.get(u, TODAY)}</lastmod><priority>{pr}</priority></url>")
     sm.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(sm) + "\n")
 
@@ -686,7 +1032,7 @@ def qa(built, urls):
                 problems.append(f"{path}: broken link {href}")
         w = words(doc)
         report.append((path, p["kind"], w, p.get("primary", "")))
-        ranges = {"service": (900, 1400), "region": (900, 1300), "atlas": (1000, 1600)}
+        ranges = {"service": (900, 1400), "region": (900, 1300), "atlas": (1000, 1600), "mservice": (800, 1400)}
         if p["kind"] in ranges:
             lo, hi = ranges[p["kind"]]
             if not lo <= w <= hi:
@@ -696,6 +1042,9 @@ def qa(built, urls):
     for m in ban_re.finditer(re.sub(r"best answer", "", js_copy)):
         problems.append(f"site.js copy: banned word '{m.group(1)}'")
     size = sum((ROOT / "assets" / f).stat().st_size for f in ("site.css", "site.js", "hero.js"))
+    for path, (p, doc) in built.items():
+        if "\u2014" in re.sub(r"<!--.*?-->", "", doc) and p.get("updated") == "2026-12-20" and path.startswith("/marketing/"):
+            problems.append(f"{path}: em dash in new marketing copy")
 
     lines = ["# Build report", "", f"Generated {TODAY} by `_src/build.py`.", "",
              f"CSS + JS combined: {size/1024:.1f} KB (budget 60 KB).", "",

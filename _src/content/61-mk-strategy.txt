@@ -1,0 +1,116 @@
+path: /marketing/strategy/
+kind: mservice
+updated: 2026-12-20
+title: Brand Strategy and Positioning for Manufacturers | Advait
+desc: Brand strategy for Indian manufacturers: positioning, the hero product and offer, competitor reads from the ad library, and a brand identity buyers trust.
+primary: brand strategy for manufacturers India
+crumbs: Marketing|/marketing/
+crumb: Strategy and brand
+marker: Strategy and brand
+h1: Strategy and brand, before a single rupee goes to ads
+lede: Most marketing money is lost before the first ad runs, because nobody decided what the product stands for, who it is for, and why it costs what it costs. We settle those four questions first, in writing, with you.
+---
+## When makers call us about this. {The problem first}
+
+Makers rarely ask for strategy. They ask for ads, or a website, and then wonder why neither sells.
+
+!cells 3
+- Ten products, and no single one the brand is known for.
+- A better product than the market leader, at a lower price, and still losing.
+- A brand name that sounds like every other in the category.
+- Dealers who say the product is good but "doesn't move".
+- A sales team that describes the product a different way every time.
+- Ads that get attention from people who will never buy.
+!end
+
+> If you cannot say in one sentence why your product is better, no ad can say it for you.
+
+## Brand strategy and positioning. {Positioning}
+
+Positioning is the one thing your brand stands for in the buyer's mind. It is not a slogan. It is a choice about what to be known for, and what to give up.
+
+We begin with the buyer, not the brand. Who uses your product, what problem they feel, what they have already tried, and what they were disappointed by. Then we find the promise only you can make, because of how you make the product, what it is made of, or how long it lasts. Finally, we collect the proof that makes the promise believable: tests, certifications, warranties, factory process, the years you have been making it.
+
+What you receive is short and usable. A page that names the buyer, the promise, the proof and the words to say it with, so the website, the ads, the dealers and your sales team all tell the same story.
+
+## The hero product. {Hero product and offer}
+
+We do not start with the catalogue. We start with one product, chosen to lead.
+
+A hero product usually has four things: a healthy margin, a story that can be told in one breath, few returns, and a buyer who can choose it without visiting a showroom. It is often not your bestseller through dealers. It is the product whose quality is easiest to show and hardest for a buyer to find elsewhere.
+
+Then we design the offer around it, because the offer is part of the product:
+
+- **Price.** Set for direct sale without undercutting the dealers who already carry you.
+- **Packaging of the offer.** Bundles, sizes and accessories that raise the order value without discounting.
+- **Removing doubt.** Warranty terms, trial periods, easy returns and cash on delivery, chosen for what this buyer fears.
+- **Proof at the point of purchase.** What the buyer must see just before paying: reviews, certifications, a demonstration.
+
+We test the offer in small ways before real money is spent: a landing page, a few ad variants, a conversation with dealers. The market is allowed to correct us early, when it is cheap.
+
+## Market and competitor reads. {Reading the market}
+
+Your competitors' advertising is public. Every ad a brand runs on Facebook and Instagram can be seen in Meta's ad library, along with how long it has been running. Ads that run for months are usually the ones that sell.
+
+We read that library for your category, along with marketplace reviews, which are the most honest record of what buyers loved and what disappointed them. One-star reviews of a competitor are a list of the objections your page must answer.
+
+!div two
+!div col
+### What we read
+- Competitor ads and how long each has run.
+- Marketplace reviews, good and bad.
+- Price ladders across the category.
+- The questions buyers ask in comments and forums.
+!/div
+!div col
+### What you get
+- The claims every competitor already makes.
+- The claims nobody is making yet.
+- The objections your page must answer.
+- Where your price sits, and how to defend it.
+!/div
+!/div
+
+## Brand identity. {Identity}
+
+When a product sells direct, the brand has to do what the shop counter used to do: make a stranger trust it.
+
+Where your product needs its own name, we name it, and check that the name is free to use as a domain and on social platforms before you fall in love with it. We design the mark, choose the type and colour, and set the rules for photographs, so that the website, the packaging and the ads look like one brand. Where the label or box is part of the sale, we give packaging direction to your printer.
+
+You receive a short brand book: what the brand looks like, how it sounds, and what it never does. Short enough that your team will actually use it.
+
+## What we do, and what we don't. {Scope}
+
+!div two
+!div col
+### We do
+- Positioning, written down and agreed.
+- The hero product and its offer.
+- Market and competitor reads.
+- Naming, identity and a brand book.
+- Packaging direction for your printer.
+!/div
+!div col
+### We don't
+- Trademark filings. Your lawyer files; we brief them.
+- Strategy decks that never meet a customer.
+- Ten brands at once in the same category.
+- Claims your product cannot prove.
+!/div
+!/div
+
+## How it is paid. {Fees}
+
+Strategy is a fixed fee, quoted for the project and agreed in writing before work begins. It starts with the free Product Read, so you see how we think before you pay anything.
+
+!mfees
+
+## Questions to ask before you hire anyone for this. {Questions}
+
+- Will they name one buyer, or say the product is for everyone?
+- Do they read your competitors' ads and reviews before writing a word?
+- Will the strategy fit on one page your sales team can repeat?
+- Do they test the offer before asking you to spend on ads?
+- Who owns the brand files at the end? (It should be you.)
+
+!cta

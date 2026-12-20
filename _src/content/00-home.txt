@@ -1,15 +1,22 @@
 path: /
 kind: home
-title: Advait | Land Advisory & Land Value Design, North India
-desc: Advait is a private land value-design practice in New Delhi. Independent land advisory across North India, paid only by the client. By appointment.
-primary: land advisory services North India
-marker: Land value design
+updated: 2026-12-20
+title: Advait | Real Estate Advisory and D2C Marketing, Delhi
+desc: A private practice in New Delhi: independent real estate and land advisory across North India, and direct-to-customer marketing for manufacturers.
+primary: real estate advisory and marketing consultancy Delhi
+marker: Real estate · Marketing
 h1: Great assets are *built*, not bought.
-lede: Advait reads where India is building, secures what land is allowed to become, and designs what it should become — for the families who hold it. Bring us the problem; we work until we find the best answer. Paid by our client. Never by the seller.
-ctas: Before we speak →|/engage/|solid ; Read the approach|/approach/|line
-meta: North India · One side of the table · Our office is the land
+lede: Advait is a private practice in New Delhi with two disciplines: real estate counsel for the families who hold land, and marketing for the makers who want to sell direct. Bring us the problem; we work until we find the best answer. Paid only by our client, never by the other side.
+ctas: See both practices ↓|#one-house-two-practices|solid ; Before we speak|/engage/|line
+meta: Real estate · Marketing · One side of the table
 ---
-## Most conversations begin with a problem, not a purchase. {KM 009 · The problem first}
+## One house. Two practices. {KM 009 · The house}
+
+Advait means *not-two*. One way of working, applied to two kinds of asset: the land a family holds, and the product a maker sells. In both we do the same three things. We read what the asset is worth today, find what it could become, and build it.
+
+!practices
+
+## Land and property, read from one side of the table. [practice] #real-estate {KM 018 · Practice I · Real estate}
 
 Families rarely call us about investment. They call about something that has sat unresolved for too long.
 
@@ -19,12 +26,16 @@ Families rarely call us about investment. They call about something that has sat
 - Heirs who own land together and agree on nothing.
 - A change of land use that has stalled.
 - Capital ready, but every option looks like someone else's sales pitch.
-- Land in a state where it cannot simply be sold.
+- A property that should be sold, in phases, without being given away.
 !end
 
 > Whatever the problem, the work is the same: read it honestly, find the best answer, and tell you plainly — even when the answer is to wait.
 
-If you are holding a problem — land without a plan, a developer at the door, heirs who don't agree, a permission that won't move — bring it to us. We work it until we find the best answer, including when the best answer is to do nothing.
+## Every real estate service, in one place. {Real estate services}
+
+Fourteen services in four groups. Each one rests on the same method, and each one is paid only by the client we act for.
+
+!catre
 
 ## Three levers move the value of land. {The three levers}
 
@@ -38,20 +49,6 @@ Most of the market watches one of them. We work all three, in order.
 
 > Most investors wait for value. Our clients get paid to wait.
 
-## The arithmetic decides, not the brochure. {The arithmetic}
-
-Most resort ideas fail the arithmetic. We say so first. The comparison below is the logic we test every parcel against.
-
-| | The resort trap | Paid to wait |
-|---|---|---|
-| Entry | Expensive land, priced as if the resort already stands. | A larger parcel, earlier on the corridor, priced as land. |
-| Build | Heavy. Many rooms, deep foundations, often debt. | Light. Few rooms, low build, much of it reversible. |
-| Income | Arrives late, once occupancy finally builds. | Begins in the first seasons, from gatherings and stays. |
-| Yield on cost | Thin, because the cost base is heavy. | Healthier, because the cost base stays light. |
-| Exit | Depends on finding a buyer for a hotel. | The land matures with access. The purpose can stay or go. |
-
-!note The logic, not a forecast. [See the illustrative figures on the approach page](/approach/#the-arithmetic-with-figures).
-
 ## Five steps, in this order. {Method}
 
 !steps
@@ -62,24 +59,7 @@ Most resort ideas fail the arithmetic. We say so first. The comparison below is 
 - Compound or exit :: The family decides, with numbers, whether to hold for the next generation or to release.
 !end
 
-## What land can become. {Purpose}
-
-Four families of purpose suit the land around North India's growing corridors.
-
-!cards 4
-- Gathering grounds :: Land for the occasions a city cannot host.
-- Light stays :: Few rooms, low build, registered under state homestay and farm-tourism frameworks.
-- Skill & sport grounds :: Disciplines people return to: horse, bow, wheel, court.
-- Working landscapes :: Land that produces while it waits.
-!end
-
-The specific designs stay with mandated clients.
-
-## A note from the Principal. {Principal's note}
-
-!principal
-
-## Who we counsel, and who we are not for. {Fit}
+## Who we counsel, and who we are not for. {Fit · Real estate}
 
 !div two
 !div col
@@ -96,23 +76,76 @@ The specific designs stay with mandated clients.
 - Three-year flips.
 - Returns that must be promised in advance.
 - Money that must come back within two years.
-- Sellers looking for a buyer.
+- Anyone who wants us paid by both sides.
 !/div
 !/div
 
 Land can return capital early, and sometimes it does. We simply don't design for it. If the money must come back within two years, we are not the right counsel — and we'll say so.
-
-## How we are paid. {Fees}
-
-One payer: you. We are never paid by a seller, a builder or a developer.
-
-!fees
 
 ## Where we work. {Regions}
 
 North India, read as one map. No corridor leads; each is judged on its own paper.
 
 !regions
+
+## Products, sold *direct*. [ink] [practice] #marketing {Practice II · Marketing}
+
+Your product leaves the factory and someone else decides how it is shown, priced and explained. Watch what happens when they step aside.
+
+!chain
+
+## Every marketing service, in one place. [ink] {Marketing services}
+
+Sixteen services in five groups, from the first read of your product to the buyer who comes back for a second order.
+
+!catmk
+
+## One product, not the whole catalogue. [ink] {The hero product method}
+
+We begin with a single hero product: the one with a healthy margin, a clear story and few returns. One product is easier to explain, easier to advertise and easier to judge. When it sells, the rest follow on the same road.
+
+!steps
+- Read :: We study the product, the factory, your current listings and the ads your competitors already run. What the buyer believes now, and what stops the sale.
+- Choose :: We pick the hero product with you, and the one customer it is for. Everything after this is written for that one person.
+- Write :: We write the page before we design it: the promise, the proof, the objections and the offer. The words sell. Design lets them be read.
+- Build :: A fast website for the phones your customers actually use, with payment, WhatsApp ordering and order alerts set up.
+- Launch and learn :: We run ads to the page, watch what buyers do, and rewrite what does not work. You get a weekly read in plain numbers.
+!end
+
+> The website is the salesman. If it communicates well, it sells. If it only looks good, it doesn't.
+
+## Who we make marketing for, and who we don't. [ink] {Fit · Marketing}
+
+!div two
+!div col
+### We work with
+- Manufacturers and brand owners with a product they are proud of.
+- Products a buyer can choose online, without a showroom visit.
+- Owners who want orders, and will judge us by them.
+- Brands that can deliver what the ads sell.
+!/div
+!div col
+### We are not for
+- Followers, likes and reach for their own sake.
+- Ten products advertised at once.
+- Sales figures promised before the work is done.
+- Anyone who wants us to run their competitor's ads as well.
+!/div
+!/div
+
+We take one brand per product category in each market. If we are building your brand there, we will not build your competitor's.
+
+!mcta
+
+## A note from the Principal. {Principal's note}
+
+!principal
+
+## How we are paid. {Fees}
+
+One payer in every engagement: the client we act for. Never the other side of a deal, and never a developer whose project we are asked to judge.
+
+!bothfees
 
 ## Thinking, in the open. {Thinking}
 
@@ -151,4 +184,11 @@ Across North India: Delhi, Gurugram, Noida and Greater Noida, Faridabad, Sohna, 
 Yes, and only for the landowner. We read joint development and collaboration offers, compare them with an outright sale or with holding and designing, and negotiate the terms. We are never paid by the developer.
 ? Can we speak to people you have worked with?
 On request, and only with their consent. Names are never published. The families we have acted for, including under power of attorney, chose us partly because we keep their names to ourselves.
+? What does the marketing practice do?
+It takes one product a manufacturer already makes well and sells it direct: the positioning, the website, the ads, the creative and the follow-up. We start with a single hero product, because one product done properly teaches more than ten done loosely.
+? Why would a land advisory also do marketing?
+Because the work is the same work. Land and products are both assets that sit below their worth until someone reads them properly and builds what they could become. The two practices share one method and one rule: we act for one side only.
+? Is the first read of my product really free?
+Yes. Send us one product and where it sells today, and we send back a short written read of what stops buyers ordering and what we would change first. There is no obligation and no follow-up pitch.
 !end
+

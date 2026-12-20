@@ -3,7 +3,7 @@ kind: service
 title: Land Due Diligence & Acquisition, North India | Advait
 desc: Land due diligence in India, from the buyer's side: title, revenue records, access, permission and value, read before you commit. Paid by you alone.
 primary: land due diligence India
-crumbs: Services|/services/
+crumbs: Real estate|/services/
 crumb: Land acquisition
 marker: Land acquisition
 h1: Land acquisition and land due diligence, from the buyer's side

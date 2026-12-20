@@ -3,7 +3,7 @@ kind: service
 title: NRI Land Advisor India: Counsel for NRI Families | Advait
 desc: Land counsel for NRIs from North Indian families: what the rules allow on agricultural land, inherited holdings, sale, power of attorney and repatriation.
 primary: NRI land investment India advisor
-crumbs: Services|/services/
+crumbs: Real estate|/services/
 crumb: NRI land counsel
 marker: NRI land counsel
 h1: NRI land counsel for North Indian families
