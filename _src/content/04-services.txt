@@ -1,37 +1,76 @@
 path: /services/
-title: Independent Real Estate Advisor, Delhi NCR | Advait Services
-desc: Independent real estate and land advisory for Delhi NCR and North India: landowner counsel, acquisition, permission, value design, family land, NRI land.
+updated: 2026-12-20
+title: Real Estate Advisory Services, Delhi NCR | Advait
+desc: Independent real estate and land advisory for Delhi NCR and North India: landowner counsel, sale mandates, acquisition, income assets and business sites.
 primary: independent real estate advisor Delhi NCR
-crumb: Services
-marker: Services
-h1: Independent land and real estate advisory, Delhi NCR and North India
-lede: We are an independent real estate advisor for families who hold land, or intend to. Six kinds of work, one payer: you.
+crumb: Real estate
+marker: Practice I · Real estate advisory
+h1: Real estate advisory, from *one side* of the table
+lede: Advait is an independent real estate advisor in New Delhi. We act for landowners, buyers, families and businesses across North India, and we are paid only by the client we act for.
+ctas: Start a conversation →|/engage/|solid ; See the fees|#fees|line
+art: re
+meta: Delhi NCR · Haryana · Western UP · Tricity · Himachal Pradesh
 ---
-## When families call us. {The problem first}
+## Ten services. *One side of the table.* #services {Services}
 
-Families call about a problem, not a product. Land without a plan. A developer at the door. Heirs who don't agree. A permission that won't move.
+Tap a service to open its full page.
 
-Bring us the problem. We work it until we find the best answer, including when the best answer is to do nothing.
+!re_exploded
 
-## The six services. {Services}
+!re_problem
 
-!services
+!re_method
 
-Every service rests on the same method: read what reaches the land, secure what it may become, and design what it should become. [Read the approach](/approach/).
+!re_hold
 
-## How we are paid. {Fees}
+## Who we advise. #who-we-advise {Audiences}
 
-We are paid only by the client. Never by a seller, a builder or a developer.
+Choose who you are. We show only what applies to you.
+
+!reaud
+
+## The three levers. #method {Method}
+
+Three levers move the value of land. Most of the market watches only the first.
+
+!method3
+
+!steps
+- Read :: What reaches the parcel, what is announced, and what is only rumoured.
+- Permit :: What the land may become, and the cleanest route, with your lawyers.
+- Design :: A purpose the land can carry and the arithmetic can survive.
+- Activate :: Operator, agreement and governance. You own it; specialists run it.
+- Compound or exit :: Hold for the next generation, or release, decided with numbers.
+!end
+
+## Proof, in numbers. #proof {Proof}
+
+!re_proof
+
+## Fees, in writing. #fees {Fees}
+
+One payer: the client we act for. Agreed in writing before work begins.
 
 !fees
 
 ## What we will not do. {Limits}
 
-- We do not sell, list, price or promote any developer's project or unit.
-- We do not take a fee from the other side of any transaction.
-- We do not give legal or tax advice. We work alongside your lawyers and accountants.
-- We do not promise returns, and we do not design for quick exits.
+- Sell, list or promote any developer's project or unit.
+- Take a fee from both sides of a transaction.
+- Give legal or tax advice. We work with your lawyers and accountants.
+- Promise returns, or design for quick exits.
 
-Land can return capital early, and sometimes it does. We simply don't design for it. If the money must come back within two years, we are not the right counsel — and we'll say so.
+## Questions. {FAQ}
 
-!cta
+!faq
+? What does an independent real estate advisor do?
+An independent real estate advisor acts for one client and is paid only by that client. Advait reads the land or property, its paper and its options, then negotiates and structures the deal for the client, including advising against it when the numbers do not work.
+? How much does a real estate advisor charge?
+Advait charges ₹15,000 for a Ground Session, from ₹75,000 for a Land Value Brief, and 1–2% of transaction value for a mandate, with a minimum of ₹2 lakh. Fees are agreed in writing before work begins.
+? Do you work for landowners approached by developers?
+Yes, and only for the landowner. We compare joint development, collaboration and outright sale in numbers, then negotiate the terms. We are never paid by the developer.
+? Where do you advise?
+Delhi, Gurugram, Noida and Greater Noida, Faridabad, Sohna, Sonipat, Panipat, Karnal, the Chandigarh Tricity, the Yamuna Expressway and Himachal Pradesh.
+!end
+
+!re_close

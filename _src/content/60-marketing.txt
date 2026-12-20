@@ -1,0 +1,51 @@
+path: /marketing/
+updated: 2026-12-20
+title: Brand Strategy, SEO and Growth Consultancy, Delhi | Advait
+desc: Advait Brand & Growth: brand strategy, identity and design systems, websites, SEO, AEO and GEO, performance marketing and growth consulting in India.
+primary: brand and growth consultancy India
+crumb: Brand & Growth
+marker: Practice II · Brand & Growth
+h1: Brands that are *trusted, found and chosen*
+lede: Advait Brand & Growth is a brand and marketing consultancy in New Delhi. We build the strategy, identity, websites, search visibility and campaigns that turn attention into revenue, as one system.
+ctas: Get the free growth audit →|#growth-audit|solid ; See the services|#services|line
+art: mk
+meta: Strategy · Identity · Websites · SEO, AEO, GEO · Performance · Consulting
+---
+## Seven disciplines. *One system.* #services {Services}
+
+Most companies need three of these working together, not seven run separately. Tap one to open its page.
+
+!mk_exploded
+
+!mk_problem
+
+!mk_method
+
+!mk_hold
+
+## Proof, in numbers. #principles {Proof}
+
+!mk_proof
+
+We take one brand per category in each market, so we never sell your edge to a competitor.
+
+## Fees, in writing. #fees {Fees}
+
+!mfees
+
+## Questions. {FAQ}
+
+!faq
+? What does a brand and growth consultancy do?
+It connects the parts of marketing that usually run separately: brand strategy, identity, website, search, advertising and content. Advait builds them as one system, so every rupee of spend lands on a brand and a website that can convert it.
+? What is the difference between SEO, AEO and GEO?
+SEO ranks your pages on Google. AEO, answer engine optimisation, structures your content so it becomes the direct answer in snippets and voice search. GEO, generative engine optimisation, makes AI assistants such as ChatGPT, Gemini and Perplexity cite and recommend your brand.
+? Do you work only with D2C brands?
+No. We work with manufacturers, D2C brands, professional firms and B2B companies. Direct-to-customer selling is one of the things we build, not the only one.
+? How are fees charged?
+Strategy, identity and websites are fixed-fee projects. Search, advertising and content run on monthly retainers with no long lock-in. Media spend is paid by you, directly to the platform, and is never marked up.
+? Who owns the work?
+You do. Domains, ad accounts, analytics, design files and content are in your name from the first day.
+!end
+
+!mk_close

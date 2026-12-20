@@ -1,0 +1,66 @@
+path: /marketing/search/
+kind: mservice
+updated: 2026-12-20
+title: SEO, AEO and GEO Services in India | Advait
+desc: SEO, answer engine optimisation and generative engine optimisation in India: rank on Google, win answers, and get cited by ChatGPT and Gemini.
+primary: SEO AEO GEO services India
+crumbs: Brand & Growth|/marketing/
+crumb: SEO, AEO and GEO
+marker: Brand & Growth · Search
+h1: Found on Google, *cited by AI*
+lede: SEO ranks your pages on Google. AEO, answer engine optimisation, makes your content the direct answer in snippets and voice search. GEO, generative engine optimisation, makes AI assistants like ChatGPT, Gemini and Perplexity cite and recommend your brand. We do all three as one programme.
+ctas: Get the free growth audit →|/marketing/#growth-audit|solid
+---
+## Why all three now. {The shift}
+
+Buyers no longer only search; they ask. An AI assistant gives one answer and names a few brands. If your company is not in the sources it trusts, you are not in the answer, however good your Google ranking.
+
+## What is included. {Scope}
+
+!div two
+!div col
+### Foundations
+- Technical health: speed, indexing, site structure.
+- Structured data so machines read your services, products and FAQs.
+- Google Business Profile and local presence.
+- An llms.txt summary for AI crawlers.
+!/div
+!div col
+### Growth
+- Pages for the questions buyers actually ask.
+- Answer-first writing that wins snippets and AI citations.
+- Authority: mentions and links from sources AI trusts.
+- Monthly tracking of rankings, answers and citations.
+!/div
+!/div
+
+## Who it is for. {Fit}
+
+- Companies whose buyers research online before they call.
+- Brands absent from the answers AI assistants give.
+- Local businesses that should own searches in their city.
+- Sites with good content that nobody finds.
+
+What changes: buyers find you when they search, and AI assistants name you when they are asked.
+
+## How it works. {Method}
+
+!steps
+- Audit :: Where you rank, where you are cited, and where competitors are.
+- Fix :: Technical and structural gaps, first.
+- Publish :: Answer-first pages for the searches and questions that buy.
+- Earn :: Mentions and links, then measure and repeat monthly.
+!end
+
+## Questions. {FAQ}
+
+!faq
+? What is generative engine optimisation?
+Generative engine optimisation, or GEO, is the work of making AI assistants cite and recommend your brand. It combines clear, answer-first content, structured data, consistent facts across the web, and mentions in sources those assistants trust.
+? How long does SEO take to show results?
+Technical fixes can show in weeks. Rankings and AI citations for competitive questions usually build over three to six months of steady publishing and authority work.
+? Do you guarantee rankings?
+No one can honestly guarantee rankings or AI citations. We promise the work, a monthly read of what moved, and what we will change next.
+!end
+
+!cta

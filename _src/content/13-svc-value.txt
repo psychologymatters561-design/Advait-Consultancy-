@@ -3,7 +3,7 @@ kind: service
 title: Resort Land Near Delhi, Designed to Earn | Advait
 desc: Value design for resort land near Delhi: agri-tourism, farm stays, gathering and sport grounds, tested against the arithmetic before anything is built.
 primary: resort land investment near Delhi
-crumbs: Services|/services/
+crumbs: Real estate|/services/
 crumb: Value design
 marker: Value design
 h1: Value design: what resort land near Delhi should actually become

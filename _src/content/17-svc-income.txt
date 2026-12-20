@@ -1,0 +1,107 @@
+path: /services/income-assets/
+kind: service
+updated: 2026-12-20
+title: Pre-Leased Commercial Property Advisory, NCR | Advait
+desc: Buyer-side counsel on pre-leased offices, retail and warehouses in Delhi NCR: tenant strength, lease terms, yield on real cost, diligence and exit.
+primary: pre-leased commercial property advisor Gurugram
+crumbs: Real estate|/services/
+crumb: Income assets
+marker: Income assets
+h1: Income assets: pre-leased offices, retail and warehouses, read for the buyer
+lede: A pre-leased property is sold on its rent. The rent is only as good as the tenant, the lease and the building behind it. We read all three before you commit, from the buyer's side alone.
+---
+## When families call us about this. {The problem first}
+
+Income assets attract capital that wants to stop waiting. That is exactly when the reading gets skipped.
+
+!cells 3
+- A yield that looks high, from a tenant nobody has checked.
+- A lease with a lock-in that ends next year.
+- A building whose approvals nobody has read.
+- A price quoted per square foot, when the asset earns per month.
+- Rent escalations that look generous on paper.
+- No plan for the day the tenant leaves.
+!end
+
+> You are not buying a building. You are buying a lease, and the building it sits in.
+
+## What we read. {The read}
+
+### The tenant
+Who the tenant is, how long they have been there, how much of their business depends on this space, and how easily they could move. A large name on a short lease can be weaker than a smaller name on a long one.
+
+### The lease
+The lock-in period, the total term, the escalation clause, the security deposit, who pays maintenance and property tax, and what happens at renewal. We read the lease itself, not a summary of it. {tv:Common lease structures in NCR commercial leasing; confirm current market norms before citing figures}
+
+### The yield on your real cost
+The quoted yield is usually rent divided by price. Your real yield is net rent divided by everything you pay: price, stamp duty, registration, brokerage if any, and any capital works. We calculate both, so you see the honest number.
+
+### The building and its paper
+Title, approvals, occupancy certificate, fire safety, maintenance arrangements and the condition of the structure. A building that cannot be re-let easily is a risk the rent does not show.
+
+### The exit
+Who will buy this asset from you in seven years, and what they will pay for a lease with less time left on it. We look at resale evidence before you buy, not after.
+
+## The kinds of income asset. {Asset types}
+
+!cards 3
+- Offices :: Floors and units in commercial buildings, leased to companies. Tenant quality and building grade decide almost everything. :: :: Offices
+- Retail :: Shops and high-street units. Footfall, frontage and the tenant's trading performance matter more than the rent today. :: :: Retail
+- Warehouses :: Logistics and storage leased to operators. Access, floor quality and lease length carry the value. :: :: Warehousing
+!end
+
+We also read alternatives that hold the same kind of asset in a different form, such as listed and small and medium real estate investment trusts, so you can compare owning a whole unit with owning a share of many. {tv:SEBI small and medium REIT framework, 2024; confirm current status before citing}
+
+## Against the alternatives. {The comparison}
+
+An income asset should be compared with what else the same capital could do, not with nothing.
+
+| | Income asset | Holding land | Deposits and bonds |
+|---|---|---|---|
+| Income | Rent from the first month. | Usually none, unless designed. | Fixed and predictable. |
+| Growth | Modest, tied to rent and location. | Can be large, and slow. | None beyond interest. |
+| Effort | Tenant and building to manage. | Paper and patience. | Very little. |
+| Risk | Vacancy and re-letting. | Access and permission arrive late. | Inflation. |
+
+There is no right answer in the abstract. There is a right answer for your family's horizon and need for income, and the comparison is where we start.
+
+## What we do. {Our work}
+
+- Source income assets to your written brief.
+- Read the tenant, the lease, the building and the paper.
+- Calculate yield on your real, all-in cost.
+- Compare the asset with alternatives for the same capital.
+- Negotiate price and terms for you alone.
+- Coordinate diligence and registration with your lawyers.
+- Give you a resale view before you commit.
+
+## Who this is for. {Fit}
+
+- Families who want land-backed capital to start paying an income.
+- Owners selling a business who want rent rather than deposits.
+- NRIs who want an asset in India that does not need daily attention.
+- Investors who would rather hear that a yield is too good to be true.
+
+## What we don't do. {Limits}
+
+- We do not act for the seller in the same transaction.
+- We do not sell, list or promote any developer's commercial inventory.
+- We do not promise rent continuity or returns. Tenants leave; we show you what happens when they do.
+- We do not give legal or tax advice. We work alongside your lawyers and accountants.
+
+## How it's paid. {Fees}
+
+Income asset counsel is paid only by the buyer: a Ground Session to start, then a mandate fee agreed in writing before work begins.
+
+!fees
+
+## Questions to ask before you buy a pre-leased property. {Before you buy}
+
+- How long is left on the lock-in, and on the whole lease?
+- What is the yield on everything you will pay, not just the price?
+- What does the tenant's own business look like?
+- Who pays maintenance and property tax?
+- Does the building have its occupancy certificate and fire approvals?
+- Who would buy it from you, and at what yield?
+
+!cta Bring us the lease before you bring the cheque.

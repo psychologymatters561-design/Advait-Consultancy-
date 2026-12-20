@@ -1,0 +1,106 @@
+path: /services/business-sites/
+kind: service
+updated: 2026-12-20
+title: Factory and Warehouse Site Advisory, North India | Advait
+desc: Occupier-side counsel for factories, warehouses and offices in North India: location shortlist, lease or own, industrial authority plots and lease terms.
+primary: factory site selection advisory North India
+crumbs: Real estate|/services/
+crumb: Business sites
+marker: Business sites
+h1: Business sites: where to locate, whether to lease or own, and on what terms
+lede: Choosing a site for a factory, a warehouse or an office is a capital decision before it is a property decision. We read locations, compare leasing with owning, and negotiate terms for the business that will occupy the space.
+---
+## When businesses call us about this. {The problem first}
+
+Most site decisions are made by whoever found the first available shed.
+
+!cells 3
+- A factory outgrowing its building, with no plan for the next one.
+- A warehouse chosen for its rent, far from the roads that matter.
+- An industrial plot bought, then found to carry transfer conditions.
+- A brief to buy land, when leasing would free the capital for machines.
+- Approvals that took longer than construction.
+- A lease signed with escalations nobody modelled.
+!end
+
+> The cheapest site is rarely the cheapest decision. Access, labour and approvals cost more than rent.
+
+## What we read. {The read}
+
+### Location
+Access to expressways, rail freight and airports. Distance to suppliers, customers and labour. Power and water reliability. Flood risk and road conditions in the monsoon. We shortlist locations against your operation, not against a map of what is available.
+
+### Lease or own
+Owning a site ties capital into land. Leasing keeps it in the business. We compare both in numbers over the period you plan to stay, including what the capital could earn in machines, stock or expansion instead.
+
+### Industrial authority plots
+Plots allotted by state industrial authorities often carry conditions: what the land may be used for, deadlines to build, and rules on transfer and subletting. We read those conditions before you buy a resale plot, so the plot you buy is one you can actually use. {tv:State industrial authority plot transfer and implementation conditions, Haryana and UP; confirm current rules}
+
+### Approvals
+Building plans, fire safety, pollution consents and any change of land use, mapped in sequence with realistic timelines, coordinated with your consultants and lawyers.
+
+### Lease terms
+For leased sites: lock-in, escalation, security deposit, fit-out responsibilities, maintenance, exit rights and renewal. Negotiated for the occupier.
+
+## When land itself is the better answer. {Owning land}
+
+Some businesses are better served by owning land than by renting a shed: those that will stay for decades, need a specific layout, or want the land to work for the family after the business moves. In those cases we bring the full land practice to the decision, from permission to what the surplus land could become while it waits.
+
+## The kinds of site. {Site types}
+
+!cards 3
+- Factories :: Plots and buildings for manufacturing, in industrial estates or on converted land, with approvals read first. :: :: Manufacturing
+- Warehouses :: Storage and logistics space near the roads your goods travel. Floor, height and docks matter as much as rent. :: :: Logistics
+- Offices :: Space for teams, near the people you want to hire. Lease terms decide the real cost. :: :: Offices
+!end
+
+## How an engagement runs. {The work}
+
+!steps
+- Brief :: We write down what the site must do: area, power, access, labour, approvals and the years you plan to stay.
+- Shortlist :: Locations read against the brief, then a short list of real sites, with their paper checked first.
+- Visit :: We walk each site with you, at the hours your trucks and workers will actually use it.
+- Compare :: Lease and purchase options side by side, in numbers, over your planning period.
+- Negotiate and close :: Terms negotiated for the occupier, with your lawyers drafting and your consultants planning approvals.
+!end
+
+## What we do. {Our work}
+
+- Write the site brief with your operations team.
+- Shortlist locations by access, labour, power and approvals.
+- Compare leasing with owning, in numbers.
+- Read industrial authority conditions and land paper.
+- Map approvals and their sequence.
+- Negotiate lease or purchase terms for the occupier.
+- Coordinate diligence and registration with your lawyers.
+
+## Who this is for. {Fit}
+
+- Manufacturers outgrowing their current building.
+- Brands that need a warehouse closer to their buyers.
+- Companies choosing between buying an industrial plot and leasing a shed.
+- Businesses moving into North India for the first time, and wanting a reader on the ground.
+
+## What we don't do. {Limits}
+
+- We do not act for the landlord or the seller in the same transaction.
+- We do not design or construct buildings. We work with your architects and contractors.
+- We do not give legal or tax advice. We work alongside your lawyers and accountants.
+- We do not file approvals. We plan them with the consultants who do.
+
+## How it's paid. {Fees}
+
+Business site counsel is paid only by the occupier: a Ground Session to start, then a mandate fee agreed in writing before work begins.
+
+!fees
+
+## Questions to ask before you choose a site. {Before you choose}
+
+- How far is the site from the road your goods actually travel?
+- Where will your workers live, and how will they reach the site?
+- Would leasing free capital the business needs more?
+- What conditions does the industrial authority attach to this plot?
+- How long will approvals take, in sequence?
+- What will the lease cost in year five, not year one?
+
+!cta Bring us the brief for your next site. We will read the locations before you visit them.

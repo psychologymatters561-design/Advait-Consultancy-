@@ -3,7 +3,7 @@ kind: service
 title: Ancestral Land Development & Family Land Counsel | Advait
 desc: Counsel for ancestral land held by many heirs: a shared plan, partition or development, coordinated with the family's lawyers. No legal advice given.
 primary: ancestral land development
-crumbs: Services|/services/
+crumbs: Real estate|/services/
 crumb: Family land
 marker: Family land
 h1: Ancestral land development: counsel for land held by many hands

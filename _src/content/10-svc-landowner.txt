@@ -3,7 +3,7 @@ kind: service
 title: Joint Development Agreement Advice for Landowners | Advait
 desc: Landowner-side counsel on joint development and collaboration agreements, or a sale to a developer, in Haryana and UP. Never paid by the developer.
 primary: joint development agreement landowner
-crumbs: Services|/services/
+crumbs: Real estate|/services/
 crumb: Landowner advisory
 marker: Landowner advisory
 h1: Joint development agreements: counsel for the landowner

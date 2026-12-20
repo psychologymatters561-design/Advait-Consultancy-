@@ -5,6 +5,7 @@ crumb: Disclaimer
 marker: Disclaimer
 h1: Disclaimer
 lede: What we publish is meant to help you think. It is not advice for your situation until we have read your situation.
+updated: 2026-12-20
 ---
 ## General information only. {Information}
 
@@ -24,7 +25,11 @@ Nothing on this site is an offer or solicitation to invest, to buy or to sell an
 
 Advait is independent. We have no affiliation, partnership or commercial arrangement with any developer named on this site, including in the Developer Atlas. Company names are used only to identify the company discussed, and all trademarks belong to their owners.
 
-We are paid only by our clients. We never accept a fee from a seller, builder or developer.
+We are paid only by the client we act for. We never accept a fee from both sides of a transaction, or from a developer whose project we are asked to assess.
+
+## Marketing results. {Marketing}
+
+Advertising and sales depend on the product, the price, the market and much that sits outside anyone's control. We do not promise orders, revenue or any return on advertising spend. Every marketing engagement is agreed in writing before work begins.
 
 ## Accuracy. {Accuracy}
 
