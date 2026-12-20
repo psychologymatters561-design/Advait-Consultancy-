@@ -1,194 +1,70 @@
 path: /
 kind: home
 updated: 2026-12-20
-title: Advait | Real Estate Advisory and D2C Marketing, Delhi
-desc: A private practice in New Delhi: independent real estate and land advisory across North India, and direct-to-customer marketing for manufacturers.
-primary: real estate advisory and marketing consultancy Delhi
-marker: Real estate · Marketing
+title: Advait | Real Estate Advisory and Brand Growth, Delhi
+desc: Advait is a private practice in New Delhi: independent real estate advisory across North India, and brand strategy, websites, SEO, AEO and growth.
+primary: real estate advisory and brand growth consultancy Delhi
+marker: Advait · New Delhi
 h1: Great assets are *built*, not bought.
-lede: Advait is a private practice in New Delhi with two disciplines: real estate counsel for the families who hold land, and marketing for the makers who want to sell direct. Bring us the problem; we work until we find the best answer. Paid only by our client, never by the other side.
-ctas: See both practices ↓|#one-house-two-practices|solid ; Before we speak|/engage/|line
-meta: Real estate · Marketing · One side of the table
+lede: A private practice with two disciplines: real estate advisory for those who hold land, and brand and growth for those who build companies.
+ctas: Explore the practices ↓|#two-practices-one-house|solid ; Start a conversation|/engage/|line
+meta: Real estate · Brand & Growth · By appointment
 ---
-## One house. Two practices. {KM 009 · The house}
+## Two practices. *One house.* {The house}
 
-Advait means *not-two*. One way of working, applied to two kinds of asset: the land a family holds, and the product a maker sells. In both we do the same three things. We read what the asset is worth today, find what it could become, and build it.
+!doors
 
-!practices
+## Real estate, read from *one side* of the table. [practice] #real-estate {Practice I}
 
-## Land and property, read from one side of the table. [practice] #real-estate {KM 018 · Practice I · Real estate}
+Choose who you are. We show only what applies to you.
 
-Families rarely call us about investment. They call about something that has sat unresolved for too long.
+!reaud
 
-!cells 3
-- Land that has waited a decade and earned nothing.
-- A developer has offered a joint development and the terms feel one-sided.
-- Heirs who own land together and agree on nothing.
-- A change of land use that has stalled.
-- Capital ready, but every option looks like someone else's sales pitch.
-- A property that should be sold, in phases, without being given away.
-!end
+!method3
 
-> Whatever the problem, the work is the same: read it honestly, find the best answer, and tell you plainly — even when the answer is to wait.
+!cta [Every real estate service](/services/), with how each one is paid.
 
-## Every real estate service, in one place. {Real estate services}
+## Brands that are *trusted, found and chosen.* [ink] [practice] #brand-growth {Practice II}
 
-Fourteen services in four groups. Each one rests on the same method, and each one is paid only by the client we act for.
+Seven disciplines, run as one system. Tap any part to see what it does.
 
-!catre
-
-## Three levers move the value of land. {The three levers}
-
-Most of the market watches one of them. We work all three, in order.
-
-!cards 3
-- Access :: What reaches the land: expressways, rail, airports, RRTS, metro. The market prices it, and everyone waits for it. :: :: Priced value
-- Permission :: What the land may become. Change of land use, non-agricultural declaration, zoning, lease or joint structures. Often the single largest step. :: :: Negotiated value
-- Purpose :: What the land actually becomes. A place that earns while the corridor matures, so the family is not simply waiting. :: hl :: Designed value
-!end
-
-> Most investors wait for value. Our clients get paid to wait.
-
-## Five steps, in this order. {Method}
-
-!steps
-- Read :: We read the parcel, the corridor and the paper. What reaches it, what is announced, what is only rumoured.
-- Permit :: We map what the land is allowed to become, and the cleanest route to that permission, with your lawyers.
-- Design :: We design a purpose the land can carry and the arithmetic can survive. Most ideas die here, on paper.
-- Activate :: We select the operator, structure the agreement and set the governance. You own it; specialists run it.
-- Compound or exit :: The family decides, with numbers, whether to hold for the next generation or to release.
-!end
-
-## Who we counsel, and who we are not for. {Fit · Real estate}
-
-!div two
-!div col
-### We counsel
-- Families holding land near expanding corridors.
-- Landowners approached by developers.
-- Patient capital of ₹2 crore and above.
-- NRIs from North Indian families.
-- People who would rather hear "don't buy this".
-!/div
-!div col
-### We are not for
-- Flats, rentals and builder inventory.
-- Three-year flips.
-- Returns that must be promised in advance.
-- Money that must come back within two years.
-- Anyone who wants us paid by both sides.
-!/div
-!/div
-
-Land can return capital early, and sometimes it does. We simply don't design for it. If the money must come back within two years, we are not the right counsel — and we'll say so.
-
-## Where we work. {Regions}
-
-North India, read as one map. No corridor leads; each is judged on its own paper.
-
-!regions
-
-## Products, sold *direct*. [ink] [practice] #marketing {Practice II · Marketing}
-
-Your product leaves the factory and someone else decides how it is shown, priced and explained. Watch what happens when they step aside.
-
-!chain
-
-## Every marketing service, in one place. [ink] {Marketing services}
-
-Sixteen services in five groups, from the first read of your product to the buyer who comes back for a second order.
-
-!catmk
-
-## One product, not the whole catalogue. [ink] {The hero product method}
-
-We begin with a single hero product: the one with a healthy margin, a clear story and few returns. One product is easier to explain, easier to advertise and easier to judge. When it sells, the rest follow on the same road.
-
-!steps
-- Read :: We study the product, the factory, your current listings and the ads your competitors already run. What the buyer believes now, and what stops the sale.
-- Choose :: We pick the hero product with you, and the one customer it is for. Everything after this is written for that one person.
-- Write :: We write the page before we design it: the promise, the proof, the objections and the offer. The words sell. Design lets them be read.
-- Build :: A fast website for the phones your customers actually use, with payment, WhatsApp ordering and order alerts set up.
-- Launch and learn :: We run ads to the page, watch what buyers do, and rewrite what does not work. You get a weekly read in plain numbers.
-!end
-
-> The website is the salesman. If it communicates well, it sells. If it only looks good, it doesn't.
-
-## Who we make marketing for, and who we don't. [ink] {Fit · Marketing}
-
-!div two
-!div col
-### We work with
-- Manufacturers and brand owners with a product they are proud of.
-- Products a buyer can choose online, without a showroom visit.
-- Owners who want orders, and will judge us by them.
-- Brands that can deliver what the ads sell.
-!/div
-!div col
-### We are not for
-- Followers, likes and reach for their own sake.
-- Ten products advertised at once.
-- Sales figures promised before the work is done.
-- Anyone who wants us to run their competitor's ads as well.
-!/div
-!/div
-
-We take one brand per product category in each market. If we are building your brand there, we will not build your competitor's.
+!growth
 
 !mcta
 
-## A note from the Principal. {Principal's note}
+## How we work. {Principles}
 
-!principal
+!principles
 
-## How we are paid. {Fees}
+## The principal. {Principal}
 
-One payer in every engagement: the client we act for. Never the other side of a deal, and never a developer whose project we are asked to judge.
+!principal2
 
-!bothfees
+## Fees, in writing. {Fees}
 
-## Thinking, in the open. {Thinking}
+!feetabs
 
-We publish the reading we do for clients, so you can judge the quality of the counsel before you ever pay for it.
+## Where we work. {Regions}
 
-!links
-- Corridor Notes :: /notes/ :: Data-led notes on infrastructure and land across the region
-- The Corridor Desk :: /desk/ :: A working tool for reading master plans and sectors
-- DLF and land in North India :: /developers/dlf/ :: Developer Atlas, an independent landowner's read
-- Signature Global and land in North India :: /developers/signature-global/ :: Developer Atlas
-- Max Estates and land in North India :: /developers/max-estates/ :: Developer Atlas
-!end
+Real estate across North India. Brand and growth for companies across India.
 
-!study
+!rchips
 
-## The Advait Circle [circle] {The Circle}
-
-A small circle forms around the work: land walks, private briefings, and first sight of what we are designing. Entry follows a first engagement, never a cold application.
-
-!cta [Read how the Circle works](/circle/), and how it may one day become Advait Capital.
-
-## Questions we are asked. {FAQ}
+## Questions. {FAQ}
 
 !faq
-? What is land value design?
-It is the work of adding value to land through all three levers: what reaches it, what it is permitted to become, and what it actually becomes. Most of the market waits for the first. We negotiate the second and design the third, so the land earns while the corridor matures.
-? How is this different from a broker?
-A broker is paid when a deal closes, often by the other side. We are paid only by our client, under a written mandate agreed before work begins. That lets us advise against a deal, which we often do.
-? Why is the first conversation paid?
-Because it is real work. A Ground Session reads your land, your paper and your options in 60 to 75 minutes. The ₹15,000 fee is credited in full against any mandate that follows, and it keeps the conversation honest on both sides.
-? Who runs the destinations?
-Specialist operators run them. We select the operator, structure the agreement and set the governance, so the family owns the land and the purpose without running a hospitality business.
-? Where do you work?
-Across North India: Delhi, Gurugram, Noida and Greater Noida, Faridabad, Sohna, Sonipat, Panipat, Karnal, the Chandigarh Tricity, the Yamuna Expressway and Himachal Pradesh. Our office is the land: we meet there, at your premises, or by video.
-? Do you act for landowners in negotiations with developers?
-Yes, and only for the landowner. We read joint development and collaboration offers, compare them with an outright sale or with holding and designing, and negotiate the terms. We are never paid by the developer.
-? Can we speak to people you have worked with?
-On request, and only with their consent. Names are never published. The families we have acted for, including under power of attorney, chose us partly because we keep their names to ourselves.
-? What does the marketing practice do?
-It takes one product a manufacturer already makes well and sells it direct: the positioning, the website, the ads, the creative and the follow-up. We start with a single hero product, because one product done properly teaches more than ten done loosely.
-? Why would a land advisory also do marketing?
-Because the work is the same work. Land and products are both assets that sit below their worth until someone reads them properly and builds what they could become. The two practices share one method and one rule: we act for one side only.
-? Is the first read of my product really free?
-Yes. Send us one product and where it sells today, and we send back a short written read of what stops buyers ordering and what we would change first. There is no obligation and no follow-up pitch.
+? What does Advait do?
+Advait is a private practice in New Delhi with two disciplines. The real estate practice advises landowners, buyers, families and businesses across North India. The Brand and Growth practice builds brand strategy, identity, websites, search visibility and performance marketing for companies.
+? How is Advait different from a property broker?
+A broker is usually paid when a deal closes, often by the other side. Advait is paid only by the client it acts for, under a written mandate agreed before work begins. That is why it can advise against a deal.
+? What are SEO, AEO and GEO?
+SEO makes a website rank on search engines like Google. AEO, answer engine optimisation, makes your content the direct answer in featured snippets and voice search. GEO, generative engine optimisation, makes AI assistants such as ChatGPT, Gemini and Perplexity cite and recommend your brand.
+? Who owns the website, accounts and designs?
+You do. Domains, ad accounts, analytics, data, designs and files are set up in your name from the first day, and stay with you if we part.
+? Why is the first real estate conversation paid?
+Because it is real work. A Ground Session reads your land, your paper and your options in 60 to 75 minutes. The ₹15,000 fee is credited in full against any mandate that follows.
+? Is the growth audit really free?
+Yes. Send your website or one product, and we return a written read of how your brand is found, seen and chosen today, with what we would change first. There is no obligation.
+? Where does Advait work?
+Real estate across Delhi NCR, Haryana, western Uttar Pradesh, Punjab's Tricity and Himachal Pradesh. Brand and Growth with companies anywhere in India, on calls, video and site visits.
 !end
-

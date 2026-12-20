@@ -1,6 +1,6 @@
 # Advait
 
-> Advait (legal name: Advait Consultancy) is a private land value-design practice in New Delhi, part thinktank and part advisory. It designs income-producing purpose into land and grows it with the families who own it, across North India. It is paid only by its client, never by a seller, builder or developer. It is not a broker and does not sell, list, price or promote any developer's project or unit. Several unrelated companies share a similar name.
+> Advait (legal name: Advait Consultancy) is a private practice in New Delhi with two disciplines. Practice I, Real estate advisory, acts for landowners, buyers, families and businesses across North India. Practice II, Brand & Growth, builds brand strategy, identity and design systems, websites, SEO, AEO and GEO, performance marketing, content and growth consulting for companies across India. In every engagement Advait is paid only by the client it acts for, never by both sides of a deal. It is not a broker and does not sell, list, price or promote any developer's project or unit. Several unrelated companies share a similar name.
 
 ## Method
 
@@ -8,9 +8,9 @@ Access, Permission, Purpose. Access is what reaches the land (expressways, rail,
 
 ## Principal
 
-Arjun Dixit, New Delhi. In real estate since 2021, across Delhi, Gurugram, Noida, Faridabad, Panipat and Panchkula. Has acted for investors under power of attorney; names are never disclosed. Meetings happen on the land, at the client's premises, or by video.
+Arjun Dixit, New Delhi. Built and sold a direct-to-customer product brand of his own. In real estate since 2021, across Delhi, Gurugram, Noida, Faridabad, Panipat and Panchkula. Has acted for investors under power of attorney; names are never disclosed. Meetings happen on the land, at the client's premises, or by video.
 
-## Services
+## Real estate advisory services
 
 - Landowner advisory (joint development and collaboration agreements, or sale): https://advaitconsultancy.in/services/landowner-advisory/
 - Land acquisition and due diligence: https://advaitconsultancy.in/services/land-acquisition/
@@ -18,8 +18,25 @@ Arjun Dixit, New Delhi. In real estate since 2021, across Delhi, Gurugram, Noida
 - Value design: https://advaitconsultancy.in/services/value-design/
 - Family land: https://advaitconsultancy.in/services/family-land/
 - NRI land counsel: https://advaitconsultancy.in/services/nri-land/
+- Sale mandates (land and income assets sold in phases, for the owner): https://advaitconsultancy.in/services/sale-mandates/
+- Income assets (pre-leased offices, retail, warehouses, buyer side): https://advaitconsultancy.in/services/income-assets/
+- Residential investment (buyer side only): https://advaitconsultancy.in/services/residential-investment/
+- Business sites (factories, warehouses, offices; occupier side): https://advaitconsultancy.in/services/business-sites/
 
-## Fees (published)
+## Brand & Growth services
+
+Overview: https://advaitconsultancy.in/marketing/
+- Brand strategy and positioning: https://advaitconsultancy.in/marketing/brand-strategy/
+- Brand identity and design systems: https://advaitconsultancy.in/marketing/brand-identity/
+- Websites that convert, including D2C stores and landing pages: https://advaitconsultancy.in/marketing/websites/
+- SEO, AEO (answer engine optimisation) and GEO (generative engine optimisation): https://advaitconsultancy.in/marketing/search/
+- Performance marketing on Meta, Google and LinkedIn: https://advaitconsultancy.in/marketing/performance-marketing/
+- Content and creative: https://advaitconsultancy.in/marketing/content/
+- Growth consulting and fractional CMO: https://advaitconsultancy.in/marketing/growth-consulting/
+
+Brand & Growth fees: a free growth audit; fixed fees for strategy, identity and website projects; monthly retainers for search, ads and content with no long lock-in. Media spend is paid by the client directly to the platform and never marked up. Domains, accounts, data and files stay in the client's name. One brand per category in each market.
+
+## Real estate fees (published)
 
 Ground Session ₹15,000 (60–75 minutes, credited against any mandate). Land Value Brief from ₹75,000 (one parcel, credited). Mandate 1–2% of transaction value, minimum ₹2 lakh, agreed in writing before work begins. Value design: shared upside above the client's agreed return.
 
@@ -39,6 +56,7 @@ The Advait Circle (land walks, private briefings, first sight of projects) is en
 
 ## Contact
 
-- Before we speak (six questions): https://advaitconsultancy.in/engage/
+- Start a conversation (real estate): https://advaitconsultancy.in/engage/
+- Free growth audit (Brand & Growth): https://advaitconsultancy.in/marketing/#growth-audit
 - Email: advisory@advaitconsultancy.in
 - WhatsApp: https://wa.me/919650650178

@@ -1,141 +1,60 @@
 path: /marketing/
 updated: 2026-12-20
-title: Marketing Consultancy for Manufacturers, Delhi | Advait
-desc: Advait's marketing practice takes one product a manufacturer makes well and sells it direct: strategy, websites, Meta and Google ads, creative, retention.
-primary: marketing consultancy for manufacturers India
-crumb: Marketing
-marker: Practice II · Marketing
-h1: You make it well. Now sell it *direct*.
-lede: We take one product you already make well and build everything that sells it straight to your customer: the positioning, the website, the ads, the creative and the follow-up. The website is the salesman. We write it to close.
-ctas: Send us one product →|#send-us-one-product|solid ; See every service|#every-marketing-service|line
-meta: For manufacturers and brand owners · One product at a time · One brand per category, per market
+title: Brand Strategy, SEO and Growth Consultancy, Delhi | Advait
+desc: Advait Brand & Growth: brand strategy, identity and design systems, websites, SEO, AEO and GEO, performance marketing and growth consulting in India.
+primary: brand and growth consultancy India
+crumb: Brand & Growth
+marker: Practice II · Brand & Growth
+h1: Brands that are *trusted, found and chosen*
+lede: Advait Brand & Growth is a brand and marketing consultancy in New Delhi. We build the strategy, identity, websites, search visibility and campaigns that turn attention into revenue, as one system.
+ctas: Get the free growth audit →|#growth-audit|solid ; See the services|#the-system|line
+meta: Strategy · Identity · Websites · SEO, AEO, GEO · Performance · Consulting
 ---
-## Most makers sell through someone else. {The problem first}
+## The system. #the-system {Services}
 
-Your product leaves the factory and someone else decides how it is shown, priced and explained: a distributor, a dealer, a marketplace listing that looks like every other.
+Seven disciplines, each a full service. Most companies need three of them working together, not seven run separately.
 
-!cells 3
-- A product better than its price suggests, and nobody online can tell.
-- A marketplace listing that competes on discount, not on quality.
-- Margin shared down a chain of people who never made anything.
-- Ads that bring likes and comments, but no orders.
-- A website that reads like a brochure or a blog, and sells nothing.
-- Dealers who decide which of your products the customer ever sees.
-!end
+!growth
 
-> A buyer who cannot see why your product is better will choose the cheaper one.
-
-## Watch the chain shorten. {From factory to door}
-
-!chain
-
-## Every marketing service. #every-marketing-service {Services}
-
-Sixteen services in five groups. You can take one, or the whole road from the first read to the second order. Every engagement starts with the same free read of one product.
-
-!catmk
-
-## The website is the salesman. {The idea}
-
-A good salesman does not recite features. He reads the customer, answers the doubt before it is spoken, and asks for the order at the right moment. Most brand websites do none of this. They look good and say nothing.
-
-We write the page the way a good salesman sells: the problem the buyer already feels, the proof they need, why the price is fair, an answer to every objection, and one clear way to buy.
-
-!cards 3
-- Attention :: Ads that stop the right person, not everyone. Written to the problem your product solves. :: :: Advertising
-- Belief :: A page that answers the doubts a buyer has but never says out loud: will it last, is it worth it, what if it fails. :: hl :: The website
-- Order :: Payment, WhatsApp and call paths that make buying easy, and follow-ups that bring back the buyer who left. :: :: Retention
-!end
-
-## One product, not the whole catalogue. {Method}
-
-We begin with a single hero product: the one with a healthy margin, a clear story and few returns. One product is easier to explain, easier to advertise and easier to judge. When it sells, the rest follow on the same road.
+## How an engagement runs. {Method}
 
 !steps
-- Read :: We study the product, the factory, your current listings and the ads your competitors already run. What the buyer believes now, and what stops the sale.
-- Choose :: We pick the hero product with you, and the one customer it is for. Everything after this is written for that one person.
-- Write :: We write the page before we design it: the promise, the proof, the objections and the offer. The words sell. Design lets them be read.
-- Build :: A fast website for the phones your customers actually use, with payment, WhatsApp ordering and order alerts set up.
-- Launch and learn :: We run ads to the page, watch what buyers do, and rewrite what does not work. You get a weekly read in plain numbers.
+- Audit :: How you are found, seen and chosen today, against your competitors.
+- Position :: The promise only you can make, and the buyer it is for.
+- Build :: Identity, website and content, built on that promise.
+- Launch :: Search, AI visibility and paid media, measured by revenue.
+- Compound :: Monthly reviews. What works gets more; what does not is cut.
 !end
 
-## What stays yours. {Ownership}
+## How we work. {Principles}
 
-!div two
-!div col
-### Always in your name
-- The domain and the website.
-- The Meta and Google ad accounts.
-- The customer list and every order record.
-- The brand, the photographs and the films.
-!/div
-!div col
-### Never hidden
-- Ad spend goes from your card to Meta or Google. We never handle it or mark it up.
-- A weekly read: spend, orders, cost per order and what changes next.
-- Every fee written down before work begins.
-- If we ever part, everything stays with you.
-!/div
-!/div
+!principles
 
-## Send us one product. {Before you pay anything}
+We take one brand per category in each market, so we never sell your edge to a competitor.
 
-Send us the name of one product and where it sells today. We send back a short written read: how a buyer sees it now, what stops them ordering, what your competitors' ads are doing, and what we would change first.
-
-It costs nothing and commits you to nothing. If the read is useful, you will know what we can do. If it isn't, you have lost nothing.
-
-!mform
-
-## How fees work. {Fees}
-
-Every fee is written down before work begins, and it does not move.
+## Fees. {Fees}
 
 !mfees
 
-## Who we work with, and who we are not for. {Fit}
+## Start with a free growth audit. #growth-audit {Audit}
 
-!div two
-!div col
-### We work with
-- Manufacturers and brand owners with a product they are proud of.
-- Products a buyer can choose online, without a showroom visit.
-- Products that need no fitting or installation to use.
-- Owners who want orders, and will judge us by them.
-- Brands that can deliver what the ads sell.
-!/div
-!div col
-### We are not for
-- Followers, likes and reach for their own sake.
-- Products that need a showroom visit or a skilled installer.
-- Ten products advertised at once.
-- Sales figures promised before the work is done.
-- Anyone who wants us to run their competitor's ads as well.
-!/div
-!/div
+Share your website or one product. We send back a written read of how your brand is found on Google and in AI answers, how it looks beside competitors, and what we would change first.
 
-We take one brand per product category in each market. If we are building your brand there, we will not build your competitor's.
+!audit
 
-## A note from the Principal. {Principal's note}
-
-!principalm
-
-## Questions manufacturers ask. {FAQ}
+## Questions. {FAQ}
 
 !faq
-? Do I have to stop selling through my dealers or marketplaces?
-No. Direct sales sit alongside them. A good page often helps dealers too, because a buyer arrives already convinced. We set the direct price with you so your channels are not undercut.
-? Why only one product?
-Because one product is easier to explain, test and judge. An ad needs one clear promise, and a page that tries to sell everything sells nothing. Once the hero product sells, we add the next on the same road.
-? Who owns the website and the ad account?
-You do. The domain, the website, the ad accounts and the customer list are in your name from the first day. If we ever part, everything stays with you.
-? How much should I spend on ads?
-Enough to learn, never enough to hurt. We start with a test budget you are comfortable with, read the results, and put more behind only what brings orders. The budget is your decision, every month.
-? How soon will orders come?
-We do not promise dates or numbers in advance, and you should be wary of anyone who does. What we promise is a weekly read in plain numbers, so you always know what the money did.
-? Do you work with brands outside Delhi?
-Yes. Most of the work happens on calls, video and WhatsApp, with a visit to the factory where it helps.
-? Is this the same Advait that advises on land?
-Yes. Advait is one practice with two disciplines. [The real estate practice](/services/) works with families who hold land and the people who buy it. The marketing practice works with makers who want to sell direct. The method is the same: see what an asset could become, then build it.
+? What does a brand and growth consultancy do?
+It connects the parts of marketing that usually run separately: brand strategy, identity, website, search, advertising and content. Advait builds them as one system, so every rupee of spend lands on a brand and a website that can convert it.
+? What is the difference between SEO, AEO and GEO?
+SEO ranks your pages on Google. AEO, answer engine optimisation, structures your content so it becomes the direct answer in snippets and voice search. GEO, generative engine optimisation, makes AI assistants such as ChatGPT, Gemini and Perplexity cite and recommend your brand.
+? Do you work only with D2C brands?
+No. We work with manufacturers, D2C brands, professional firms and B2B companies. Direct-to-customer selling is one of the things we build, not the only one.
+? How are fees charged?
+Strategy, identity and websites are fixed-fee projects. Search, advertising and content run on monthly retainers with no long lock-in. Media spend is paid by you, directly to the platform, and is never marked up.
+? Who owns the work?
+You do. Domains, ad accounts, analytics, design files and content are in your name from the first day.
 !end
 
 !cta

@@ -1,0 +1,69 @@
+path: /marketing/performance-marketing/
+kind: mservice
+updated: 2026-12-20
+title: Performance Marketing: Meta, Google, LinkedIn Ads | Advait
+desc: Performance marketing for Indian companies: Meta, Google and LinkedIn ads planned around revenue, with tracking first, test budgets and a weekly read.
+primary: performance marketing agency India
+crumbs: Brand & Growth|/marketing/
+crumb: Performance marketing
+marker: Brand & Growth · Performance marketing
+h1: Advertising judged by *revenue*
+lede: Performance marketing is paid advertising measured by the orders and qualified leads it produces, not by reach or likes. We run Meta, Google and LinkedIn campaigns with tracking set up first, small tests before scale, and a weekly read in plain numbers.
+ctas: Get the free growth audit →|/marketing/#growth-audit|solid
+---
+## What it solves. {The problem}
+
+- Boosted posts with likes and no orders.
+- Reports full of reach and impressions.
+- Budgets spent in a week with nothing learned.
+- Leads that never pick up the phone.
+
+## What is included. {Scope}
+
+!div two
+!div col
+### Channels
+- Meta: Facebook and Instagram.
+- Google: Search, Shopping and YouTube.
+- LinkedIn for business-to-business.
+- Retargeting across all three.
+!/div
+!div col
+### Discipline
+- Pixel, conversion and lead tracking before spend.
+- Creative and audiences planned together.
+- Test budgets first; money only behind what sells.
+- A weekly read: spend, revenue, cost per order or lead.
+!/div
+!/div
+
+## Who it is for. {Fit}
+
+- Brands with a product and a website that can convert.
+- Companies whose ad spend is growing faster than revenue.
+- High-ticket and B2B firms that need qualified leads.
+- Teams that want numbers they can trust.
+
+What changes: every rupee of spend is traced to revenue, and money moves to what works each week.
+
+## How it works. {Method}
+
+!steps
+- Track :: Conversions and lead quality measured properly.
+- Test :: Several offers and creatives, small budgets.
+- Scale :: More behind the winners, the rest switched off.
+- Review :: Weekly numbers, monthly strategy.
+!end
+
+## Questions. {FAQ}
+
+!faq
+? How much should we spend on ads?
+Start with a test budget you are comfortable learning from, then increase only behind campaigns that return revenue. The budget is always your decision.
+? Do you mark up ad spend?
+No. Media spend is paid from your own account directly to Meta, Google or LinkedIn. Our fee is separate and written down.
+? Who owns the ad accounts?
+You do. Accounts are created or kept in your name, and we work in them with access you can remove at any time.
+!end
+
+!cta

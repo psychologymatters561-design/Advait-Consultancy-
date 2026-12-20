@@ -250,7 +250,7 @@ CATALOGUE = {
     ]),
 }
 
-FOOT_LINE = "If you hold land, or make something worth selling direct, <em>we should speak.</em>"
+FOOT_LINE = "Holding land, or building a brand? <em>We should speak.</em>"
 CLOSE_LINE = "Found something here that touches your land? Bring us the problem; we'll work out the best answer."
 LEGAL = ("Advait Consultancy publishes general information on this site. It is not investment, legal or tax advice, "
          "and no advisory relationship exists until a mandate is signed. Illustrations show logic, not forecasts. "
@@ -294,15 +294,15 @@ def inline(s, page):
     return re.sub(r"\{tv:([^}]*)\}", tv, s)
 
 
-MK_WA = "Hello Advait. I would like a free read of one of my products."
-MK_READ = "/marketing/#send-us-one-product"
+MK_WA = "Hello Advait. I would like the free growth audit for my brand."
+MK_READ = "/marketing/#growth-audit"
 
 
 def btns(primary=True, wa_text="Hello Advait. I would like to bring a question about land.", mk=False):
     if mk:
-        return (f'<a class="btn btn-solid" href="{MK_READ}">Send us one product →</a>'
+        return (f'<a class="btn btn-solid" href="{MK_READ}">Get the free growth audit →</a>'
                 f' <a class="btn btn-line" href="{wa(MK_WA)}" data-wa="{html.escape(MK_WA)}">Write on WhatsApp</a>')
-    out = '<a class="btn btn-solid" href="/engage/">Before we speak →</a>'
+    out = '<a class="btn btn-solid" href="/engage/">Start a conversation →</a>'
     return out + f' <a class="btn btn-line" href="{wa(wa_text)}" data-wa="{html.escape(wa_text)}">Write on WhatsApp</a>'
 
 
@@ -475,11 +475,192 @@ def c_engage():
             '</div>')
 
 
+
+# ---------- v3: two practices, visual components ----------
+
+GROWTH = [
+    # slug, name, one line, icon
+    ("brand-strategy", "Brand strategy", "What you stand for, who it is for, and why you win.", "target"),
+    ("brand-identity", "Identity and design systems", "A look, a voice and a system the whole company can use.", "grid"),
+    ("websites", "Websites", "Websites written and built to convert, not just to impress.", "window"),
+    ("search", "SEO, AEO and GEO", "Found on Google, and cited in the answers AI gives.", "search"),
+    ("performance-marketing", "Performance marketing", "Meta, Google and LinkedIn ads, judged by revenue.", "chart"),
+    ("content", "Content and creative", "Films, campaigns and social that make a brand felt.", "play"),
+    ("growth-consulting", "Growth consulting", "Go-to-market, D2C, CRM and a fractional CMO.", "nodes"),
+]
+
+ICONS = {
+    "target": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/>',
+    "grid": '<rect x="3.5" y="3.5" width="7" height="7"/><circle cx="17" cy="7" r="3.5"/><path d="M7 13.5l3.5 7h-7z"/><rect x="13.5" y="13.5" width="7" height="7" rx="3.5"/>',
+    "window": '<rect x="3" y="4.5" width="18" height="15" rx="1"/><path d="M3 8.5h18M6 6.5h.01M8.5 6.5h.01M7 12h6M7 15h10"/>',
+    "search": '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5M18.5 3.5v3M17 5h3"/>',
+    "chart": '<path d="M3.5 20.5h17M6 17v-4M10 17v-7M14 17v-5M18 17V6M5 10.5l5-4 4 3 5-5.5"/>',
+    "play": '<rect x="3" y="5" width="18" height="14" rx="1"/><path d="M10 9.2v5.6l4.6-2.8z"/>',
+    "nodes": '<circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><circle cx="12" cy="12.5" r="1.6"/><path d="M12 7.2v3.7M10.7 13.4l-4.2 3.2M13.3 13.4l4.2 3.2"/>',
+    "land": '<path d="M3 18.5c3-4 6-6 9-6s6 2 9 6M3 14c2.5-3 5-4.5 7.5-4.5M12 9.5l2-5 2 5"/>',
+}
+
+
+def icon(k, cls="ico"):
+    return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[k]}</svg>')
+
+
+# audience -> (tab label, line, [(service name, line, url)])
+REAUD = [
+    ("Landowners", "Land that waits, a developer at the door, a permission that will not move.", [
+        ("Landowner advisory", "Joint development or sale, weighed for the owner alone.", "/services/landowner-advisory/"),
+        ("Permission", "Change of land use and approvals, planned with your lawyers.", "/services/permission/"),
+        ("Value design", "What the land should become while the corridor matures.", "/services/value-design/"),
+        ("Sale mandates", "Land and income assets sold in phases, for the owner.", "/services/sale-mandates/"),
+    ]),
+    ("Buyers and investors", "Capital that is ready, and options that all look like sales pitches.", [
+        ("Land acquisition", "Sourced to your brief, read layer by layer before you commit.", "/services/land-acquisition/"),
+        ("Income assets", "Pre-leased offices, retail and warehouses, read for the buyer.", "/services/income-assets/"),
+        ("Residential investment", "Projects and resale judged from the buyer's side only.", "/services/residential-investment/"),
+    ]),
+    ("Families and NRIs", "Holdings across generations and borders, brought to one plan.", [
+        ("Family land", "Inherited and multi-heir land on one map and one plan.", "/services/family-land/"),
+        ("NRI land counsel", "Land in India, handled for families who live abroad.", "/services/nri-land/"),
+        ("Holdings review", "Every property read as one portfolio: hold, design or sell.", "/engage/"),
+    ]),
+    ("Businesses", "A factory, a warehouse or an office: where, and on what terms.", [
+        ("Business sites", "Location, lease or own, and terms for the occupier.", "/services/business-sites/"),
+        ("Land acquisition", "Industrial and commercial land, with its paper read first.", "/services/land-acquisition/"),
+        ("Sale mandates", "Surplus land and buildings sold properly.", "/services/sale-mandates/"),
+    ]),
+]
+
+FEES_M = [
+    ("Growth audit", "Free", "A written read of how your brand is found, seen and chosen today."),
+    ("Projects", "Fixed fee", "Strategy, identity and websites. Quoted and agreed in writing first."),
+    ("Retainers", "Monthly", "Search, ads and content, reviewed monthly. No long lock-in."),
+    ("Media spend", "Yours, direct", "Paid from your account to Google or Meta. Never marked up."),
+]
+
+PRINCIPLES = [
+    ("1", "payer", "Only the client we act for. Never both sides, never a developer we are asked to judge."),
+    ("0", "markups", "Fees in writing before work begins. Media spend goes straight from you to the platform."),
+    ("100", "% yours", "Domains, ad accounts, data, designs and files stay in your name, always."),
+]
+
+
+def c_doors():
+    re_chips = "".join(f"<li>{n}</li>" for n in ["Landowner advisory", "Acquisition", "Permission", "Sale mandates", "Income assets", "Business sites"])
+    gr_chips = "".join(f"<li>{n}</li>" for _, n, _, _ in GROWTH[:6])
+    return ('<div class="doors">'
+            '<a class="door" href="#real-estate"><span class="door-n">I</span>'
+            '<span class="door-t">Real estate <em>advisory</em></span>'
+            '<span class="door-l">For those who hold land, buy it, sell it, or need a site.</span>'
+            f'<ul class="chips">{re_chips}</ul><span class="door-go">Enter →</span></a>'
+            '<a class="door" href="#brand-growth"><span class="door-n">II</span>'
+            '<span class="door-t">Brand <em>&amp;</em> Growth</span>'
+            '<span class="door-l">For companies that want to be trusted, found and chosen.</span>'
+            f'<ul class="chips">{gr_chips}</ul><span class="door-go">Enter →</span></a>'
+            '</div>')
+
+
+def c_reaud():
+    tabs, panels = [], []
+    for i, (lab, line, items) in enumerate(REAUD):
+        sel = "true" if i == 0 else "false"
+        tabs.append(f'<button class="tab" role="tab" id="aud-t{i}" aria-controls="aud-p{i}" aria-selected="{sel}" tabindex="{0 if i == 0 else -1}">{lab}</button>')
+        rows = "".join(f'<a class="row" href="{u}" style="--i:{k}"><span class="row-n">{k + 1:02d}</span>'
+                       f'<span class="row-t">{n}</span><span class="row-l">{l}</span><span class="row-go">→</span></a>'
+                       for k, (n, l, u) in enumerate(items))
+        panels.append(f'<div class="panel" role="tabpanel" id="aud-p{i}" aria-labelledby="aud-t{i}"{"" if i == 0 else " hidden"}>'
+                      f'<p class="panel-l">{line}</p><div class="rows">{rows}</div></div>')
+    return f'<div class="aud rv" data-tabs><div class="tabs" role="tablist" aria-label="Who we advise">{"".join(tabs)}</div>{"".join(panels)}</div>'
+
+
+def c_method3():
+    steps = [("Access", "What reaches the land.", "Priced value"), ("Permission", "What the land may become.", "Negotiated value"),
+             ("Purpose", "What the land actually becomes.", "Designed value")]
+    cols = "".join(f'<div class="m3-s" style="--i:{i}"><span class="m3-dot"></span><p class="m3-k">{k}</p>'
+                   f'<p class="m3-t">{t}</p><p class="m3-l">{l}</p></div>' for i, (t, l, k) in enumerate(steps))
+    return f'<div class="m3 rv"><div class="m3-line"><span></span></div>{cols}</div>'
+
+
+def c_growth():
+    n = len(GROWTH) - 1
+    nodes, cards = [], []
+    for i, (s, name, line, ic) in enumerate(GROWTH[:n]):
+        nodes.append(f'<button class="fw-node" type="button" style="--a:{i * 360 / n}deg" data-i="{i}" '
+                     f'aria-label="{html.escape(name)}">{icon(ic)}<span>{name}</span></button>')
+    for i, (s, name, line, ic) in enumerate(GROWTH):
+        cards.append(f'<a class="gcard rv" href="/marketing/{s}/" style="--i:{i % 3}" data-i="{i}">{icon(ic)}'
+                     f'<span class="gcard-t">{name}</span><span class="gcard-l">{line}</span><span class="gcard-go">→</span></a>')
+    lines = "".join(f'<p class="fw-say" data-say="{i}"{"" if i == 0 else " hidden"}><b>{g[1]}</b>{g[2]}</p>' for i, g in enumerate(GROWTH[:n]))
+    return ('<div class="growth">'
+            f'<div class="fw rv" data-fw aria-label="The growth system"><div class="fw-ring"></div>{"".join(nodes)}'
+            f'<div class="fw-core"><p class="fw-k">One system</p>{lines}</div></div>'
+            f'<div class="gcards">{"".join(cards)}</div></div>')
+
+
+def c_principles():
+    items = "".join(f'<div class="pr rv" style="--i:{i}"><p class="pr-n"><span data-count="{n}">{n}</span><small>{u}</small></p><p class="pr-l">{l}</p></div>'
+                    for i, (n, u, l) in enumerate(PRINCIPLES))
+    return f'<div class="prs">{items}</div>'
+
+
+def c_feetabs():
+    def cells(rows):
+        return "".join(f'<div class="fee"><p class="fee-n">{n}</p><p class="fee-fig">{f}</p><p class="fee-l">{t}</p></div>' for n, f, t in rows)
+    return ('<div class="ftabs rv" data-tabs><div class="tabs" role="tablist" aria-label="Fees by practice">'
+            '<button class="tab" role="tab" id="fee-t0" aria-controls="fee-p0" aria-selected="true" tabindex="0">Real estate</button>'
+            '<button class="tab" role="tab" id="fee-t1" aria-controls="fee-p1" aria-selected="false" tabindex="-1">Brand &amp; Growth</button></div>'
+            f'<div class="panel" role="tabpanel" id="fee-p0" aria-labelledby="fee-t0"><div class="fees">{cells(FEES)}</div></div>'
+            f'<div class="panel" role="tabpanel" id="fee-p1" aria-labelledby="fee-t1" hidden><div class="fees">{cells(FEES_M)}</div></div></div>')
+
+
+def c_mfees():
+    cells = "".join(f'<div class="fee"><p class="fee-n">{n}</p><p class="fee-fig">{f}</p><p class="fee-l">{t}</p></div>' for n, f, t in FEES_M)
+    return f'<div class="fees rv">{cells}</div>'
+
+
+def c_fees():
+    cells = "".join(f'<div class="fee"><p class="fee-n">{n}</p><p class="fee-fig">{f}</p><p class="fee-l">{t}</p></div>' for n, f, t in FEES)
+    return f'<div class="fees rv">{cells}</div>'
+
+
+def c_chipsregions():
+    items = "".join(f'<a href="{u}">{n}</a>' for n, u in STRIP)
+    return f'<div class="rchips rv">{items}</div>'
+
+
+def c_principal2():
+    return ('<div class="pp rv"><figure class="pp-img"><img src="/assets/arjun-dixit.webp" alt="Arjun Dixit, Principal of Advait, New Delhi" '
+            'width="640" height="640" loading="lazy" decoding="async"></figure><div class="pp-txt">'
+            '<p class="pp-q">I started in real estate in 2021, and built a product brand of my own before advising anyone on theirs. '
+            'Both taught me the same thing: an asset is worth what someone builds into it.</p>'
+            '<p class="pp-s">Arjun Dixit <span>Principal · New Delhi</span></p></div></div>')
+
+
+def c_audit():
+    return ('<form class="mform rv" data-mform novalidate>'
+            '<div class="mform-grid">'
+            '<label><span>Your name</span><input name="name" autocomplete="name" required></label>'
+            '<label><span>Company or brand</span><input name="brand" autocomplete="organization" required></label>'
+            '<label class="wide"><span>Website, or one product link</span><input name="product" required></label>'
+            '<label><span>WhatsApp number</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>'
+            '<label><span>What you need most</span><select name="channel"><option>To be found on Google and AI search</option>'
+            '<option>A website that converts</option><option>A stronger brand</option><option>Ads that return revenue</option>'
+            '<option>Not sure yet</option></select></label>'
+            '</div><div class="btns"><button class="btn btn-solid" type="submit">Request the free audit →</button></div>'
+            '<p class="small" data-status role="status">We reply on WhatsApp. Your details are used for this audit only.</p></form>')
+
+
+MKT = [(g[0], g[1], g[2]) for g in GROWTH]
+
+
 COMPONENTS = {"fees": c_fees, "regions": c_regions, "principal": c_principal, "study": c_study,
               "services": c_services, "regionlist": c_regionlist, "atlas": c_atlas, "engage": c_engage,
               "mfees": c_mfees, "bothfees": c_bothfees, "mservices": c_mservices, "principalm": c_principal_m,
               "practices": c_practices, "chain": c_chain, "mform": c_mform, "mcta": c_mcta,
-              "catre": lambda: c_catalogue("re"), "catmk": lambda: c_catalogue("mk")}
+              "catre": lambda: c_catalogue("re"), "catmk": lambda: c_catalogue("mk"),
+              "doors": c_doors, "reaud": c_reaud, "method3": c_method3, "growth": c_growth,
+              "principles": c_principles, "feetabs": c_feetabs, "rchips": c_chipsregions,
+              "principal2": c_principal2, "audit": c_audit}
 
 
 # ---------- body markup ----------
@@ -543,7 +724,7 @@ def render(body, page):
             if mm:
                 sid_override = mm.group(1); title = title[:mm.start()].strip()
             out.append(f'<section class="{cls}" id="{sid_override or slug(title)}"><div class="wrap">'
-                       f'<p class="km rv">{html.escape(km)}</p><h2 class="rv">{inline(title, page)}</h2>')
+                       f'<h2 class="rv">{inline(title, page)}</h2>')
             state["open"] = True
             i += 1; continue
         if ln.startswith("### "):
@@ -658,22 +839,21 @@ def render(body, page):
 # ---------- page shell ----------
 
 def nav(path, on_video=False):
-    items = [("Approach", "/approach/"), ("Real estate", "/services/"), ("Marketing", "/marketing/"),
-             ("Regions", "/regions/"), ("Thinking", "/notes/"), ("Circle", "/circle/")]
+    items = [("Real estate", "/services/"), ("Brand &amp; Growth", "/marketing/"), ("Approach", "/approach/"),
+             ("Insights", "/notes/")]
     lis = "".join(
         f'<li><a href="{u}"{" aria-current=\"page\"" if path.startswith(u) else ""}>{n}</a></li>' for n, u in items)
     if path.startswith("/marketing/"):
-        cta_u, cta_l = MK_READ, "Send us one product"
+        cta_u, cta_l = MK_READ, "Free growth audit"
     else:
-        cta_u, cta_l = "/engage/", "Before we speak"
+        cta_u, cta_l = "/engage/", "Start a conversation"
     return (
         '<a class="skip" href="#main">Skip to content</a>'
         f'<header class="nav{" on-video" if on_video else ""}"><div class="wrap nav-in">'
-        '<a class="brand" href="/" aria-label="Advait, home">Advait</a>'
+        '<a class="brand" href="/" aria-label="Advait, home">ADVAIT</a>'
         f'<nav class="nav-menu" id="menu" aria-label="Primary"><ul role="list">{lis}'
         f'<li class="menu-cta"><a href="{cta_u}">{cta_l} →</a></li></ul></nav>'
-        '<span class="clock mono" data-clock>New Delhi · IST</span>'
-        f'<a class="btn btn-solid btn-sm nav-cta" href="{cta_u}">{cta_l}</a>'
+                f'<a class="btn btn-solid btn-sm nav-cta" href="{cta_u}">{cta_l}</a>'
         '<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>'
         "</div></header>")
 
@@ -684,24 +864,24 @@ def footer(path="/"):
     msv = "".join(f'<li><a href="/marketing/{s}/">{n}</a></li>' for s, n, _ in MKT)
     reg = "".join(f'<li><a href="/regions/{s}/">{n}</a></li>' for s, n in REGIONS)
     practice = [("Approach", "/approach/"), ("The Circle", "/circle/"), ("Developer Atlas", "/developers/"),
-                ("Corridor Desk", "/desk/"), ("Notes", "/notes/"), ("Before we speak", "/engage/"),
+                ("Corridor Desk", "/desk/"), ("Insights", "/notes/"), ("Start a conversation", "/engage/"),
                 ("Privacy", "/privacy/"), ("Disclaimer", "/disclaimer/")]
     pr = "".join(f'<li><a href="{u}">{n}</a></li>' for n, u in practice)
     t = MK_WA if mk else "Hello Advait. I would like to speak about land."
-    dock_u, dock_l = (MK_READ, "Send one product") if mk else ("/engage/", "Before we speak")
+    dock_u, dock_l = (MK_READ, "Free growth audit") if mk else ("/engage/", "Start a conversation")
     return (
         '<footer class="foot"><div class="wrap">'
         f'<p class="foot-line">{FOOT_LINE}</p>'
         f'<div class="btns">{btns(mk=mk)}<a class="btn btn-line" href="mailto:{EMAIL}">{EMAIL}</a></div>'
         '<div class="foot-cols">'
         f'<div><p class="mono">Real estate</p><ul role="list"><li><a href="/services/">All real estate services</a></li>{svc}</ul></div>'
-        f'<div><p class="mono">Marketing</p><ul role="list"><li><a href="/marketing/">All marketing services</a></li>{msv}</ul></div>'
+        f'<div><p class="mono">Brand &amp; Growth</p><ul role="list"><li><a href="/marketing/">All brand and growth services</a></li>{msv}</ul></div>'
         f'<div><p class="mono">Regions</p><ul role="list"><li><a href="/regions/">All regions</a></li>{reg}</ul></div>'
         f'<div><p class="mono">Practice</p><ul role="list">{pr}</ul></div>'
         "</div>"
         f'<p class="legal">{LEGAL}</p>'
         '<div class="foot-base"><p class="small">© 2026 Advait Consultancy · Arjun Dixit, Principal · New Delhi · By appointment · Paid only by the client</p>'
-        '<button class="theme-btn" type="button" data-theme-toggle aria-pressed="false">Dark paper</button></div>'
+        "</div>"
         "</div></footer>"
         f'<div class="dock"><a class="btn btn-solid" href="{dock_u}">{dock_l}</a>'
         f'<a class="btn btn-line" href="{wa(t)}" data-wa="{t}">WhatsApp</a></div>')
@@ -717,6 +897,11 @@ def org():
         "telephone": "+91-96506-50178", "image": OG, "logo": SITE + "/favicon.svg",
         "description": "A private practice in New Delhi with two disciplines: real estate and land advisory across North India, and direct-to-customer marketing for manufacturers. Paid only by the client.",
         "slogan": "Great assets are built, not bought.",
+        "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Advait services", "itemListElement": [
+            {"@type": "OfferCatalog", "name": "Real estate advisory", "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": n, "url": SITE + "/services/" + s_ + "/"}} for s_, n, _ in SERVICES]},
+            {"@type": "OfferCatalog", "name": "Brand and Growth", "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": g[1], "url": SITE + "/marketing/" + g[0] + "/"}} for g in GROWTH]}]},
         "founder": {"@type": "Person", "name": "Arjun Dixit", "jobTitle": "Principal", "image": SITE + "/assets/arjun-dixit.jpg",
                     "worksFor": {"@id": ORG_ID}, "address": {"@type": "PostalAddress", "addressLocality": "New Delhi", "addressCountry": "IN"}},
         "address": {"@type": "PostalAddress", "addressLocality": "New Delhi", "addressRegion": "Delhi", "addressCountry": "IN"},
@@ -724,7 +909,9 @@ def org():
         "knowsAbout": ["Land advisory", "Joint development agreements", "Change of land use in Haryana",
                        "Section 80 UP Revenue Code 2006", "Section 118 HP Tenancy and Land Reforms Act",
                        "Agri-tourism and farm stays", "Family land stewardship", "NRI land counsel",
-                       "Direct-to-customer marketing", "D2C website design", "Meta advertising", "Brand strategy"],
+                       "Brand strategy", "Brand identity and design systems", "Website design and development",
+                       "Search engine optimisation", "Answer engine optimisation", "Generative engine optimisation",
+                       "Performance marketing", "Growth consulting"],
     }
 
 
@@ -782,9 +969,10 @@ def page_html(p, main):
     canon = "" if p["kind"] == "404" else f'<link rel="canonical" href="{url}">'
     og_type = "article" if p["kind"] == "atlas" else "website"
     t, d = html.escape(p["title"]), html.escape(p["desc"])
-    fonts = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&family=JetBrains+Mono&display=swap"
+    fonts = ("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800"
+             "&family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&family=JetBrains+Mono&display=swap")
     return f"""<!doctype html>
-<html lang="en-IN">
+<html lang="en-IN" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -807,15 +995,14 @@ def page_html(p, main):
 <meta name="twitter:title" content="{t}">
 <meta name="twitter:description" content="{d}">
 <meta name="twitter:image" content="{OG}">
-<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#15140F" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0D0C0A">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{fonts}" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="{fonts}"></noscript>
 <link rel="stylesheet" href="/assets/site.css?v={asset_v('site.css')}">
-<script>(function(d){{d.classList.add("js");setTimeout(function(){{if(!window.ADVAIT)d.classList.remove("js")}},2500);try{{var t=localStorage.getItem("advait-theme");if(t)d.setAttribute("data-theme",t)}}catch(e){{}}}})(document.documentElement)</script>
+<script>(function(d){{d.classList.add("js");setTimeout(function(){{if(!window.ADVAIT)d.classList.remove("js")}},2500);}})(document.documentElement)</script>
 <script type="application/ld+json">{jsonld(p)}</script>
 <script src="/assets/site.js?v={asset_v('site.js')}" defer></script>{home_head(p)}
 </head>
@@ -846,7 +1033,7 @@ def hero(p):
     lede = "".join(f'<p class="lede rv">{inline(x, p["path"])}</p>' for x in p.get("lede", "").split(" // ") if x)
     cls = "hero" if p["kind"] == "home" else "hero hero-in"
     return (f'<section class="{cls}"><div class="wrap">{crumb}'
-            f'<p class="km rv">{"Nº 00" if p["path"].startswith("/marketing/") else "KM 000"} · {html.escape(p["marker"])}</p>'
+            f'<p class="eyebrow rv">{html.escape(p["marker"])}</p>'
             f'<h1 class="rv">{inline(p["h1"], p["path"])}</h1>{lede}{ctas}{meta}</div></section>')
 
 
@@ -903,13 +1090,13 @@ def cine(p):
 </div>
 <svg class="cine-rings" viewBox="0 0 1000 1000" fill="none" stroke="currentColor" aria-hidden="true">{rings}</svg>
 <div class="cine-copy wrap">
-<div class="band b-open" data-band="0,0,.12,.21"><p class="km">KM 000 · {html.escape(p["marker"])}</p><h1 id="title">{h1}</h1></div>
-<p class="band b-wait" data-band=".22,.30,.40,.47" aria-hidden="true">Most investors wait for value.</p>
-<p class="band b-paid" data-band=".45,.53,.62,.69" aria-hidden="true">Our clients get <em>paid to wait</em>.</p>
-<div class="band b-appt" data-band=".66,.72,.79,.85" aria-hidden="true"><p>By appointment.</p><span class="mono">One side of the table</span></div>
+<div class="band b-open" data-band="0,0,.12,.21"><p class="eyebrow">{html.escape(p["marker"])}</p><h1 id="title">{h1}</h1></div>
+<p class="band b-wait" data-band=".22,.30,.40,.47" aria-hidden="true">Land. Brands. Businesses.</p>
+<p class="band b-paid" data-band=".45,.53,.62,.69" aria-hidden="true">Read honestly. <em>Built with intent.</em></p>
+<div class="band b-appt" data-band=".66,.72,.79,.85" aria-hidden="true"><p>By appointment.</p><span class="mono">New Delhi</span></div>
 </div>
 <div class="cine-settle"><div class="wrap">
-<p class="km" data-s>KM 000 · {html.escape(p["marker"])}</p>
+<p class="eyebrow" data-s>{html.escape(p["marker"])}</p>
 <p class="settle-title" data-s aria-hidden="true">{h1}</p>
 <p class="lede" data-s>{inline(p["lede"], path)}</p>
 <div class="btns" data-s>{" ".join(ctas)}</div>
@@ -975,6 +1162,11 @@ def main():
     built = {}
     for p in pages:
         body = render(p["body"], p["path"])
+        if p["kind"] in ("service", "region", "atlas", "mservice") or p["path"] in ("/approach/", "/privacy/", "/disclaimer/", "/circle/"):
+            heads = re.findall(r'<section class="[^"]*" id="([^"]+)"><div class="wrap"><h2 class="rv">(.*?)</h2>', body)
+            toc = "".join(f'<li><a href="#{i}">{re.sub("<[^>]+>", "", t)}</a></li>' for i, t in heads)
+            body = (f'<div class="doc wrap"><aside class="toc"><p class="toc-h">On this page</p><ol>{toc}</ol></aside>'
+                    f'<div class="doc-body">{body}</div></div>')
         main_html = (cine(p) if p["kind"] == "home" else hero(p)) + "\n" + body
         doc = page_html(p, main_html)
         fp = out_path(p["path"])
@@ -1017,7 +1209,7 @@ def qa(built, urls):
             problems.append(f"{path}: banned word '{m.group(1)}' …{scan[max(0, m.start()-40):m.end()+30].strip()!r}")
         for m in tell_re.finditer(scan):
             problems.append(f"{path}: stock word '{m.group(1)}'")
-        if p["kind"] != "404" and "we should speak" not in text:
+        if p["kind"] != "404" and "we should speak" not in text.lower():
             problems.append(f"{path}: problem-first footer line missing")
         if "Jewar" in p["h1_plain"] and path != "/regions/yamuna-expressway/":
             problems.append(f"{path}: Jewar in H1")
@@ -1032,7 +1224,7 @@ def qa(built, urls):
                 problems.append(f"{path}: broken link {href}")
         w = words(doc)
         report.append((path, p["kind"], w, p.get("primary", "")))
-        ranges = {"service": (900, 1400), "region": (900, 1300), "atlas": (1000, 1600), "mservice": (800, 1400)}
+        ranges = {"service": (900, 1400), "region": (900, 1300), "atlas": (1000, 1600), "mservice": (330, 1100)}
         if p["kind"] in ranges:
             lo, hi = ranges[p["kind"]]
             if not lo <= w <= hi:

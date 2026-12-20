@@ -1,0 +1,69 @@
+path: /marketing/brand-identity/
+kind: mservice
+updated: 2026-12-20
+title: Brand Identity and Design Systems, India | Advait
+desc: Brand identity and design systems for Indian companies: naming, logo, type, colour, voice and a component system for web, packaging and sales material.
+primary: brand identity design agency India
+crumbs: Brand & Growth|/marketing/
+crumb: Identity and design systems
+marker: Brand & Growth · Identity and design systems
+h1: Brand identity and *design systems*
+lede: A brand identity is how your company looks and sounds everywhere a buyer meets it. A design system is the set of rules and parts that keeps it consistent, so every page, pack and post looks like the same trusted company.
+ctas: Get the free growth audit →|/marketing/#growth-audit|solid
+---
+## What it solves. {The problem}
+
+- A logo that looks like every competitor's.
+- A website, catalogue and packaging that look like three companies.
+- Every new campaign designed from scratch, slowly.
+- A brand that looks smaller than the company really is.
+
+## What is included. {Scope}
+
+!div two
+!div col
+### Identity
+- Naming, when a product or company needs one.
+- Logo and mark, with usage rules.
+- Typography, colour and photography direction.
+- Voice: how the brand writes and speaks.
+!/div
+!div col
+### System
+- Design tokens and components for web and app.
+- Templates for decks, catalogues and social.
+- Packaging and label direction for your printer.
+- A brand book short enough to be used.
+!/div
+!/div
+
+## Who it is for. {Fit}
+
+- Companies whose brand looks smaller than the business.
+- Brands launching new products or entering new markets.
+- Teams who rebuild every campaign from scratch.
+- Founders preparing for investors, dealers or exports.
+
+What changes: a company that looks as established as it is, and new material made in days, not weeks.
+
+## How it works. {Method}
+
+!steps
+- Audit :: Every place the brand appears today, laid side by side.
+- Explore :: Two or three visual routes, built from the strategy.
+- Refine :: One route, tested on real pages, packs and ads.
+- Systemise :: Tokens, components and templates, handed to your team.
+!end
+
+## Questions. {FAQ}
+
+!faq
+? What is a design system?
+A design system is a shared library of colours, type, spacing and components, with rules for using them. It lets a company produce new pages and campaigns quickly without the brand drifting.
+? Do you design packaging?
+We set packaging and label direction and prepare artwork guidance for your printer. Print production stays with your printer.
+? Will we own the files?
+Yes. Every source file, font licence note and template is handed over in your name.
+!end
+
+!cta

@@ -1,0 +1,73 @@
+path: /marketing/growth-consulting/
+kind: mservice
+updated: 2026-12-20
+title: Growth Consulting and Fractional CMO, India | Advait
+desc: Growth consulting for Indian companies: go-to-market, D2C strategy, CRM and retention, team set-up, and a fractional CMO for senior direction.
+primary: growth consultant fractional CMO India
+crumbs: Brand & Growth|/marketing/
+crumb: Growth consulting
+marker: Brand & Growth · Growth consulting
+h1: Growth consulting and a *fractional CMO*
+lede: Growth consulting is senior marketing direction without a full-time hire. We set the go-to-market plan, decide where the money goes, build the systems that keep customers, and lead your team or agencies as a fractional CMO.
+ctas: Get the free growth audit →|/marketing/#growth-audit|solid
+---
+## When companies call us. {The problem}
+
+- Launching a product, a market or a direct-to-customer channel.
+- Spending on marketing with no clear plan behind it.
+- Several agencies, and no one owning the result.
+- Enquiries that arrive and go quiet.
+
+## What is included. {Scope}
+
+!div two
+!div col
+### Direction
+- Go-to-market plans for new products and markets.
+- Direct-to-customer strategy alongside dealers and marketplaces.
+- Budget allocation across channels, by return.
+- Fractional CMO: monthly leadership of team and agencies.
+!/div
+!div col
+### Systems
+- CRM and lead tracking that the team actually uses.
+- WhatsApp commerce, follow-ups and order updates.
+- Reviews, repeat purchase and referral programmes.
+- Monthly dashboards in plain numbers.
+!/div
+!/div
+
+## Who it is for. {Fit}
+
+- Companies without a senior marketing leader.
+- Founders running marketing alongside everything else.
+- Manufacturers starting a direct-to-customer channel.
+- Teams with several agencies and no single owner.
+
+What changes: one plan, one owner, and marketing that is measured against revenue every month.
+
+## How it works. {Method}
+
+!steps
+- Diagnose :: Where revenue comes from today, and where it leaks.
+- Plan :: Ninety days of priorities, owners and budgets.
+- Run :: Weekly direction, monthly review.
+- Hand over :: Systems and people that run without us.
+!end
+
+## How it connects. {The system}
+
+Consulting is the part that holds the other six together: it decides which come first, what each should cost, and how the results are read. [See the whole system](/marketing/#the-system).
+
+## Questions. {FAQ}
+
+!faq
+? What is a fractional CMO?
+A fractional CMO is a senior marketing leader who works part-time for your company, setting strategy, budgets and priorities and directing the team or agencies, at a fraction of a full-time cost.
+? Can you work with our existing agencies?
+Yes. We often brief, measure and coordinate existing agencies rather than replace them.
+? How is consulting charged?
+Monthly, agreed in writing, with no long lock-in.
+!end
+
+!cta

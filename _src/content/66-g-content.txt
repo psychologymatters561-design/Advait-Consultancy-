@@ -1,0 +1,66 @@
+path: /marketing/content/
+kind: mservice
+updated: 2026-12-20
+title: Content and Creative: Brand Films, Social, Decks | Advait
+desc: Content and creative for Indian brands: brand and product films, ad creatives, social content, pitch decks and catalogues, made to be felt and to sell.
+primary: brand content and creative agency India
+crumbs: Brand & Growth|/marketing/
+crumb: Content and creative
+marker: Brand & Growth · Content and creative
+h1: Content that makes a brand *felt*
+lede: Content and creative is everything a buyer sees before they read a word: films, ad creatives, social posts, decks and catalogues. We make it from the brand strategy, so it is consistent, and test it in market, so it sells.
+ctas: Get the free growth audit →|/marketing/#growth-audit|solid
+---
+## What we make. {Scope}
+
+!div two
+!div col
+### For attention
+- Brand and product films.
+- Ad creatives in many variants.
+- Social content: posts, reels and stories.
+- Customer stories, with consent.
+!/div
+!div col
+### For decisions
+- Pitch decks for partners and investors.
+- Catalogues and product sheets.
+- Dealer and distributor presentations.
+- Articles that answer buyers' questions.
+!/div
+!/div
+
+## Who it is for. {Fit}
+
+- Brands whose ads have stopped working.
+- Companies with a story buyers have never seen.
+- Teams that need a steady flow of creative, not one campaign.
+- Firms preparing for dealers, investors or trade fairs.
+
+What changes: a brand people recognise before they read the name, and creative that keeps selling.
+
+## How it works. {Method}
+
+!steps
+- Brief :: One idea per piece, drawn from the strategy.
+- Make :: Shoots where they matter, modern production where they don't.
+- Test :: Variants in market; the buyer chooses the winner.
+- Refresh :: Retire what tires before your audience does.
+!end
+
+## What we measure. {Measure}
+
+Creative is judged by what it does: the share of people who stop, watch and click, and the orders and enquiries that follow. Each month we keep what sells, retire what tires, and brief the next round from what the market told us.
+
+## Questions. {FAQ}
+
+!faq
+? Do you shoot photos and films?
+Yes. We direct shoots where real footage matters and use modern production tools for variants and fast-turn creative.
+? How much content do we need each month?
+Enough to keep ads fresh and the brand present, usually a few films and a set of creatives and posts each month. We size it to what is selling.
+? Can you make investor and dealer decks?
+Yes. Decks, catalogues and leave-behinds are fixed-fee projects, told the same way as your website and ads.
+!end
+
+!cta

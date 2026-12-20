@@ -1,0 +1,69 @@
+path: /marketing/websites/
+kind: mservice
+updated: 2026-12-20
+title: Website Design and Development That Converts | Advait
+desc: Conversion-led websites for Indian companies: written to sell, fast on every phone, built for search and AI answers, with stores and lead capture.
+primary: conversion website design company India
+crumbs: Brand & Growth|/marketing/
+crumb: Websites
+marker: Brand & Growth · Websites
+h1: Websites that *sell*
+lede: A website is your salesman, working every hour. We write it to answer the buyer's doubts in the order they arise, build it to load fast on any phone, and structure it so search engines and AI assistants can read and recommend it.
+ctas: Get the free growth audit →|/marketing/#growth-audit|solid
+---
+## What it solves. {The problem}
+
+- A site that reads like a brochure and sells nothing.
+- Visitors who leave at the payment or enquiry step.
+- Pages that take seconds to open on a phone.
+- No idea which visitor came from which campaign.
+
+## What we build. {Scope}
+
+!div two
+!div col
+### Sites
+- Company and brand websites.
+- D2C stores with payment, cash on delivery and WhatsApp ordering.
+- Campaign landing pages, tested against each other.
+- Lead capture that routes enquiries to your team in minutes.
+!/div
+!div col
+### Built in
+- Copy written before design, around real objections.
+- Speed on ordinary phones and networks.
+- Structured data for search engines and AI answers.
+- Analytics and conversion tracking from day one.
+!/div
+!/div
+
+## Who it is for. {Fit}
+
+- Brands selling direct to customers online.
+- Manufacturers and B2B firms that need serious enquiries.
+- Professional firms whose site no longer matches their standing.
+- Companies relaunching after a new strategy or identity.
+
+What changes: more of the visitors you already pay for become orders and enquiries you can trace.
+
+## How it works. {Method}
+
+!steps
+- Write :: The page story first: promise, proof, objections, offer.
+- Design :: On your identity and design system.
+- Build :: Fast, accessible, and in your name.
+- Test :: Real test orders and enquiries before launch, then variants after.
+!end
+
+## Questions. {FAQ}
+
+!faq
+? How much does a website cost?
+Websites are fixed-fee projects, quoted after the free audit on scope: pages, store features and integrations. The quote is agreed in writing before work begins.
+? Can you improve our existing website instead of rebuilding it?
+Often, yes. Many sites need sharper copy, faster pages and a focused store or landing page more than a rebuild.
+? Will the website rank on Google?
+We build every site with technical SEO and structured data in place. Ranking for competitive searches also needs content and authority over time, which is our search service.
+!end
+
+!cta

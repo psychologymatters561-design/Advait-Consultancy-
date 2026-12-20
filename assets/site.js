@@ -105,67 +105,90 @@ const CONFIG = {
     });
   });
 
-  /* the house: draw the line that becomes two practices */
-  $$("[data-prac]").forEach(function (el) {
-    if (reduce || !("IntersectionObserver" in window)) { el.classList.add("in"); return; }
-    var o = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { el.classList.add("in"); o.disconnect(); } }, { threshold: 0.2 });
-    o.observe(el);
-  });
-
-  /* scroll work shared by the catalogues and the chain; one rAF, written only on change */
-  var onScroll = [];
-  var queued = false;
-  var runScroll = function () { queued = false; onScroll.forEach(function (f) { f(); }); };
-  var queue = function () { if (!queued) { queued = true; requestAnimationFrame(runScroll); } };
-  window.addEventListener("scroll", queue, { passive: true });
-  window.addEventListener("resize", queue);
-
-  /* catalogues: which group, which service, how far */
-  $$("[data-cat]").forEach(function (cat) {
-    var groups = $$("[data-cat-group]", cat), links = $$("[data-cat-link]", cat), cards = $$(".svc", cat);
-    var num = $("[data-cat-n]", cat), prog = $("[data-cat-prog]", cat), cur = $("[data-cat-cur]", cat);
-    var last = -1, lastG = -1;
-    var update = function () {
-      var r = cat.getBoundingClientRect();
-      if (r.bottom < 0 || r.y > innerHeight) return;
-      var line = innerHeight * 0.55, k = 0, g = 0;
-      for (var i = 0; i < cards.length; i++) { if (cards[i].getBoundingClientRect().y < line) k = i; else break; }
-      for (var j = 0; j < groups.length; j++) { if (groups[j].getBoundingClientRect().y < line) g = j; }
-      if (k !== last) {
-        last = k;
-        if (num) num.textContent = (k + 1 < 10 ? "0" : "") + (k + 1);
-        if (prog) prog.style.width = ((k + 1) / cards.length * 100) + "%";
-      }
-      if (g !== lastG) {
-        lastG = g;
-        links.forEach(function (l, i) { l.classList.toggle("on", i === g); });
-        if (cur && groups[g]) cur.textContent = groups[g].getAttribute("data-name");
-      }
+  /* tabs: audiences and fees; arrow keys move between tabs */
+  $$("[data-tabs]").forEach(function (box) {
+    var tabs = $$("[role=tab]", box);
+    var show = function (t, focus) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", String(on)); x.tabIndex = on ? 0 : -1;
+        var p = d.getElementById(x.getAttribute("aria-controls"));
+        if (p) p.hidden = !on;
+      });
+      if (focus) t.focus();
     };
-    onScroll.push(update); update();
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t); });
+      t.addEventListener("keydown", function (e) {
+        var k = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+        if (k) { e.preventDefault(); show(tabs[(i + k + tabs.length) % tabs.length], true); }
+      });
+    });
   });
 
-  /* the chain: four hands between maker and buyer fall away as you scroll */
-  $$("[data-chain]").forEach(function (ch) {
-    if (reduce) { ch.classList.add("done"); ch.style.setProperty("--p", "1"); return; }
-    ch.classList.add("live");
-    var lastP = -1;
-    var update = function () {
-      var r = ch.getBoundingClientRect(), span = r.height - innerHeight * 0.8;
-      if (r.bottom < -50 || r.y > innerHeight + 50) return;
-      var p = span > 0 ? (innerHeight * 0.16 - r.y) / span : 1;
-      p = Math.min(1, Math.max(0, p));
-      p = p * p * (3 - 2 * p);
-      p = Math.round(p * 1000) / 1000;
-      if (p === lastP) return;
-      lastP = p;
-      ch.style.setProperty("--p", p);
-      ch.classList.toggle("struck", p > 0.18);
+  /* the growth system: one part lit at a time; it moves on by itself until someone chooses */
+  $$("[data-fw]").forEach(function (fw) {
+    var nodes = $$(".fw-node", fw), says = $$("[data-say]", fw), cards = $$(".gcard");
+    var cur = -1, auto = !reduce, timer = 0;
+    var light = function (i) {
+      if (i === cur) return;
+      cur = i;
+      nodes.forEach(function (n, k) { n.classList.toggle("on", k === i); });
+      says.forEach(function (s, k) { s.hidden = k !== i; });
+      cards.forEach(function (c) { c.classList.toggle("on", +c.getAttribute("data-i") === i); });
     };
-    onScroll.push(update); update();
+    var stop = function () { auto = false; clearInterval(timer); };
+    nodes.forEach(function (n, k) {
+      n.addEventListener("mouseenter", function () { stop(); light(k); });
+      n.addEventListener("focus", function () { stop(); light(k); });
+      n.addEventListener("click", function () { stop(); light(k); });
+    });
+    cards.forEach(function (c) {
+      c.addEventListener("mouseenter", function () { var k = +c.getAttribute("data-i"); if (k < nodes.length) { stop(); light(k); } });
+    });
+    light(0);
+    if (auto && "IntersectionObserver" in window) {
+      var io2 = new IntersectionObserver(function (en) {
+        if (en[0].isIntersecting && auto && !timer) timer = setInterval(function () { light((cur + 1) % nodes.length); }, 2600);
+        else if (!en[0].isIntersecting && timer) { clearInterval(timer); timer = 0; }
+      }, { threshold: 0.3 });
+      io2.observe(fw);
+    }
   });
 
-  /* Product Read form: Web3Forms when set, otherwise a prefilled WhatsApp message */
+  /* principles: numbers count up once, when seen */
+  $$("[data-count]").forEach(function (el) {
+    var n = +el.getAttribute("data-count");
+    if (reduce || !n || !("IntersectionObserver" in window)) return;
+    el.textContent = "0";
+    var io3 = new IntersectionObserver(function (en) {
+      if (!en[0].isIntersecting) return;
+      io3.disconnect();
+      var t0 = performance.now(), dur = 1400;
+      (function step(t) {
+        var q = Math.min(1, (t - t0) / dur);
+        el.textContent = String(Math.round(n * (1 - Math.pow(1 - q, 3))));
+        if (q < 1) requestAnimationFrame(step);
+      })(t0);
+    }, { threshold: 0.6 });
+    io3.observe(el);
+  });
+
+  /* contents rail: the section being read is marked */
+  var tocLinks = $$(".toc a");
+  if (tocLinks.length && "IntersectionObserver" in window) {
+    var secs = tocLinks.map(function (a) { return d.getElementById(a.getAttribute("href").slice(1)); });
+    var io4 = new IntersectionObserver(function (en) {
+      en.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var k = secs.indexOf(e.target);
+        tocLinks.forEach(function (a, i) { a.classList.toggle("on", i === k); });
+      });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    secs.forEach(function (s) { if (s) io4.observe(s); });
+  }
+
+  /* growth audit form: Web3Forms when set, otherwise a prefilled WhatsApp message */
   $$("form[data-mform]").forEach(function (f) {
     f.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -176,13 +199,13 @@ const CONFIG = {
         missing[0].focus(); return;
       }
       var v = function (k) { return f.elements[k].value.trim(); };
-      var msg = "Hello Advait. I would like a free read of one product.\nName: " + v("name") + "\nBrand: " + v("brand") +
-        "\nProduct: " + v("product") + "\nSells today through: " + v("channel") + "\nWhatsApp: " + v("phone");
+      var msg = "Hello Advait. I would like the free growth audit.\nName: " + v("name") + "\nCompany: " + v("brand") +
+        "\nWebsite or product: " + v("product") + "\nNeed: " + v("channel") + "\nWhatsApp: " + v("phone");
       if (!isSet(CONFIG.WEB3FORMS_KEY)) { window.open(waFallback(st, msg), "_blank", "noopener"); return; }
       st.textContent = "Sending…";
-      send({ subject: "Product Read: " + v("brand"), from_name: "advaitconsultancy.in", name: v("name"), brand: v("brand"),
-        product: v("product"), channel: v("channel"), phone: v("phone") }).then(function (ok) {
-        if (ok) { st.textContent = "Received. We will reply on WhatsApp with your read."; f.reset(); } else { waFallback(st, msg); }
+      send({ subject: "Growth audit: " + v("brand"), from_name: "advaitconsultancy.in", name: v("name"), company: v("brand"),
+        website: v("product"), need: v("channel"), phone: v("phone") }).then(function (ok) {
+        if (ok) { st.textContent = "Received. We will reply on WhatsApp with your audit."; f.reset(); } else { waFallback(st, msg); }
       });
     });
   });

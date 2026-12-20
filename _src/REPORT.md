@@ -2,52 +2,54 @@
 
 Generated 2026-10-12 by `_src/build.py`.
 
-CSS + JS combined: 59.9 KB (budget 60 KB).
+CSS + JS combined: 68.6 KB (budget 60 KB).
 
 | Page | Type | Words in main | Primary keyword |
 |---|---|---:|---|
-| `/` | home | 3760 | real estate advisory and marketing consultancy Delhi |
-| `/404.html` | 404 | 69 |  |
-| `/approach/` | page | 1055 | land value design |
+| `/` | home | 1151 | real estate advisory and brand growth consultancy Delhi |
+| `/404.html` | 404 | 64 |  |
+| `/approach/` | page | 1067 | land value design |
 | `/circle/` | page | 318 | Advait Capital |
-| `/developers/` | page | 519 | developer land acquisition North India |
-| `/developers/dlf/` | atlas | 1173 | DLF land acquisition |
-| `/developers/godrej-properties/` | atlas | 1118 | Godrej Properties land acquisition |
-| `/developers/m3m/` | atlas | 1079 | M3M land acquisition |
-| `/developers/max-estates/` | atlas | 1041 | Max Estates land acquisition |
-| `/developers/signature-global/` | atlas | 1070 | Signature Global land acquisition |
-| `/disclaimer/` | page | 320 |  |
-| `/engage/` | page | 184 | land advisory consultation Delhi |
-| `/marketing/` | page | 2360 | marketing consultancy for manufacturers India |
-| `/marketing/advertising/` | mservice | 837 | Meta ads agency for manufacturers India |
-| `/marketing/creative/` | mservice | 857 | ad creative and product video for brands India |
-| `/marketing/retention/` | mservice | 815 | WhatsApp marketing and CRM for brands India |
-| `/marketing/strategy/` | mservice | 1076 | brand strategy for manufacturers India |
-| `/marketing/websites/` | mservice | 862 | D2C website design for manufacturers |
-| `/privacy/` | page | 281 |  |
-| `/regions/` | page | 274 | land investment North India |
-| `/regions/delhi/` | region | 955 | land investment Delhi |
-| `/regions/faridabad/` | region | 928 | land investment Faridabad |
-| `/regions/gurugram/` | region | 927 | land investment Gurugram |
-| `/regions/himachal/` | region | 926 | Himachal land lease Section 118 |
-| `/regions/karnal/` | region | 907 | Karnal land investment |
-| `/regions/noida-greater-noida/` | region | 923 | land investment Noida |
-| `/regions/panchkula-tricity/` | region | 911 | Panchkula land investment |
-| `/regions/panipat/` | region | 925 | land investment Panipat |
-| `/regions/sohna/` | region | 918 | Sohna land |
-| `/regions/sonipat/` | region | 922 | Sonipat land investment |
-| `/regions/yamuna-expressway/` | region | 921 | Yamuna Expressway land |
-| `/services/` | page | 1102 | independent real estate advisor Delhi NCR |
-| `/services/business-sites/` | service | 941 | factory site selection advisory North India |
-| `/services/family-land/` | service | 939 | ancestral land development |
-| `/services/income-assets/` | service | 940 | pre-leased commercial property advisor Gurugram |
-| `/services/land-acquisition/` | service | 901 | land due diligence India |
-| `/services/landowner-advisory/` | service | 1156 | joint development agreement landowner |
-| `/services/nri-land/` | service | 917 | NRI land investment India advisor |
-| `/services/permission/` | service | 981 | change of land use Haryana |
-| `/services/residential-investment/` | service | 905 | independent property advisor for buyers Gurugram |
-| `/services/sale-mandates/` | service | 986 | sell agricultural land in phases advisor |
-| `/services/value-design/` | service | 907 | resort land investment near Delhi |
+| `/developers/` | page | 503 | developer land acquisition North India |
+| `/developers/dlf/` | atlas | 1184 | DLF land acquisition |
+| `/developers/godrej-properties/` | atlas | 1133 | Godrej Properties land acquisition |
+| `/developers/m3m/` | atlas | 1090 | M3M land acquisition |
+| `/developers/max-estates/` | atlas | 1053 | Max Estates land acquisition |
+| `/developers/signature-global/` | atlas | 1085 | Signature Global land acquisition |
+| `/disclaimer/` | page | 319 |  |
+| `/engage/` | page | 175 | land advisory consultation Delhi |
+| `/marketing/` | page | 741 | brand and growth consultancy India |
+| `/marketing/brand-identity/` | mservice | 359 | brand identity design agency India |
+| `/marketing/brand-strategy/` | mservice | 410 | brand strategy consultant India |
+| `/marketing/content/` | mservice | 353 | brand content and creative agency India |
+| `/marketing/growth-consulting/` | mservice | 358 | growth consultant fractional CMO India |
+| `/marketing/performance-marketing/` | mservice | 340 | performance marketing agency India |
+| `/marketing/search/` | mservice | 393 | SEO AEO GEO services India |
+| `/marketing/websites/` | mservice | 371 | conversion website design company India |
+| `/privacy/` | page | 288 |  |
+| `/regions/` | page | 263 | land investment North India |
+| `/regions/delhi/` | region | 958 | land investment Delhi |
+| `/regions/faridabad/` | region | 931 | land investment Faridabad |
+| `/regions/gurugram/` | region | 928 | land investment Gurugram |
+| `/regions/himachal/` | region | 931 | Himachal land lease Section 118 |
+| `/regions/karnal/` | region | 910 | Karnal land investment |
+| `/regions/noida-greater-noida/` | region | 927 | land investment Noida |
+| `/regions/panchkula-tricity/` | region | 918 | Panchkula land investment |
+| `/regions/panipat/` | region | 928 | land investment Panipat |
+| `/regions/sohna/` | region | 921 | Sohna land |
+| `/regions/sonipat/` | region | 925 | Sonipat land investment |
+| `/regions/yamuna-expressway/` | region | 927 | Yamuna Expressway land |
+| `/services/` | page | 663 | independent real estate advisor Delhi NCR |
+| `/services/business-sites/` | service | 924 | factory site selection advisory North India |
+| `/services/family-land/` | service | 950 | ancestral land development |
+| `/services/income-assets/` | service | 921 | pre-leased commercial property advisor Gurugram |
+| `/services/land-acquisition/` | service | 904 | land due diligence India |
+| `/services/landowner-advisory/` | service | 1158 | joint development agreement landowner |
+| `/services/nri-land/` | service | 919 | NRI land investment India advisor |
+| `/services/permission/` | service | 985 | change of land use Haryana |
+| `/services/residential-investment/` | service | 927 | independent property advisor for buyers Gurugram |
+| `/services/sale-mandates/` | service | 967 | sell agricultural land in phases advisor |
+| `/services/value-design/` | service | 911 | resort land investment near Delhi |
 
 ## TODO-VERIFY
 
